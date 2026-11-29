@@ -6,14 +6,14 @@
 -- Native settings revision, welcome only, Hack menu last (2026-10-08)
 -- Fresh camera projections; retained feature switches, range and render limits.
 -- Actor-free widget pools flush on canvas/world reset; optional total callback profiling.
--- Title: New hud based smooth ESP by @UXOfficial
--- BRPlayerCharacterBase NEW ESP made by @UXOfficial
+-- Title: New hud based smooth ESP by @MRFAHAD_OWNERl
+-- BRPlayerCharacterBase NEW ESP made by @MRFAHAD_OWNERl
 
-_G.g_UXOfficial = _G.g_UXOfficial or "MRFAHADBOSS"
-local g_UXOfficial_credit = _G.g_UXOfficial
-_G.g_UXOfficial_VisualEdition = "NOVA APEX V18 NEBULA CORE"
+_G.g_POLO_OWNERl = _G.g_POLO_OWNERl or "@MRFAHAD_OWNERl"
+local g_POLO_OWNERl_credit = _G.g_POLO_OWNERl
+_G.g_POLO_OWNERl_VisualEdition = "NOVA APEX V18 NEBULA CORE"
 
-local g_UXOfficial_StartSettingsMaintenance
+local g_POLO_OWNERl_StartSettingsMaintenance
 
 -- ============================================================================
 -- ORIGINAL GAME CODE START | BRPlayerCharacterBase
@@ -80,11 +80,11 @@ do
 -- ============================================================================
 local MasterLicenseConfig = (function()
     return {
-        url = 'https://mrfahad.keysgen.online/connect', game = 'PUBGM',
-        timeout = 10, clockSkew = 120, expiryPath = nil,
-        manualExpiry = nil, tamperTolerance = 5,
-        secret = 'DIAMONDYT',
-    }
+url = 'https://mrfahad.keysgen.online/connect', game = 'PUBG',
+    timeout = 10, clockSkew = 120, expiryPath = nil,
+    manualExpiry = nil, tamperTolerance = 5,
+    secret = 'DIAMONDYT',
+}
 end)()
 
 local MasterLicenseCore = (function()
@@ -200,12 +200,12 @@ local MasterLicenseCore = (function()
 
     local function getSavedKeyPaths()
         return {
-            '/Documents/UXOfficialTrackerExtra/Saved/Paks/' .. SAVED_KEY_FILE,
-            '/Documents/UXOfficialTrackerExtra/Saved/Paks/puffer_temp/' .. SAVED_KEY_FILE,
-            'UXOfficialTrackerExtra/Saved/Paks/' .. SAVED_KEY_FILE,
-            '../../UXOfficialTrackerExtra/Saved/Paks/' .. SAVED_KEY_FILE,
-            '//storage/emulated/0/Android/data/com.tencent.ig/files/UE4Game/UXOfficialTrackerExtra/UXOfficialTrackerExtra/Saved/Paks/' .. SAVED_KEY_FILE,
-            '//storage/emulated/0/Android/data/com.pubg.imobile/files/UE4Game/UXOfficialTrackerExtra/UXOfficialTrackerExtra/Saved/Paks/' .. SAVED_KEY_FILE,
+            '/Documents/POLO_OWNERlTrackerExtra/Saved/Paks/' .. SAVED_KEY_FILE,
+            '/Documents/POLO_OWNERlTrackerExtra/Saved/Paks/puffer_temp/' .. SAVED_KEY_FILE,
+            'POLO_OWNERlTrackerExtra/Saved/Paks/' .. SAVED_KEY_FILE,
+            '../../POLO_OWNERlTrackerExtra/Saved/Paks/' .. SAVED_KEY_FILE,
+            '//storage/emulated/0/Android/data/com.tencent.ig/files/UE4Game/POLO_OWNERlTrackerExtra/POLO_OWNERlTrackerExtra/Saved/Paks/' .. SAVED_KEY_FILE,
+            '//storage/emulated/0/Android/data/com.pubg.imobile/files/UE4Game/POLO_OWNERlTrackerExtra/POLO_OWNERlTrackerExtra/Saved/Paks/' .. SAVED_KEY_FILE,
         }
     end
 
@@ -268,7 +268,7 @@ local MasterLicenseCore = (function()
     local CreateLocalExpiry = (function()
         return function(cfg, wallReader)
             local E = {}
-            local expiredText = 'Mod expired. DM +92 [ PUBG_OFFICIAL ] for renewal.'
+            local expiredText = 'Your Mod File Has Been Expired Contact @MRFAHAD_OWNERl for renewal.'
             local tamperText  = "Don't be over smart"
             local blockedMessage, blockedPhase
             local function finite(n)
@@ -321,7 +321,7 @@ local MasterLicenseCore = (function()
     local CreateAuth = (function()
         return function(P, cfg, deps)
             local A = {}
-            local phase, message = 'locked', 'TG: PUBG_OFFICIAL WA:  [PUBG_OFFICIAL].'
+            local phase, message = 'License Verification', 'Owner @MRFAHAD_OWNERl '
             local allowed, pending, generation = false, nil, 0
             local expiresAt
 -- 𝔇𝔲𝔪𝔭 𝔟𝔶 𝔖𝔥𝔞𝔡𝔬𝔴 𝔗𝔊 𝔖ℌ𝔇_ℭℌ𝔗
@@ -817,7 +817,7 @@ local MasterLoginUI = (function()
                 visibility(background, visibleEnum)
                 add(background, 0, 0, 500, 248, 0)
                 local title = make("TextBlock", data.container)
-                title:SetText("✦ PUBG_OFFICIAL VIP LUA mod ✦")
+                title:SetText("✦ POLO_OWNERl VIP LUA mod ✦")
                 setTextStyle(title, 19, color(0.1, 0.9, 1, 1))
                 visibility(title, passive); add(title, 22, 15, 456, 30, 1)
                 data.input = make("EditableTextBox", data.container)
@@ -943,8 +943,8 @@ local MasterWelcomeUI = (function()
         end
         local WelcomeUI = {Width = 600, Height = 276}
         local WelcomeText = {
-            "OWNER [ PUBG_OFFICIAL ]",
-            "Kill limit 8-10",
+            "Wellcome To POLO_OWNERl Mod • Open Setting To Enable Features",
+            "Kill limit 11-15",
             "Play smart and avoid report",
         }
         local UI = {_shown = false, _data = nil}
@@ -1089,7 +1089,7 @@ local MasterWelcomeUI = (function()
                 slot:SetAutoSize(false)
                 slot:SetSize(vector(W, H))
                 slot:SetZOrder(9200)
--- Dump by PUBG_OFFICIAL TG SHD_CHT
+-- Dump by Shadow TG SHD_CHT
                 local anchors = slot:GetAnchors()
                 anchors.Minimum, anchors.Maximum = vector(0.5, 0.5), vector(0.5, 0.5)
                 slot:SetAnchors(anchors)
@@ -1570,7 +1570,7 @@ end
 
 function BRPlayerCharacterBase:OnPawnStateChange(PawnState)
   print("BRPlayerCharacterBase:OnPawnStateChange:", PawnState)
-  if _G.MuneebQuickGiveUpEnabled == true and
+  if _G.POLO_OWNERlQuickGiveUpEnabled == true and
       (PawnState == EPawnState.NearDeath or PawnState == EPawnState.Dying) then
     pcall(function() self:CheckAndEnableGiveUp() end)
   end
@@ -2056,7 +2056,7 @@ end
 
 do -- V9.5 integration: scope helper locals below the Lua chunk limit.
 local function _BYPASS_InstallESPHandlers()
-    if _G.__UXOfficial_ESP_BYPASS_LOADED then return end
+    if _G.__POLO_OWNERl_ESP_BYPASS_LOADED then return end
 
     local nop = function() end
 
@@ -2200,7 +2200,7 @@ local function _BYPASS_InstallESPHandlers()
         end
     end)
 
-    _G.__UXOfficial_ESP_BYPASS_LOADED = true
+    _G.__POLO_OWNERl_ESP_BYPASS_LOADED = true
     print("[ok] ESP reporting handlers installed")
 end
 
@@ -2387,31 +2387,31 @@ end -- V9.5 integration: exported callback retains the scoped helpers.
 do
     local additions={
         ReceiveBeginPlay=function(self)
-            _G.g_UXOfficial_TrackedCharacters=_G.g_UXOfficial_TrackedCharacters or {}
-            if self.Object then _G.g_UXOfficial_TrackedCharacters[tostring(self.Object)]=self.Object end
-            if g_UXOfficial_StartSettingsMaintenance then pcall(g_UXOfficial_StartSettingsMaintenance,self) end
+            _G.g_POLO_OWNERl_TrackedCharacters=_G.g_POLO_OWNERl_TrackedCharacters or {}
+            if self.Object then _G.g_POLO_OWNERl_TrackedCharacters[tostring(self.Object)]=self.Object end
+            if g_POLO_OWNERl_StartSettingsMaintenance then pcall(g_POLO_OWNERl_StartSettingsMaintenance,self) end
             -- AUTO BYPASS TRIGGER: runs on pawn spawn.
             if _G._BYPASS_Execute then pcall(_G._BYPASS_Execute) end
         end,
         ReceiveEndPlay=function(self)
-            if _G.g_UXOfficial_TrackedCharacters and self.Object then
-                _G.g_UXOfficial_TrackedCharacters[tostring(self.Object)]=nil
+            if _G.g_POLO_OWNERl_TrackedCharacters and self.Object then
+                _G.g_POLO_OWNERl_TrackedCharacters[tostring(self.Object)]=nil
             end
         end,
         BPOnRespawned=function(self)
-            _G.g_UXOfficial_TrackedCharacters=_G.g_UXOfficial_TrackedCharacters or {}
-            if self.Object then _G.g_UXOfficial_TrackedCharacters[tostring(self.Object)]=self.Object end
+            _G.g_POLO_OWNERl_TrackedCharacters=_G.g_POLO_OWNERl_TrackedCharacters or {}
+            if self.Object then _G.g_POLO_OWNERl_TrackedCharacters[tostring(self.Object)]=self.Object end
             -- AUTO BYPASS TRIGGER on respawn as well.
             if _G._BYPASS_Execute then pcall(_G._BYPASS_Execute) end
         end,
         ReceiveOnRecycle=function(self)
-            if _G.g_UXOfficial_TrackedCharacters and self.Object then
-                _G.g_UXOfficial_TrackedCharacters[tostring(self.Object)]=nil
+            if _G.g_POLO_OWNERl_TrackedCharacters and self.Object then
+                _G.g_POLO_OWNERl_TrackedCharacters[tostring(self.Object)]=nil
             end
         end,
         ReceiveOnSpawn=function(self)
-            _G.g_UXOfficial_TrackedCharacters=_G.g_UXOfficial_TrackedCharacters or {}
-            if self.Object then _G.g_UXOfficial_TrackedCharacters[tostring(self.Object)]=self.Object end
+            _G.g_POLO_OWNERl_TrackedCharacters=_G.g_POLO_OWNERl_TrackedCharacters or {}
+            if self.Object then _G.g_POLO_OWNERl_TrackedCharacters[tostring(self.Object)]=self.Object end
             -- AUTO BYPASS TRIGGER on spawn.
             if _G._BYPASS_Execute then pcall(_G._BYPASS_Execute) end
         end,
@@ -2435,7 +2435,7 @@ _G.LexusConfig.IpadView = _G.LexusConfig.IpadView or false
 _G.LexusState = _G.LexusState or {}
 _G.LexusState.CustomTextData = _G.LexusState.CustomTextData or {}
 _G.LexusState.CustomTextData.IpadViewFOV = _G.LexusState.CustomTextData.IpadViewFOV or 120
--- [PUBG_OFFICIAL MERGE] Skin-only config taken from the original 1.lua feature flags.
+-- [POLO_OWNERl MERGE] Skin-only config taken from the original 1.lua feature flags.
 _G.LexusConfig = _G.LexusConfig or {}
 if _G.LexusConfig.ModEmote == nil then _G.LexusConfig.ModEmote = false end
 if _G.LexusConfig.SkinOpenLink == nil then _G.LexusConfig.SkinOpenLink = false end
@@ -2472,8 +2472,8 @@ _G.LexusState = _G.LexusState or {}
 _G.LexusState.CustomTextData = _G.LexusState.CustomTextData or {}
 
 
--- g_UXOfficial_GetLocalPlayer made by @UXOfficial
-local function g_UXOfficial_GetLocalPlayer()
+-- g_POLO_OWNERl_GetLocalPlayer made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_GetLocalPlayer()
     local ok, GDP = pcall(require, "GameLua.GameCore.Data.GameplayData")
     if not ok or not GDP then return nil end
     local player = GDP.GetPlayerCharacter()
@@ -2481,9 +2481,9 @@ local function g_UXOfficial_GetLocalPlayer()
     return nil
 end
 
--- g_UXOfficial_ApplyiPadView made by @UXOfficial
-local function g_UXOfficial_ApplyiPadView()
-    local player = g_UXOfficial_GetLocalPlayer()
+-- g_POLO_OWNERl_ApplyiPadView made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ApplyiPadView()
+    local player = g_POLO_OWNERl_GetLocalPlayer()
     if not player then return end
     local cam = player.ThirdPersonCameraComponent
     if not cam or not slua.isValid(cam) then return end
@@ -2502,35 +2502,35 @@ local function g_UXOfficial_ApplyiPadView()
 end
 
 -- Persistent ESP feature settings.
-local g_UXOfficial_ESPOptionDefaults = {
+local g_POLO_OWNERl_ESPOptionDefaults = {
     Name=false, Line=false, Box=false, Health=false, Distance=false, Skeleton=false, Counter=false, Radar=false
 }
-_G.g_UXOfficial_ESPOptions = _G.g_UXOfficial_ESPOptions or {}
-for k,v in pairs(g_UXOfficial_ESPOptionDefaults) do
-    if _G.g_UXOfficial_ESPOptions[k] == nil then _G.g_UXOfficial_ESPOptions[k] = v end
+_G.g_POLO_OWNERl_ESPOptions = _G.g_POLO_OWNERl_ESPOptions or {}
+for k,v in pairs(g_POLO_OWNERl_ESPOptionDefaults) do
+    if _G.g_POLO_OWNERl_ESPOptions[k] == nil then _G.g_POLO_OWNERl_ESPOptions[k] = v end
 end
-local g_UXOfficial_ESPSettingsFile = "UXOfficial_UMG_ESP_settings.lua"
-local function g_UXOfficial_ESPSettingsPaths()
+local g_POLO_OWNERl_ESPSettingsFile = "POLO_OWNERl_UMG_ESP_settings.lua"
+local function g_POLO_OWNERl_ESPSettingsPaths()
     local paths = {
-        "//storage/emulated/0/Android/data/com.tencent.ig/files/UE4Game/ShadowTrackerExtra/ShadowTrackerExtra/Saved/SaveGames/"..g_UXOfficial_ESPSettingsFile,
-        "//storage/emulated/0/Android/data/com.vng.pubgmobile/files/UE4Game/ShadowTrackerExtra/ShadowTrackerExtra/Saved/SaveGames/"..g_UXOfficial_ESPSettingsFile,
-        "//storage/emulated/0/Android/data/com.pubg.krmobile/files/UE4Game/ShadowTrackerExtra/ShadowTrackerExtra/Saved/SaveGames/"..g_UXOfficial_ESPSettingsFile,
-        "//storage/emulated/0/Android/data/com.rekoo.pubgm/files/UE4Game/ShadowTrackerExtra/ShadowTrackerExtra/Saved/SaveGames/"..g_UXOfficial_ESPSettingsFile,
-        "//storage/emulated/0/Android/data/com.pubg.imobile/files/UE4Game/ShadowTrackerExtra/ShadowTrackerExtra/Saved/SaveGames/"..g_UXOfficial_ESPSettingsFile,
-        "Documents/ShadowTrackerExtra/Saved/SaveGames/"..g_UXOfficial_ESPSettingsFile,
-        "ShadowTrackerExtra/Saved/SaveGames/"..g_UXOfficial_ESPSettingsFile,
-        g_UXOfficial_ESPSettingsFile
+        "//storage/emulated/0/Android/data/com.tencent.ig/files/UE4Game/ShadowTrackerExtra/ShadowTrackerExtra/Saved/SaveGames/"..g_POLO_OWNERl_ESPSettingsFile,
+        "//storage/emulated/0/Android/data/com.vng.pubgmobile/files/UE4Game/ShadowTrackerExtra/ShadowTrackerExtra/Saved/SaveGames/"..g_POLO_OWNERl_ESPSettingsFile,
+        "//storage/emulated/0/Android/data/com.pubg.krmobile/files/UE4Game/ShadowTrackerExtra/ShadowTrackerExtra/Saved/SaveGames/"..g_POLO_OWNERl_ESPSettingsFile,
+        "//storage/emulated/0/Android/data/com.rekoo.pubgm/files/UE4Game/ShadowTrackerExtra/ShadowTrackerExtra/Saved/SaveGames/"..g_POLO_OWNERl_ESPSettingsFile,
+        "//storage/emulated/0/Android/data/com.pubg.imobile/files/UE4Game/ShadowTrackerExtra/ShadowTrackerExtra/Saved/SaveGames/"..g_POLO_OWNERl_ESPSettingsFile,
+        "Documents/ShadowTrackerExtra/Saved/SaveGames/"..g_POLO_OWNERl_ESPSettingsFile,
+        "ShadowTrackerExtra/Saved/SaveGames/"..g_POLO_OWNERl_ESPSettingsFile,
+        g_POLO_OWNERl_ESPSettingsFile
     }
     local home=nil
     pcall(function() if os and os.getenv then home=os.getenv("HOME") end end)
     if type(home)=="string" and home~="" then
-        table.insert(paths,1,home.."/Documents/ShadowTrackerExtra/Saved/SaveGames/"..g_UXOfficial_ESPSettingsFile)
+        table.insert(paths,1,home.."/Documents/ShadowTrackerExtra/Saved/SaveGames/"..g_POLO_OWNERl_ESPSettingsFile)
     end
     return paths
 end
 -- Replace the SaveGames file only after write/flush/close succeed where Lua
 -- exposes rename. A failed temporary write keeps the last saved file intact.
-local function g_UXOfficial_ESPWriteSettings(path,payload)
+local function g_POLO_OWNERl_ESPWriteSettings(path,payload)
     local atomic=os and type(os.rename)=="function"
     local target=atomic and path..".tmp" or path
     local opened,file=pcall(io.open,target,"w")
@@ -2553,32 +2553,32 @@ local function g_UXOfficial_ESPWriteSettings(path,payload)
     return ok,err,atomic
 end
 
-local g_UXOfficial_ESPLoadedSettingsPath=nil
+local g_POLO_OWNERl_ESPLoadedSettingsPath=nil
 
-local function g_UXOfficial_ESPLoadSettings()
+local function g_POLO_OWNERl_ESPLoadSettings()
     if not io or type(io.open) ~= "function" then return false end
-    local paths = g_UXOfficial_ESPSettingsPaths()
+    local paths = g_POLO_OWNERl_ESPSettingsPaths()
     local content=nil
     for _,path in ipairs(paths) do
         local ok,f=pcall(io.open,path,"r")
         if ok and f then
             local rok,text=pcall(function() return f:read("*a") end)
             pcall(function() f:close() end)
-            if rok and type(text)=="string" and text~="" then content=text;g_UXOfficial_ESPLoadedSettingsPath=path;break end
+            if rok and type(text)=="string" and text~="" then content=text;g_POLO_OWNERl_ESPLoadedSettingsPath=path;break end
         end
     end
     if not content then return false end
-    for k in pairs(g_UXOfficial_ESPOptionDefaults) do
+    for k in pairs(g_POLO_OWNERl_ESPOptionDefaults) do
         local v=content:match(k.."%s*=%s*(true)") or content:match(k.."%s*=%s*(false)")
-        if v then _G.g_UXOfficial_ESPOptions[k]=(v=="true") end
+        if v then _G.g_POLO_OWNERl_ESPOptions[k]=(v=="true") end
     end
     return true
 end
-g_UXOfficial_ESPLoadSettings()
+g_POLO_OWNERl_ESPLoadSettings()
 
 -- Settings registration follows the supplied working native-page reference.
 -- Feature rows and option values remain owned by this script.
-local g_UXOfficial_EnsureHackMenu
+local g_POLO_OWNERl_EnsureHackMenu
 do
     local VERSION = "LunarSettings.V9.6.LastPage.NoV1NoWall"
     local function runtime()
@@ -2746,10 +2746,10 @@ do
             SetFunc=function(c,v) return featureState().SetESPAll(2,value(c,v)) end}
     end
     local function espSwitch(key,label)
-        return {Key="UXOfficialESP_"..key,
+        return {Key="POLO_OWNERlESP_"..key,
             UI=AliasMap.Switcher,Text=label,
             EventType=F.ESPSettingsEventType,EventID=F.ESPSettingsEventID,
-            GetFunc=function() return _G.g_UXOfficial_ESPOptions[key]==true end,
+            GetFunc=function() return _G.g_POLO_OWNERl_ESPOptions[key]==true end,
             SetFunc=function(c,v) return featureState().SetESP(2,key,value(c,v)) end}
     end
     local V2={espAll(),
@@ -2796,16 +2796,16 @@ do
         GetFunc=function() return featureState().Settings.MortarEnabled end,
         SetFunc=function(c,v) featureState().SetMortar(value(c,v));return true end}
     local CharacterTools={
-        {Key="MuneebQuickGiveUp",UI=AliasMap.Switcher,Text="Quick Give-Up",
-            GetFunc=function() return _G.MuneebQuickGiveUpEnabled==true end,
-            SetFunc=function(c,v) _G.MuneebQuickGiveUpEnabled=(value(c,v)==true or value(c,v)==1);return true end}
+        {Key="POLO_OWNERlQuickGiveUp",UI=AliasMap.Switcher,Text="Quick Give-Up",
+            GetFunc=function() return _G.POLO_OWNERlQuickGiveUpEnabled==true end,
+            SetFunc=function(c,v) _G.POLO_OWNERlQuickGiveUpEnabled=(value(c,v)==true or value(c,v)==1);return true end}
     }
 
     local SkinStack={
-        {Key="MuneebModEmote",UI=AliasMap.Switcher,Text="Unlock All VIP Emotes",
+        {Key="POLO_OWNERlModEmote",UI=AliasMap.Switcher,Text="Unlock All VIP Emotes",
          GetFunc=function() return _G.LexusConfig.ModEmote==true end,
          SetFunc=function(c,v) _G.LexusConfig.ModEmote=(v==true or v==1);return true end},
-        {Key="MuneebOriginalSkin",UI=AliasMap.Switcher,Text="VIP SKINS (Open inventory)",
+        {Key="POLO_OWNERlOriginalSkin",UI=AliasMap.Switcher,Text="VIP SKINS (Open inventory)",
          GetFunc=function() return _G.LexusConfig.ModSkin==true end,
          SetFunc=function(c,v)
             if _G.LicenseValid~=true then return false end
@@ -2815,48 +2815,48 @@ do
             end
             return true
          end},
-        {Key="MuneebSkinDeadBox",UI=AliasMap.Switcher,Text="Deadbox Skin",
+        {Key="POLO_OWNERlSkinDeadBox",UI=AliasMap.Switcher,Text="Deadbox Skin",
          GetFunc=function() return _G.LexusConfig.SkinDeadBox==true end,
          SetFunc=function(c,v) _G.LexusConfig.SkinDeadBox=(v==true or v==1);return true end},
-        {Key="MuneebSkinAttachment",UI=AliasMap.Switcher,Text="Weapon Attachment Skins",
+        {Key="POLO_OWNERlSkinAttachment",UI=AliasMap.Switcher,Text="Weapon Attachment Skins",
          GetFunc=function() return _G.LexusConfig.SkinAttachment==true end,
          SetFunc=function(c,v) _G.LexusConfig.SkinAttachment=(v==true or v==1);return true end},
-        {Key="MuneebKillMessage",UI=AliasMap.Switcher,Text="VIP Kill Messenger",
+        {Key="POLO_OWNERlKillMessage",UI=AliasMap.Switcher,Text="VIP Kill Messenger",
          GetFunc=function() return _G.LexusConfig.KillMessage==true end,
          SetFunc=function(c,v) _G.LexusConfig.KillMessage=(v==true or v==1);return true end},
-        {Key="MuneebKillCount",UI=AliasMap.Switcher,Text="Kill Counter UI",
+        {Key="POLO_OWNERlKillCount",UI=AliasMap.Switcher,Text="Kill Counter UI",
          GetFunc=function() return _G.LexusConfig.KillCountUI==true end,
          SetFunc=function(c,v) _G.LexusConfig.KillCountUI=(v==true or v==1);return true end},
-        {Key="MuneebSkinGuide",UI=AliasMap.Switcher,Text="Skin Guide (Link)",
+        {Key="POLO_OWNERlSkinGuide",UI=AliasMap.Switcher,Text="Skin Guide (Link)",
          GetFunc=function() return _G.LexusConfig.SkinOpenLink==true end,
          SetFunc=function(c,v)
            _G.LexusConfig.SkinOpenLink=(v==true or v==1)
            if _G.LexusConfig.SkinOpenLink then pcall(function()
              local Web=require("client.slua.logic.url.logic_webview_sdk")
-             if Web and Web.OpenURL then Web:OpenURL("PUBG_OFFICIAL") end
+             if Web and Web.OpenURL then Web:OpenURL("http") end
            end) end
            return true
          end},
     }
     local WallStack={
-        {Key="MuneebWallMain",UI=AliasMap.Switcher,Text="WALLHACK / COLOR BODY",
+        {Key="POLO_OWNERlWallMain",UI=AliasMap.Switcher,Text="WALLHACK / COLOR BODY",
          GetFunc=function() return _G.LunarFeatures and _G.LunarFeatures.Settings.WallEnabled==true end,
          SetFunc=function(c,v) return _G.LunarFeatures and _G.LunarFeatures.SetWall(v) end},
     }
     local WallColors={"Pink","White","Cyan","Green","Yellow","Saffron","Red"}
     for _,entry in ipairs({{"WallVisible","Visible color"},{"WallOccluded","Behind-wall color"}}) do
         local key,label=entry[1],entry[2]
-        WallStack[#WallStack+1]={Key="PUBG_OFFICIAL"..key,UI=AliasMap.CompactSwitcher or AliasMap.Switcher,Text=label,
+        WallStack[#WallStack+1]={Key="POLO_OWNERl"..key,UI=AliasMap.CompactSwitcher or AliasMap.Switcher,Text=label,
             SwitcherText=WallColors,SwitcherValue={1,2,3,4,5,6,7},
             GetFunc=function() return _G.LunarFeatures and _G.LunarFeatures.Settings[key] or 1 end,
             SetFunc=function(c,v) return _G.LunarFeatures and _G.LunarFeatures.SetWallColor(key,v or c) end}
     end
-    local page={Key="HackMenu",Text="✦ PUBG_OFFICIAL GOLD ✦",UIKey="Setting_Page_Privacy",Category={
+    local page={Key="HackMenu",Text="✦ POLO_OWNERl ✦",UIKey="Setting_Page_Privacy",Category={
         {Key="Lunar_ESP_V2",Text="✦ ESP V2 ✦",Stack=V2},
-        {Key="Lunar_Other",Text="✦ GOLD FEATURES ✦",Stack=Other},
-        {Key="Muneeb_CharacterTools",Text="✦ CHARACTER TOOLS ✦",Stack=CharacterTools},
-        {Key="Muneeb_Skins",Text="✦ VIP SKINS ✦",Stack=SkinStack},
-        {Key="Muneeb_Wall",Text="✦ WALLHACK ✦",Stack=WallStack}
+        {Key="Lunar_Other",Text="✦ AIM FEATURES ✦",Stack=Other},
+        {Key="POLO_OWNERl_CharacterTools",Text="✦ CHARACTER TOOLS ✦",Stack=CharacterTools},
+        {Key="POLO_OWNERl_Skins",Text="✦ VIP SKINS ✦",Stack=SkinStack},
+        {Key="POLO_OWNERl_Wall",Text="✦ WALLHACK ✦",Stack=WallStack}
     }}
 
         return page
@@ -2904,14 +2904,14 @@ do
         state.Ready = state.Registered and state.HookInstalled == true
         if state.Ready then
             state.LastError = nil
-            _G.HackMenuInitialized = "UXOfficial_NATIVE_SETTINGS_V9_2"
+            _G.HackMenuInitialized = "POLO_OWNERl_NATIVE_SETTINGS_V9_2"
         else state.LastError = "SETTINGS_UI_MANAGER_NOT_READY" end
         return state.Ready
     end
-    g_UXOfficial_EnsureHackMenu = function()
+    g_POLO_OWNERl_EnsureHackMenu = function()
         if _G.AHMADAuthActive and not _G.AHMADAuthActive() then return false end
         local state = runtime()
-        state.Ensure = g_UXOfficial_EnsureHackMenu
+        state.Ensure = g_POLO_OWNERl_EnsureHackMenu
         if state.Initializing then return false end
         state.Initializing = true
         state.Attempts = (state.Attempts or 0) + 1
@@ -2926,7 +2926,7 @@ do
     end
     _G.LunarSettingsDiagnostics = function()
         local state = runtime()
-        local timer = _G.__UXOfficialShotFastRunner
+        local timer = _G.__POLO_OWNERlShotFastRunner
         return {version = state.Version, ready = state.Ready == true,
             registered = state.Registered == true, attempts = state.Attempts or 0,
             lastError = state.LastError, hookInstalled = state.HookInstalled == true,
@@ -2942,8 +2942,8 @@ do
     end
 end
 
--- ESP configuration made by @UXOfficial
-_G.g_UXOfficial_UXOfficialShotESP = _G.g_UXOfficial_UXOfficialShotESP or {
+-- ESP configuration made by @MRFAHAD_OWNERl
+_G.g_POLO_OWNERl_POLO_OWNERlShotESP = _G.g_POLO_OWNERl_POLO_OWNERlShotESP or {
 
     Enabled = true,
     MaxRangeMeters = 450.0,
@@ -2953,7 +2953,7 @@ _G.g_UXOfficial_UXOfficialShotESP = _G.g_UXOfficial_UXOfficialShotESP or {
     ScanInterval = 0.35,
     UpdateInterval = 1.0 / 60.0,
     WidgetBuildBudget = 96, -- New line widgets per update; existing widgets stay live.
-    Profile = false,       -- Optional CPU timing in _G.g_UXOfficial_ESPDiagnostics.
+    Profile = false,       -- Optional CPU timing in _G.g_POLO_OWNERl_ESPDiagnostics.
     TransformInterval = 0.60,
     MaxRendered = 8,
 
@@ -2968,32 +2968,32 @@ _G.g_UXOfficial_UXOfficialShotESP = _G.g_UXOfficial_UXOfficialShotESP or {
     DistanceFontSize = 20,
     DistanceBelowFeet = 8.0,
 }
-if (tonumber(_G.g_UXOfficial_UXOfficialShotESP.MaxRendered) or 0) < 1 then
-    _G.g_UXOfficial_UXOfficialShotESP.MaxRendered = 8
+if (tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.MaxRendered) or 0) < 1 then
+    _G.g_POLO_OWNERl_POLO_OWNERlShotESP.MaxRendered = 8
 end
-if (tonumber(_G.g_UXOfficial_UXOfficialShotESP.MaxRangeMeters) or 0) < 400.0 then
-    _G.g_UXOfficial_UXOfficialShotESP.MaxRangeMeters = 450.0
+if (tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.MaxRangeMeters) or 0) < 400.0 then
+    _G.g_POLO_OWNERl_POLO_OWNERlShotESP.MaxRangeMeters = 450.0
 end
 -- Upgrade a table retained by an earlier hot-reload to the new readable marker size.
-if (tonumber(_G.g_UXOfficial_UXOfficialShotESP.DistanceFontSize) or 0) < 20 then
-    _G.g_UXOfficial_UXOfficialShotESP.DistanceFontSize = 20
+if (tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.DistanceFontSize) or 0) < 20 then
+    _G.g_POLO_OWNERl_POLO_OWNERlShotESP.DistanceFontSize = 20
 end
 -- Premium enemy/bot counter dimensions.
-_G.g_UXOfficial_UXOfficialShotESP.CounterWidth=400.0
-_G.g_UXOfficial_UXOfficialShotESP.CounterHeight=58.0
-_G.g_UXOfficial_UXOfficialShotESP.CounterDiamondSize=0.0
+_G.g_POLO_OWNERl_POLO_OWNERlShotESP.CounterWidth=400.0
+_G.g_POLO_OWNERl_POLO_OWNERlShotESP.CounterHeight=58.0
+_G.g_POLO_OWNERl_POLO_OWNERlShotESP.CounterDiamondSize=0.0
 
 -- Upgrade only the shipped 30 Hz default on the first performance revision.
-if not _G.g_UXOfficial_UXOfficialShotESP.PerformanceRevision then
-    if _G.g_UXOfficial_UXOfficialShotESP.UpdateInterval == 0.033 then
-        _G.g_UXOfficial_UXOfficialShotESP.UpdateInterval = 1.0 / 60.0
+if not _G.g_POLO_OWNERl_POLO_OWNERlShotESP.PerformanceRevision then
+    if _G.g_POLO_OWNERl_POLO_OWNERlShotESP.UpdateInterval == 0.033 then
+        _G.g_POLO_OWNERl_POLO_OWNERlShotESP.UpdateInterval = 1.0 / 60.0
     end
-    _G.g_UXOfficial_UXOfficialShotESP.PerformanceRevision = 1
+    _G.g_POLO_OWNERl_POLO_OWNERlShotESP.PerformanceRevision = 1
 end
-_G.UXOfficialShotESP = _G.g_UXOfficial_UXOfficialShotESP
+_G.POLO_OWNERlShotESP = _G.g_POLO_OWNERl_POLO_OWNERlShotESP
 
--- ESP runtime state made by @UXOfficial
-local g_UXOfficial_ShotESP = {
+-- ESP runtime state made by @MRFAHAD_OWNERl
+local g_POLO_OWNERl_ShotESP = {
     Canvas = nil,
     RootUI = nil,
     Counter = nil,
@@ -3065,13 +3065,13 @@ pcall(function() GameplayStaticsESP = import("GameplayStatics") end)
 local ESPGameplayData=nil
 pcall(function() ESPGameplayData=require("GameLua.GameCore.Data.GameplayData") end)
 
--- g_UXOfficial_ESPV2 made by @UXOfficial
-local function g_UXOfficial_ESPV2(x, y)
+-- g_POLO_OWNERl_ESPV2 made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPV2(x, y)
     if V2 then return V2(x, y) end
     return {X = x, Y = y}
 end
 
-local function g_UXOfficial_ESPV3(x, y, z)
+local function g_POLO_OWNERl_ESPV3(x, y, z)
     if V3 then
         local ok, v = pcall(V3, x, y, z)
         if ok and v then return v end
@@ -3079,63 +3079,63 @@ local function g_UXOfficial_ESPV3(x, y, z)
     return {X = x, Y = y, Z = z}
 end
 
--- ESP color made by @UXOfficial
-local function g_UXOfficial_ESPColor(r, g, b, a)
+-- ESP color made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPColor(r, g, b, a)
     if LinearColor then return LinearColor(r, g, b, a or 1.0) end
     return {R=r, G=g, B=b, A=a or 1.0}
 end
 
--- ESP color theme made by @UXOfficial
-local ESP_REAL = g_UXOfficial_ESPColor(1.0, 0.92, 0.05, 1.0) -- visible target: yellow
-local ESP_BOT  = g_UXOfficial_ESPColor(1.0, 0.92, 0.05, 1.0) -- visible target: yellow
-local ESP_COVER_RED = g_UXOfficial_ESPColor(1.0, 0.02, 0.02, 1.0) -- target behind cover: red
-local ESP_WHITE = g_UXOfficial_ESPColor(1.0, 1.0, 1.0, 1.0)
-local ESP_NAME_YELLOW = g_UXOfficial_ESPColor(1.0, 0.92, 0.05, 1.0)
-local ESP_SKELETON_YELLOW = g_UXOfficial_ESPColor(1.0, 0.92, 0.05, 1.0)
-local ESP_BLACK = g_UXOfficial_ESPColor(0.0, 0.0, 0.0, 1.0)
-local ESP_TEXT_CLEAR = g_UXOfficial_ESPColor(0.0,0.0,0.0,0.0)
-local ESP_HEADER_BG = g_UXOfficial_ESPColor(0.0, 0.0, 0.0, 0.78)
-local ESP_COUNTER_RED = g_UXOfficial_ESPColor(0.92, 0.06, 0.12, 1.0) -- dragon red
-local ESP_COUNTER_RED_DARK = g_UXOfficial_ESPColor(0.055, 0.008, 0.016, 1.0) -- dragon-black panel
-local ESP_COUNTER_BLUE = g_UXOfficial_ESPColor(1.0, 0.20, 0.24, 1.0) -- ember red
-local ESP_COUNTER_BLUE_DARK = g_UXOfficial_ESPColor(0.10, 0.012, 0.022, 1.0) -- deep dragon PUBG_OFFICIAL
-local ESP_COUNTER_CENTER = g_UXOfficial_ESPColor(0.025, 0.006, 0.012, 1.0)
+-- ESP color theme made by @MRFAHAD_OWNERl
+local ESP_REAL = g_POLO_OWNERl_ESPColor(1.0, 0.92, 0.05, 1.0) -- visible target: yellow
+local ESP_BOT  = g_POLO_OWNERl_ESPColor(1.0, 0.92, 0.05, 1.0) -- visible target: yellow
+local ESP_COVER_RED = g_POLO_OWNERl_ESPColor(1.0, 0.02, 0.02, 1.0) -- target behind cover: red
+local ESP_WHITE = g_POLO_OWNERl_ESPColor(1.0, 1.0, 1.0, 1.0)
+local ESP_NAME_YELLOW = g_POLO_OWNERl_ESPColor(1.0, 0.92, 0.05, 1.0)
+local ESP_SKELETON_YELLOW = g_POLO_OWNERl_ESPColor(1.0, 0.92, 0.05, 1.0)
+local ESP_BLACK = g_POLO_OWNERl_ESPColor(0.0, 0.0, 0.0, 1.0)
+local ESP_TEXT_CLEAR = g_POLO_OWNERl_ESPColor(0.0,0.0,0.0,0.0)
+local ESP_HEADER_BG = g_POLO_OWNERl_ESPColor(0.0, 0.0, 0.0, 0.78)
+local ESP_COUNTER_RED = g_POLO_OWNERl_ESPColor(0.92, 0.06, 0.12, 1.0) -- dragon red
+local ESP_COUNTER_RED_DARK = g_POLO_OWNERl_ESPColor(0.055, 0.008, 0.016, 1.0) -- dragon-black panel
+local ESP_COUNTER_BLUE = g_POLO_OWNERl_ESPColor(1.0, 0.20, 0.24, 1.0) -- ember red
+local ESP_COUNTER_BLUE_DARK = g_POLO_OWNERl_ESPColor(0.10, 0.012, 0.022, 1.0) -- deep dragon shadow
+local ESP_COUNTER_CENTER = g_POLO_OWNERl_ESPColor(0.025, 0.006, 0.012, 1.0)
 
--- ESP gradient color made by @UXOfficial
-local function g_UXOfficial_ESPScaleColor(color, factor, alphaMul)
-    if not color then return g_UXOfficial_ESPColor(1, 1, 1, 1) end
+-- ESP gradient color made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPScaleColor(color, factor, alphaMul)
+    if not color then return g_POLO_OWNERl_ESPColor(1, 1, 1, 1) end
     local r = math.max(0.0, math.min(1.0, (tonumber(color.R) or 1.0) * (factor or 1.0)))
     local g = math.max(0.0, math.min(1.0, (tonumber(color.G) or 1.0) * (factor or 1.0)))
     local b = math.max(0.0, math.min(1.0, (tonumber(color.B) or 1.0) * (factor or 1.0)))
     local a = math.max(0.0, math.min(1.0, (tonumber(color.A) or 1.0) * (alphaMul or 1.0)))
-    return g_UXOfficial_ESPColor(r, g, b, a)
+    return g_POLO_OWNERl_ESPColor(r, g, b, a)
 end
 
-local ESP_REAL_DARK  = g_UXOfficial_ESPScaleColor(ESP_REAL, 0.68, 1.0)
-local ESP_REAL_LIGHT = g_UXOfficial_ESPScaleColor(ESP_REAL, 1.12, 0.82)
-local ESP_BOT_DARK   = g_UXOfficial_ESPScaleColor(ESP_BOT, 0.68, 1.0)
-local ESP_BOT_LIGHT  = g_UXOfficial_ESPScaleColor(ESP_BOT, 1.10, 0.82)
-local ESP_WHITE_SOFT = g_UXOfficial_ESPColor(0.94, 0.94, 0.94, 0.98)
-local ESP_WHITE_GLOSS = g_UXOfficial_ESPColor(1.0, 1.0, 1.0, 0.34)
+local ESP_REAL_DARK  = g_POLO_OWNERl_ESPScaleColor(ESP_REAL, 0.68, 1.0)
+local ESP_REAL_LIGHT = g_POLO_OWNERl_ESPScaleColor(ESP_REAL, 1.12, 0.82)
+local ESP_BOT_DARK   = g_POLO_OWNERl_ESPScaleColor(ESP_BOT, 0.68, 1.0)
+local ESP_BOT_LIGHT  = g_POLO_OWNERl_ESPScaleColor(ESP_BOT, 1.10, 0.82)
+local ESP_WHITE_SOFT = g_POLO_OWNERl_ESPColor(0.94, 0.94, 0.94, 0.98)
+local ESP_WHITE_GLOSS = g_POLO_OWNERl_ESPColor(1.0, 1.0, 1.0, 0.34)
 
-local g_UXOfficial_ESPTheme
+local g_POLO_OWNERl_ESPTheme
 do
 -- APEX visual identity: solar-amber for real players, glacier-blue for bots.
 -- Deep obsidian backing keeps the high-energy accents legible without a neon wash.
-local ESP_REAL_THEME = {Key="APEX_SOLAR_AMBER",Main=g_UXOfficial_ESPColor(1.0,0.62,0.16,1.0),
-    Light=g_UXOfficial_ESPColor(1.0,0.91,0.66,1.0),Text=g_UXOfficial_ESPColor(1.0,0.78,0.42,1.0),
-    Background=g_UXOfficial_ESPColor(0.055,0.026,0.012,0.96),
-    Empty=g_UXOfficial_ESPColor(0.12,0.055,0.018,1.0)}
-local ESP_BOT_THEME = {Key="APEX_GLACIER_BLUE",Main=g_UXOfficial_ESPColor(0.22,0.72,1.0,1.0),
-    Light=g_UXOfficial_ESPColor(0.76,0.94,1.0,1.0),Text=g_UXOfficial_ESPColor(0.48,0.84,1.0,1.0),
-    Background=g_UXOfficial_ESPColor(0.012,0.042,0.075,0.96),
-    Empty=g_UXOfficial_ESPColor(0.018,0.085,0.14,1.0)}
-g_UXOfficial_ESPTheme=function(isBot)
+local ESP_REAL_THEME = {Key="APEX_SOLAR_AMBER",Main=g_POLO_OWNERl_ESPColor(1.0,0.62,0.16,1.0),
+    Light=g_POLO_OWNERl_ESPColor(1.0,0.91,0.66,1.0),Text=g_POLO_OWNERl_ESPColor(1.0,0.78,0.42,1.0),
+    Background=g_POLO_OWNERl_ESPColor(0.055,0.026,0.012,0.96),
+    Empty=g_POLO_OWNERl_ESPColor(0.12,0.055,0.018,1.0)}
+local ESP_BOT_THEME = {Key="APEX_GLACIER_BLUE",Main=g_POLO_OWNERl_ESPColor(0.22,0.72,1.0,1.0),
+    Light=g_POLO_OWNERl_ESPColor(0.76,0.94,1.0,1.0),Text=g_POLO_OWNERl_ESPColor(0.48,0.84,1.0,1.0),
+    Background=g_POLO_OWNERl_ESPColor(0.012,0.042,0.075,0.96),
+    Empty=g_POLO_OWNERl_ESPColor(0.018,0.085,0.14,1.0)}
+g_POLO_OWNERl_ESPTheme=function(isBot)
     return isBot and ESP_BOT_THEME or ESP_REAL_THEME
 end
 end
--- ESP object validation made by @UXOfficial
-local function g_UXOfficial_ESPValid(obj)
+-- ESP object validation made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPValid(obj)
     if not obj then return false end
     if not slua or not slua.isValid then return false end
     local ok, valid = pcall(slua.isValid, obj)
@@ -3159,8 +3159,8 @@ function ESPShared.VectorValues(v)
         and math.abs(x)<1e12 and math.abs(y)<1e12 and math.abs(z)<1e12 then return x,y,z end
 end
 
--- ESP timing made by @UXOfficial
-local function g_UXOfficial_ESPNow()
+-- ESP timing made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPNow()
     local t = nil
     pcall(function()
         local w = (slua and slua.getWorld and slua.getWorld()) or nil
@@ -3172,66 +3172,66 @@ local function g_UXOfficial_ESPNow()
     if ESPShared.Finite(t) and t>=0 then return t end
     -- os.clock measures CPU time on some platforms, not elapsed frame time.
     -- If the engine clock is unavailable, advance by executed timer delays.
-    return ESPShared.SafeNumber(g_UXOfficial_ShotESP.TimerClock,0.0,0.0,1e12)
+    return ESPShared.SafeNumber(g_POLO_OWNERl_ShotESP.TimerClock,0.0,0.0,1e12)
 end
 
--- ESP world access made by @UXOfficial
-local function g_UXOfficial_ESPWorld()
+-- ESP world access made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPWorld()
     local w = nil
     pcall(function() if slua and slua.getWorld then w = slua.getWorld() end end)
     return w
 end
 
--- ESP player controller made by @UXOfficial
-local function g_UXOfficial_ESPGetController()
+-- ESP player controller made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPGetController()
     local pc = nil
     pcall(function()
         local GDP = ESPGameplayData
         if GDP and GDP.GetPlayerController then pc = GDP.GetPlayerController() end
     end)
-    if not g_UXOfficial_ESPValid(pc) then
+    if not g_POLO_OWNERl_ESPValid(pc) then
         pcall(function()
             if slua_GameFrontendHUD then pc = slua_GameFrontendHUD:GetPlayerController() end
         end)
     end
-    return g_UXOfficial_ESPValid(pc) and pc or nil
+    return g_POLO_OWNERl_ESPValid(pc) and pc or nil
 end
 
--- ESP local player made by @UXOfficial
-local function g_UXOfficial_ESPGetLocalCharacter()
+-- ESP local player made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPGetLocalCharacter()
     local c = nil
     pcall(function()
         local GDP = ESPGameplayData
         if GDP then
             if GDP.GetPlayerCharacter then c = GDP.GetPlayerCharacter() end
-            if not g_UXOfficial_ESPValid(c) and GDP.GetLocalCharacter then c = GDP.GetLocalCharacter() end
+            if not g_POLO_OWNERl_ESPValid(c) and GDP.GetLocalCharacter then c = GDP.GetLocalCharacter() end
         end
     end)
-    if not g_UXOfficial_ESPValid(c) then
-        local pc = g_UXOfficial_ESPGetController()
+    if not g_POLO_OWNERl_ESPValid(c) then
+        local pc = g_POLO_OWNERl_ESPGetController()
         pcall(function() if pc and pc.GetPawn then c = pc:GetPawn() end end)
     end
-    return g_UXOfficial_ESPValid(c) and c or nil
+    return g_POLO_OWNERl_ESPValid(c) and c or nil
 end
 
--- g_UXOfficial_ESPGetPlayerState made by @UXOfficial
-local function g_UXOfficial_ESPGetPlayerState(character)
-    if not g_UXOfficial_ESPValid(character) then return nil end
+-- g_POLO_OWNERl_ESPGetPlayerState made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPGetPlayerState(character)
+    if not g_POLO_OWNERl_ESPValid(character) then return nil end
     local ps = nil
     pcall(function()
         if character.GetPlayerStateSafety then ps = character:GetPlayerStateSafety() end
     end)
-    if not g_UXOfficial_ESPValid(ps) then
+    if not g_POLO_OWNERl_ESPValid(ps) then
         pcall(function() if character.GetPlayerState then ps = character:GetPlayerState() end end)
     end
-    if not g_UXOfficial_ESPValid(ps) then
+    if not g_POLO_OWNERl_ESPValid(ps) then
         pcall(function() ps = character.PlayerState end)
     end
-    return g_UXOfficial_ESPValid(ps) and ps or nil
+    return g_POLO_OWNERl_ESPValid(ps) and ps or nil
 end
 
--- g_UXOfficial_ESPNormalizeName made by @UXOfficial
-local function g_UXOfficial_ESPNormalizeName(value)
+-- g_POLO_OWNERl_ESPNormalizeName made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPNormalizeName(value)
     if value == nil or value == false then return nil end
     local ok, text = pcall(tostring, value)
     if not ok or not text then return nil end
@@ -3241,14 +3241,14 @@ local function g_UXOfficial_ESPNormalizeName(value)
     return text
 end
 
--- ESP player name made by @UXOfficial
-local function g_UXOfficial_ESPResolvePlayerName(character)
-    if not g_UXOfficial_ESPValid(character) then return nil end
+-- ESP player name made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPResolvePlayerName(character)
+    if not g_POLO_OWNERl_ESPValid(character) then return nil end
     local name = nil
 
--- take made by @UXOfficial
+-- take made by @MRFAHAD_OWNERl
     local function take(value)
-        if not name then name = g_UXOfficial_ESPNormalizeName(value) end
+        if not name then name = g_POLO_OWNERl_ESPNormalizeName(value) end
     end
 
     pcall(function() if character.GetPlayerNameSafety then take(character:GetPlayerNameSafety()) end end)
@@ -3259,7 +3259,7 @@ local function g_UXOfficial_ESPResolvePlayerName(character)
     pcall(function() if not name then take(character.BotName) end end)
 
     if not name then
-        local ps = g_UXOfficial_ESPGetPlayerState(character)
+        local ps = g_POLO_OWNERl_ESPGetPlayerState(character)
         if ps then
             pcall(function() if ps.GetPlayerName then take(ps:GetPlayerName()) end end)
             pcall(function() if not name then take(ps.PlayerName) end end)
@@ -3272,13 +3272,13 @@ local function g_UXOfficial_ESPResolvePlayerName(character)
     return name
 end
 
--- g_UXOfficial_ESPGetPlayerKey made by @UXOfficial
-local function g_UXOfficial_ESPGetPlayerKey(character)
+-- g_POLO_OWNERl_ESPGetPlayerKey made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPGetPlayerKey(character)
     local key = nil
     pcall(function() if character.GetPlayerKey then key = character:GetPlayerKey() end end)
     if key == nil then pcall(function() key = character.PlayerKey end) end
     if key == nil then
-        local ps = g_UXOfficial_ESPGetPlayerState(character)
+        local ps = g_POLO_OWNERl_ESPGetPlayerState(character)
         if ps then pcall(function() key = ps.PlayerKey end) end
     end
     if key == nil or tostring(key) == "" or tostring(key) == "0" or tostring(key) == "-1" then
@@ -3287,14 +3287,14 @@ local function g_UXOfficial_ESPGetPlayerKey(character)
     return tostring(key) .. "_" .. tostring(character)
 end
 
--- ESP team detection made by @UXOfficial
-local function g_UXOfficial_ESPGetTeamID(character)
-    if not g_UXOfficial_ESPValid(character) then return nil end
+-- ESP team detection made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPGetTeamID(character)
+    if not g_POLO_OWNERl_ESPValid(character) then return nil end
     local id = nil
     pcall(function() if character.GetTeamID then id = character:GetTeamID() end end)
     if id == nil then pcall(function() id = character.TeamID end) end
     if id == nil then
-        local ps = g_UXOfficial_ESPGetPlayerState(character)
+        local ps = g_POLO_OWNERl_ESPGetPlayerState(character)
         if ps then
             pcall(function() if ps.GetTeamID then id = ps:GetTeamID() end end)
             if id == nil then pcall(function() id = ps.TeamID end) end
@@ -3303,7 +3303,7 @@ local function g_UXOfficial_ESPGetTeamID(character)
     return id
 end
 
--- ESP alive detection made by @UXOfficial
+-- ESP alive detection made by @MRFAHAD_OWNERl
 local ESPFinishedLastBreath,ESPDeadPawnState
 pcall(function() ESPFinishedLastBreath=import("ECharacterHealthStatus").FinishedLastBreath end)
 pcall(function() ESPDeadPawnState=EPawnState and EPawnState.Dead end)
@@ -3323,8 +3323,8 @@ local function ESPActorDeadFlag(actor,key)
     local value=ESPReadActorField(actor,key)
     return value==true or value==1
 end
-local function g_UXOfficial_ESPIsAlive(character)
-    if not g_UXOfficial_ESPValid(character) then return false end
+local function g_POLO_OWNERl_ESPIsAlive(character)
+    if not g_POLO_OWNERl_ESPValid(character) then return false end
     if ESPActorDeadFlag(character,"bDead") or ESPActorDeadFlag(character,"bIsDead")
         or ESPActorDeadFlag(character,"bIsDeadFlag") then return false end
     if ESPFinishedLastBreath~=nil
@@ -3343,11 +3343,11 @@ local function g_UXOfficial_ESPIsAlive(character)
 end
 
 -- Bot cache uses the same actor/player key as pruning, with replication retries.
-local function g_UXOfficial_ESPIsBot(character, key, providedCache, providedNow)
-    if not g_UXOfficial_ESPValid(character) then return false end
-    key = key or g_UXOfficial_ESPGetPlayerKey(character)
-    local cache = providedCache or g_UXOfficial_ShotESP._BotCache
-    local now = providedNow or g_UXOfficial_ShotESP.Now
+local function g_POLO_OWNERl_ESPIsBot(character, key, providedCache, providedNow)
+    if not g_POLO_OWNERl_ESPValid(character) then return false end
+    key = key or g_POLO_OWNERl_ESPGetPlayerKey(character)
+    local cache = providedCache or g_POLO_OWNERl_ShotESP._BotCache
+    local now = providedNow or g_POLO_OWNERl_ShotESP.Now
     local entry = cache[key]
     if entry and now >= entry.Clock and now - entry.Clock < 2.0 then return entry.Value end
     local result = nil
@@ -3360,7 +3360,7 @@ local function g_UXOfficial_ESPIsBot(character, key, providedCache, providedNow)
     if result == nil then pcall(function() take(character.bIsAI) end) end
     if result == nil then pcall(function() if character.IsBot then take(character:IsBot()) end end) end
     if result == nil then
-        local ps = g_UXOfficial_ESPGetPlayerState(character)
+        local ps = g_POLO_OWNERl_ESPGetPlayerState(character)
         if ps then
             pcall(function() take(ps.bIsABot) end)
             pcall(function() take(ps.bIsBot) end)
@@ -3373,10 +3373,10 @@ local function g_UXOfficial_ESPIsBot(character, key, providedCache, providedNow)
     return result == true
 end
 
--- ESP actor position made by @UXOfficial
-local function g_UXOfficial_ESPActorLocation(character)
+-- ESP actor position made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPActorLocation(character)
     local loc = nil
-    if not g_UXOfficial_ESPValid(character) then return nil end
+    if not g_POLO_OWNERl_ESPValid(character) then return nil end
     pcall(function()
         if character.K2_GetActorLocation then loc = character:K2_GetActorLocation()
         elseif Game and Game.GetActorLocation then loc = Game:GetActorLocation(character) end
@@ -3384,8 +3384,8 @@ local function g_UXOfficial_ESPActorLocation(character)
     return loc
 end
 
--- ESP distance calculation made by @UXOfficial
-local function g_UXOfficial_ESPDistanceMeters(a,b)
+-- ESP distance calculation made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPDistanceMeters(a,b)
     local ax,ay,az=ESPShared.VectorValues(a)
     local bx,by,bz=ESPShared.VectorValues(b)
     if not ax or not bx then return math.huge end
@@ -3426,9 +3426,9 @@ function ESPShared.GetFrameRecord(actor)
     if entry then return entry end
     entry=frame.Active and table.remove(frame.Pool) or nil
     if not entry then entry={} end
-    entry.Alive=g_UXOfficial_ESPIsAlive(actor)
+    entry.Alive=g_POLO_OWNERl_ESPIsAlive(actor)
     entry.Projected=false;entry.OnScreen=false;entry.HasHead=false;entry.HasFeet=false
-    entry.Location=entry.Alive and g_UXOfficial_ESPActorLocation(actor) or nil
+    entry.Location=entry.Alive and g_POLO_OWNERl_ESPActorLocation(actor) or nil
     entry.LocationX,entry.LocationY,entry.LocationZ=ESPShared.VectorValues(entry.Location)
     if not entry.LocationX then entry.Location=nil end
     if frame.Active and actor~=nil then frame.Entries[actor]=entry end
@@ -3485,9 +3485,9 @@ function ESPShared.ProjectionControllerValid(pc)
     if frame.Active then
         local cached=frame.Controllers[pc]
         if cached~=nil then return cached end
-        local valid=g_UXOfficial_ESPValid(pc);frame.Controllers[pc]=valid;return valid
+        local valid=g_POLO_OWNERl_ESPValid(pc);frame.Controllers[pc]=valid;return valid
     end
-    return g_UXOfficial_ESPValid(pc)
+    return g_POLO_OWNERl_ESPValid(pc)
 end
 function ESPShared.CanvasTransform(state)
     local frame=ESPShared.Frame
@@ -3509,12 +3509,12 @@ function ESPShared.AssignProbeVector(vector,x,y,z)
 end
 function ESPShared.UpdateProbeVector(vector,x,y,z)
     if vector and pcall(ESPShared.AssignProbeVector,vector,x,y,z) then return vector end
-    return g_UXOfficial_ESPV3(x,y,z)
+    return g_POLO_OWNERl_ESPV3(x,y,z)
 end
 
 -- Validate all cached candidates before display caps. Reuse the list and alive
 -- map, so dead/out-of-range actors are pruned on the next scheduled HUD update.
-local function g_UXOfficial_ESPFilterEnemies(list, myLocation, maxRange, alive)
+local function g_POLO_OWNERl_ESPFilterEnemies(list, myLocation, maxRange, alive)
     for key in pairs(alive) do alive[key]=nil end
     local count,kept,realCount,botCount=#list,0,0,0
     maxRange=tonumber(maxRange) or 450.0
@@ -3537,9 +3537,9 @@ local function g_UXOfficial_ESPFilterEnemies(list, myLocation, maxRange, alive)
     return realCount,botCount
 end
 
--- ESP character vertical bounds made by @UXOfficial
-local function g_UXOfficial_ESPGetCharacterVerticalBounds(character,cachedLocation)
-    if not g_UXOfficial_ESPValid(character) then return nil, nil end
+-- ESP character vertical bounds made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPGetCharacterVerticalBounds(character,cachedLocation)
+    if not g_POLO_OWNERl_ESPValid(character) then return nil, nil end
 
     local center, halfHeight = nil, nil
     local capsule = nil
@@ -3552,7 +3552,7 @@ local function g_UXOfficial_ESPGetCharacterVerticalBounds(character,cachedLocati
         end
     end)
 
-    if capsule and g_UXOfficial_ESPValid(capsule) then
+    if capsule and g_POLO_OWNERl_ESPValid(capsule) then
         pcall(function()
             if capsule.K2_GetComponentLocation then
                 center = capsule:K2_GetComponentLocation()
@@ -3604,18 +3604,18 @@ local function g_UXOfficial_ESPGetCharacterVerticalBounds(character,cachedLocati
     return center, halfHeight, cx, cy, cz
 end
 
--- ESP head and feet position made by @UXOfficial
-local function g_UXOfficial_ESPGetCharacterBoxLocs(character,cachedLocation)
-    local center, halfHeight, x, y, z = g_UXOfficial_ESPGetCharacterVerticalBounds(character,cachedLocation)
+-- ESP head and feet position made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPGetCharacterBoxLocs(character,cachedLocation)
+    local center, halfHeight, x, y, z = g_POLO_OWNERl_ESPGetCharacterVerticalBounds(character,cachedLocation)
     if not x or not halfHeight then return nil,nil end
 
-    local headLoc = g_UXOfficial_ESPV3(
+    local headLoc = g_POLO_OWNERl_ESPV3(
         x,
         y,
         z + halfHeight
     )
 
-    local feetLoc = g_UXOfficial_ESPV3(
+    local feetLoc = g_POLO_OWNERl_ESPV3(
         x,
         y,
         z - halfHeight
@@ -3624,9 +3624,9 @@ local function g_UXOfficial_ESPGetCharacterBoxLocs(character,cachedLocation)
     return headLoc, feetLoc, center
 end
 
--- ESP head position made by @UXOfficial
+-- ESP head position made by @MRFAHAD_OWNERl
 
--- ESP feet position made by @UXOfficial
+-- ESP feet position made by @MRFAHAD_OWNERl
 
 -- Bounded inactive HUD widgets. Records retain native widget/slot structure,
 -- never an enemy key, actor, name, delegate, bone mesh or controller. Collapsed
@@ -3687,7 +3687,7 @@ function ESPWidgetPool.Release(data)
     if data.PoolReleased then return true end
     local pool,kind,canvas=data.PoolOwner,data.PoolKind,data.PoolCanvas
     if not pool or not pool.Enabled or pool.Canvas~=canvas or data.Broken
-        or not g_UXOfficial_ESPValid(data.Widget) then return false end
+        or not g_POLO_OWNERl_ESPValid(data.Widget) then return false end
     local shape=shapes[kind]
     if not shape then return false end
     local bin=pool.Bins[kind]
@@ -3728,12 +3728,12 @@ function ESPWidgetPool.Take(pool,kind,canvas)
         local item=bin[#bin];bin[#bin]=nil;pool.Weight=pool.Weight-item.Weight
         local valid=true
         for _,field in ipairs(shape.Check) do
-            if not g_UXOfficial_ESPValid(item[field]) then valid=false;break end
+            if not g_POLO_OWNERl_ESPValid(item[field]) then valid=false;break end
         end
         if valid and item.Groups then
             for _,group in pairs(item.Groups) do
                 for _,piece in ipairs(group) do
-                    if not g_UXOfficial_ESPValid(piece.Widget) or not g_UXOfficial_ESPValid(piece.Slot) then
+                    if not g_POLO_OWNERl_ESPValid(piece.Widget) or not g_POLO_OWNERl_ESPValid(piece.Slot) then
                         valid=false;break
                     end
                 end
@@ -3760,21 +3760,21 @@ function ESPWidgetPool.Take(pool,kind,canvas)
 end
 end
 
--- ESP widget destroy made by @UXOfficial
-local function g_UXOfficial_ESPDestroyWidgetData(data)
+-- ESP widget destroy made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPDestroyWidgetData(data)
     if not data then return end
     if ESPWidgetPool.Release(data) then return end
     for _, field in ipairs({"Widget", "Container", "Text", "DistanceText"}) do
         local widget=data[field]
-        if g_UXOfficial_ESPValid(widget) then
+        if g_POLO_OWNERl_ESPValid(widget) then
             pcall(function() widget:RemoveFromParent() end)
         end
     end
 end
 
--- ESP widget cleanup made by @UXOfficial
-local function g_UXOfficial_ESPResetWidgets()
-    local radarUI=g_UXOfficial_ShotESP.RadarUI
+-- ESP widget cleanup made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPResetWidgets()
+    local radarUI=g_POLO_OWNERl_ShotESP.RadarUI
     if radarUI then
         for _,eventName in ipairs({"ToggleEvent","CloseEvent"}) do
             local event=radarUI[eventName]
@@ -3783,101 +3783,101 @@ local function g_UXOfficial_ESPResetWidgets()
         end
         for _,widgetName in ipairs({"ToggleLabel","ToggleButton","CloseLabel","CloseButton"}) do
             local widget=radarUI[widgetName]
-            if widget and g_UXOfficial_ESPValid(widget) then pcall(function() widget:RemoveFromParent() end) end
+            if widget and g_POLO_OWNERl_ESPValid(widget) then pcall(function() widget:RemoveFromParent() end) end
         end
     end
-    g_UXOfficial_ShotESP.RadarUI=nil
-    g_UXOfficial_ShotESP.RadarCanvas=nil
+    g_POLO_OWNERl_ShotESP.RadarUI=nil
+    g_POLO_OWNERl_ShotESP.RadarCanvas=nil
     ESPWidgetPool.V2.Enabled=false
-    for _, data in pairs(g_UXOfficial_ShotESP.Lines) do g_UXOfficial_ESPDestroyWidgetData(data) end
-    for _, data in pairs(g_UXOfficial_ShotESP.Names) do g_UXOfficial_ESPDestroyWidgetData(data) end
-    for _, data in pairs(g_UXOfficial_ShotESP.RadarLines or {}) do g_UXOfficial_ESPDestroyWidgetData(data) end
-    for _, group in pairs(g_UXOfficial_ShotESP.Boxes) do for _,data in ipairs(group) do g_UXOfficial_ESPDestroyWidgetData(data) end end
-    for _, group in pairs(g_UXOfficial_ShotESP.HealthBars) do for _,data in ipairs(group) do g_UXOfficial_ESPDestroyWidgetData(data) end end
-    for _, group in pairs(g_UXOfficial_ShotESP.Skeletons) do for _,data in ipairs(group) do g_UXOfficial_ESPDestroyWidgetData(data) end end
-    for _, group in pairs(g_UXOfficial_ShotESP.Headers) do for _,data in ipairs(group) do g_UXOfficial_ESPDestroyWidgetData(data) end end
-    for _, group in pairs(g_UXOfficial_ShotESP.Footers) do for _,data in ipairs(group) do g_UXOfficial_ESPDestroyWidgetData(data) end end
-    g_UXOfficial_ShotESP.Lines = {}
-    g_UXOfficial_ShotESP.RadarLines = {}
-    g_UXOfficial_ShotESP.Names = {}
-    g_UXOfficial_ShotESP.Boxes = {}
-    g_UXOfficial_ShotESP.HealthBars = {}
-    g_UXOfficial_ShotESP.Skeletons = {}
-    for _, data in pairs(g_UXOfficial_ShotESP.HeaderRoots) do g_UXOfficial_ESPDestroyWidgetData(data) end
-    g_UXOfficial_ShotESP.HeaderRoots = {}
-    g_UXOfficial_ShotESP.Headers = {}
-    g_UXOfficial_ShotESP.Footers = {}
-    g_UXOfficial_ShotESP.BuildStage = {}
-    g_UXOfficial_ShotESP.BoneNameCache = {}
-    for _,data in pairs(g_UXOfficial_ShotESP.Decorations) do g_UXOfficial_ESPDestroyWidgetData(data) end
-    g_UXOfficial_ShotESP.Decorations = {}
-    if g_UXOfficial_ShotESP.Counter then g_UXOfficial_ESPDestroyWidgetData(g_UXOfficial_ShotESP.Counter) end
-    g_UXOfficial_ShotESP.Counter = nil
-    g_UXOfficial_ShotESP.Canvas = nil
-    g_UXOfficial_ShotESP.RootUI = nil
-    g_UXOfficial_ShotESP.Enemies = {}
-    g_UXOfficial_ShotESP.Active = {}
-    g_UXOfficial_ShotESP.Alive = {}
-    g_UXOfficial_ShotESP.BoneMeshes = {}
-    g_UXOfficial_ShotESP.BonePoints = {}
-    g_UXOfficial_ShotESP.TemplateFont = nil
-    g_UXOfficial_ShotESP.TemplateFontObject = nil
-    g_UXOfficial_ShotESP.TemplateTypeface = nil
-    g_UXOfficial_ShotESP.TemplateColorAndOpacity = nil
-    g_UXOfficial_ShotESP.ViewportW, g_UXOfficial_ShotESP.ViewportH = nil, nil
-    g_UXOfficial_ShotESP.RawViewportW, g_UXOfficial_ShotESP.RawViewportH = nil, nil
-    g_UXOfficial_ShotESP.TracerOrigin = nil
-    g_UXOfficial_ShotESP.LastScanClock = -999.0
-    g_UXOfficial_ShotESP.LastTransformClock = -999.0
-    g_UXOfficial_ShotESP.LastController = nil
-    g_UXOfficial_ShotESP.LastPawn = nil
-    g_UXOfficial_ShotESP._BotCache = {}
-    g_UXOfficial_ShotESP.RealCount = 0
-    g_UXOfficial_ShotESP.BotCount = 0
+    for _, data in pairs(g_POLO_OWNERl_ShotESP.Lines) do g_POLO_OWNERl_ESPDestroyWidgetData(data) end
+    for _, data in pairs(g_POLO_OWNERl_ShotESP.Names) do g_POLO_OWNERl_ESPDestroyWidgetData(data) end
+    for _, data in pairs(g_POLO_OWNERl_ShotESP.RadarLines or {}) do g_POLO_OWNERl_ESPDestroyWidgetData(data) end
+    for _, group in pairs(g_POLO_OWNERl_ShotESP.Boxes) do for _,data in ipairs(group) do g_POLO_OWNERl_ESPDestroyWidgetData(data) end end
+    for _, group in pairs(g_POLO_OWNERl_ShotESP.HealthBars) do for _,data in ipairs(group) do g_POLO_OWNERl_ESPDestroyWidgetData(data) end end
+    for _, group in pairs(g_POLO_OWNERl_ShotESP.Skeletons) do for _,data in ipairs(group) do g_POLO_OWNERl_ESPDestroyWidgetData(data) end end
+    for _, group in pairs(g_POLO_OWNERl_ShotESP.Headers) do for _,data in ipairs(group) do g_POLO_OWNERl_ESPDestroyWidgetData(data) end end
+    for _, group in pairs(g_POLO_OWNERl_ShotESP.Footers) do for _,data in ipairs(group) do g_POLO_OWNERl_ESPDestroyWidgetData(data) end end
+    g_POLO_OWNERl_ShotESP.Lines = {}
+    g_POLO_OWNERl_ShotESP.RadarLines = {}
+    g_POLO_OWNERl_ShotESP.Names = {}
+    g_POLO_OWNERl_ShotESP.Boxes = {}
+    g_POLO_OWNERl_ShotESP.HealthBars = {}
+    g_POLO_OWNERl_ShotESP.Skeletons = {}
+    for _, data in pairs(g_POLO_OWNERl_ShotESP.HeaderRoots) do g_POLO_OWNERl_ESPDestroyWidgetData(data) end
+    g_POLO_OWNERl_ShotESP.HeaderRoots = {}
+    g_POLO_OWNERl_ShotESP.Headers = {}
+    g_POLO_OWNERl_ShotESP.Footers = {}
+    g_POLO_OWNERl_ShotESP.BuildStage = {}
+    g_POLO_OWNERl_ShotESP.BoneNameCache = {}
+    for _,data in pairs(g_POLO_OWNERl_ShotESP.Decorations) do g_POLO_OWNERl_ESPDestroyWidgetData(data) end
+    g_POLO_OWNERl_ShotESP.Decorations = {}
+    if g_POLO_OWNERl_ShotESP.Counter then g_POLO_OWNERl_ESPDestroyWidgetData(g_POLO_OWNERl_ShotESP.Counter) end
+    g_POLO_OWNERl_ShotESP.Counter = nil
+    g_POLO_OWNERl_ShotESP.Canvas = nil
+    g_POLO_OWNERl_ShotESP.RootUI = nil
+    g_POLO_OWNERl_ShotESP.Enemies = {}
+    g_POLO_OWNERl_ShotESP.Active = {}
+    g_POLO_OWNERl_ShotESP.Alive = {}
+    g_POLO_OWNERl_ShotESP.BoneMeshes = {}
+    g_POLO_OWNERl_ShotESP.BonePoints = {}
+    g_POLO_OWNERl_ShotESP.TemplateFont = nil
+    g_POLO_OWNERl_ShotESP.TemplateFontObject = nil
+    g_POLO_OWNERl_ShotESP.TemplateTypeface = nil
+    g_POLO_OWNERl_ShotESP.TemplateColorAndOpacity = nil
+    g_POLO_OWNERl_ShotESP.ViewportW, g_POLO_OWNERl_ShotESP.ViewportH = nil, nil
+    g_POLO_OWNERl_ShotESP.RawViewportW, g_POLO_OWNERl_ShotESP.RawViewportH = nil, nil
+    g_POLO_OWNERl_ShotESP.TracerOrigin = nil
+    g_POLO_OWNERl_ShotESP.LastScanClock = -999.0
+    g_POLO_OWNERl_ShotESP.LastTransformClock = -999.0
+    g_POLO_OWNERl_ShotESP.LastController = nil
+    g_POLO_OWNERl_ShotESP.LastPawn = nil
+    g_POLO_OWNERl_ShotESP._BotCache = {}
+    g_POLO_OWNERl_ShotESP.RealCount = 0
+    g_POLO_OWNERl_ShotESP.BotCount = 0
     ESPWidgetPool.Flush(ESPWidgetPool.V2)
     ESPWidgetPool.V2.Enabled=true
 end
 
--- ESP HUD canvas made by @UXOfficial
-local function g_UXOfficial_ESPGetCanvas()
-    if g_UXOfficial_ESPValid(g_UXOfficial_ShotESP.Canvas) then return g_UXOfficial_ShotESP.Canvas end
+-- ESP HUD canvas made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPGetCanvas()
+    if g_POLO_OWNERl_ESPValid(g_POLO_OWNERl_ShotESP.Canvas) then return g_POLO_OWNERl_ShotESP.Canvas end
     local root = nil
     pcall(function()
         local InGameUITools = require("GameLua.Mod.BaseMod.Common.UI.InGameUITools")
         if InGameUITools and InGameUITools.GetMainControlBaseUI then root = InGameUITools.GetMainControlBaseUI() end
     end)
-    if not g_UXOfficial_ESPValid(root) then return nil end
-    g_UXOfficial_ShotESP.RootUI = root
+    if not g_POLO_OWNERl_ESPValid(root) then return nil end
+    g_POLO_OWNERl_ShotESP.RootUI = root
     local canvas = nil
     pcall(function()
-        if g_UXOfficial_ESPValid(root.CanvasPanel_0) then canvas = root.CanvasPanel_0
-        elseif g_UXOfficial_ESPValid(root.CanvasPanel_42) then canvas = root.CanvasPanel_42 end
+        if g_POLO_OWNERl_ESPValid(root.CanvasPanel_0) then canvas = root.CanvasPanel_0
+        elseif g_POLO_OWNERl_ESPValid(root.CanvasPanel_42) then canvas = root.CanvasPanel_42 end
     end)
-    if g_UXOfficial_ESPValid(canvas) then g_UXOfficial_ShotESP.Canvas = canvas return canvas end
+    if g_POLO_OWNERl_ESPValid(canvas) then g_POLO_OWNERl_ShotESP.Canvas = canvas return canvas end
     return nil
 end
 
 -- Discover a valid FontObject from existing HUD TextBlocks so dynamic TextBlocks always render glyphs
-local function g_UXOfficial_ESPGetTemplateTextStyle()
-    if g_UXOfficial_ESPValid(g_UXOfficial_ShotESP.TemplateFontObject) then
-        return g_UXOfficial_ShotESP.TemplateFont
+local function g_POLO_OWNERl_ESPGetTemplateTextStyle()
+    if g_POLO_OWNERl_ESPValid(g_POLO_OWNERl_ShotESP.TemplateFontObject) then
+        return g_POLO_OWNERl_ShotESP.TemplateFont
     end
 
     local visited = 0
     local function scanWidget(w, depth)
         if not w or depth > 6 or visited > 250 then return false end
-        if not g_UXOfficial_ESPValid(w) then return false end
+        if not g_POLO_OWNERl_ESPValid(w) then return false end
         visited = visited + 1
 
         local found = false
         pcall(function()
             if w.SetText and w.SetFont and w.Font then
                 local f = w.Font
-                if f and g_UXOfficial_ESPValid(f.FontObject) then
-                    g_UXOfficial_ShotESP.TemplateFont = f
-                    g_UXOfficial_ShotESP.TemplateFontObject = f.FontObject
-                    pcall(function() g_UXOfficial_ShotESP.TemplateTypeface = f.TypefaceFontName end)
-                    pcall(function() g_UXOfficial_ShotESP.TemplateColorAndOpacity = w.ColorAndOpacity end)
+                if f and g_POLO_OWNERl_ESPValid(f.FontObject) then
+                    g_POLO_OWNERl_ShotESP.TemplateFont = f
+                    g_POLO_OWNERl_ShotESP.TemplateFontObject = f.FontObject
+                    pcall(function() g_POLO_OWNERl_ShotESP.TemplateTypeface = f.TypefaceFontName end)
+                    pcall(function() g_POLO_OWNERl_ShotESP.TemplateColorAndOpacity = w.ColorAndOpacity end)
                     found = true
                 end
             end
@@ -3899,31 +3899,31 @@ local function g_UXOfficial_ESPGetTemplateTextStyle()
         return false
     end
 
-    local canvas = g_UXOfficial_ESPGetCanvas()
+    local canvas = g_POLO_OWNERl_ESPGetCanvas()
     if canvas then scanWidget(canvas, 0) end
-    if not g_UXOfficial_ESPValid(g_UXOfficial_ShotESP.TemplateFontObject) and g_UXOfficial_ESPValid(g_UXOfficial_ShotESP.RootUI) then
-        scanWidget(g_UXOfficial_ShotESP.RootUI, 0)
+    if not g_POLO_OWNERl_ESPValid(g_POLO_OWNERl_ShotESP.TemplateFontObject) and g_POLO_OWNERl_ESPValid(g_POLO_OWNERl_ShotESP.RootUI) then
+        scanWidget(g_POLO_OWNERl_ShotESP.RootUI, 0)
     end
 
-    if not g_UXOfficial_ESPValid(g_UXOfficial_ShotESP.TemplateFontObject) and slua and slua.loadObject then
+    if not g_POLO_OWNERl_ESPValid(g_POLO_OWNERl_ShotESP.TemplateFontObject) and slua and slua.loadObject then
         for _, path in ipairs({
             "/Engine/EngineFonts/Roboto.Roboto",
             "/Engine/EngineFonts/Roboto",
             "/Engine/EngineFonts/DroidSansFallback.DroidSansFallback"
         }) do
             local ok, obj = pcall(slua.loadObject, path)
-            if ok and g_UXOfficial_ESPValid(obj) then
-                g_UXOfficial_ShotESP.TemplateFontObject = obj
+            if ok and g_POLO_OWNERl_ESPValid(obj) then
+                g_POLO_OWNERl_ShotESP.TemplateFontObject = obj
                 break
             end
         end
     end
 
-    return g_UXOfficial_ShotESP.TemplateFont
+    return g_POLO_OWNERl_ShotESP.TemplateFont
 end
 
--- ESP viewport size made by @UXOfficial
-local function g_UXOfficial_ESPViewport(pc)
+-- ESP viewport size made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPViewport(pc)
     local w,h
     local function take(x,y)
         x,y=tonumber(x),tonumber(y)
@@ -3935,15 +3935,15 @@ local function g_UXOfficial_ESPViewport(pc)
         end
     end)
     if not w then pcall(function() local x,y=pc:GetViewportSize();take(x,y) end) end
-    if not w then pcall(function() local v=g_UXOfficial_ESPV2(0,0);pc:GetViewportSize(v);take(v.X,v.Y) end) end
+    if not w then pcall(function() local v=g_POLO_OWNERl_ESPV2(0,0);pc:GetViewportSize(v);take(v.X,v.Y) end) end
     if not w then pcall(function() local x,y=pc:GetViewportSize(0,0);take(x,y) end) end
     return w or 2400.0,h or 1080.0
 end
 
--- ESP HUD canvas made by @UXOfficial
-local function g_UXOfficial_ESPGetCanvasLocalSize()
-    local canvas = g_UXOfficial_ESPGetCanvas()
-    if not g_UXOfficial_ESPValid(canvas) then return nil, nil end
+-- ESP HUD canvas made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPGetCanvasLocalSize()
+    local canvas = g_POLO_OWNERl_ESPGetCanvas()
+    if not g_POLO_OWNERl_ESPValid(canvas) then return nil, nil end
 
     local cw, ch = nil, nil
     pcall(function()
@@ -3965,10 +3965,10 @@ local function g_UXOfficial_ESPGetCanvasLocalSize()
     return cw, ch
 end
 
--- ESP canvas transform made by @UXOfficial
-local function g_UXOfficial_ESPUpdateCanvasTransform(pc)
-    local canvas = g_UXOfficial_ESPGetCanvas()
-    if not g_UXOfficial_ESPValid(canvas) then return false end
+-- ESP canvas transform made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPUpdateCanvasTransform(pc)
+    local canvas = g_POLO_OWNERl_ESPGetCanvas()
+    if not g_POLO_OWNERl_ESPValid(canvas) then return false end
 
     local calibrated = false
 
@@ -3978,11 +3978,11 @@ local function g_UXOfficial_ESPUpdateCanvasTransform(pc)
             if geo then
                 local p0 = SlateBlueprintLibrary.AbsoluteToLocal(
                     geo,
-                    g_UXOfficial_ESPV2(0, 0)
+                    g_POLO_OWNERl_ESPV2(0, 0)
                 )
                 local p1 = SlateBlueprintLibrary.AbsoluteToLocal(
                     geo,
-                    g_UXOfficial_ESPV2(100, 100)
+                    g_POLO_OWNERl_ESPV2(100, 100)
                 )
 
                 if p0 and p1
@@ -3992,10 +3992,10 @@ local function g_UXOfficial_ESPUpdateCanvasTransform(pc)
                     and p1.X>p0.X and p1.Y>p0.Y
                     and p1.X-p0.X<10000 and p1.Y-p0.Y<10000 then
 
-                    g_UXOfficial_ShotESP.CanvasScaleX = (p1.X - p0.X) / 100.0
-                    g_UXOfficial_ShotESP.CanvasScaleY = (p1.Y - p0.Y) / 100.0
-                    g_UXOfficial_ShotESP.CanvasOffsetX = p0.X
-                    g_UXOfficial_ShotESP.CanvasOffsetY = p0.Y
+                    g_POLO_OWNERl_ShotESP.CanvasScaleX = (p1.X - p0.X) / 100.0
+                    g_POLO_OWNERl_ShotESP.CanvasScaleY = (p1.Y - p0.Y) / 100.0
+                    g_POLO_OWNERl_ShotESP.CanvasOffsetX = p0.X
+                    g_POLO_OWNERl_ShotESP.CanvasOffsetY = p0.Y
                     calibrated = true
                 end
             end
@@ -4013,30 +4013,30 @@ local function g_UXOfficial_ESPUpdateCanvasTransform(pc)
             end
         end)
 
-        g_UXOfficial_ShotESP.CanvasScaleX = 1.0 / scale
-        g_UXOfficial_ShotESP.CanvasScaleY = 1.0 / scale
-        g_UXOfficial_ShotESP.CanvasOffsetX = 0.0
-        g_UXOfficial_ShotESP.CanvasOffsetY = 0.0
+        g_POLO_OWNERl_ShotESP.CanvasScaleX = 1.0 / scale
+        g_POLO_OWNERl_ShotESP.CanvasScaleY = 1.0 / scale
+        g_POLO_OWNERl_ShotESP.CanvasOffsetX = 0.0
+        g_POLO_OWNERl_ShotESP.CanvasOffsetY = 0.0
     end
 
     return true
 end
 
--- ESP world to HUD projection made by @UXOfficial
-local function g_UXOfficial_ESPProject(pc,worldLoc)
+-- ESP world to HUD projection made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPProject(pc,worldLoc)
     local frame=ESPShared.Frame
     -- Skeleton results own their output; only the immediate raw scratch is shared.
-    if not frame.RawPixel then frame.RawPixel=g_UXOfficial_ESPV2(0,0) end
+    if not frame.RawPixel then frame.RawPixel=g_POLO_OWNERl_ESPV2(0,0) end
     local pix=ESPShared.ProjectRaw(pc,worldLoc,frame.Active and frame.RawPixel or nil)
     if not pix then return nil end
-    local sx,sy,ox,oy=ESPShared.CanvasTransform(g_UXOfficial_ShotESP)
-    return g_UXOfficial_ESPV2(pix.X*sx+ox,pix.Y*sy+oy)
+    local sx,sy,ox,oy=ESPShared.CanvasTransform(g_POLO_OWNERl_ShotESP)
+    return g_POLO_OWNERl_ESPV2(pix.X*sx+ox,pix.Y*sy+oy)
 end
 
 -- Fresh projections deliberately avoid screen-space lerp: it adds camera lag
 -- and desynchronizes the capsule outline from the independently projected bones.
 
-local function g_UXOfficial_ESPActorOnScreen(head,feet,minX,minY,maxX,maxY)
+local function g_POLO_OWNERl_ESPActorOnScreen(head,feet,minX,minY,maxX,maxY)
     local function usable(p)
         return p and ESPShared.Finite(p.X) and ESPShared.Finite(p.Y)
     end
@@ -4048,9 +4048,9 @@ local function g_UXOfficial_ESPActorOnScreen(head,feet,minX,minY,maxX,maxY)
 end
 
 function ESPShared.ViewSize(pc)
-    local now=ESPShared.Frame.Active and ESPShared.Frame.Now or g_UXOfficial_ESPNow()
+    local now=ESPShared.Frame.Active and ESPShared.Frame.Now or g_POLO_OWNERl_ESPNow()
     if not ESPShared.Frame.Active or ESPShared.Frame.ViewPC~=pc or now<ESPShared.Frame.ViewAt or now-ESPShared.Frame.ViewAt>=0.25 then
-        ESPShared.Frame.ViewW,ESPShared.Frame.ViewH=g_UXOfficial_ESPViewport(pc)
+        ESPShared.Frame.ViewW,ESPShared.Frame.ViewH=g_POLO_OWNERl_ESPViewport(pc)
         ESPShared.Frame.ViewPC=pc;ESPShared.Frame.ViewAt=now
     end
     return ESPShared.Frame.ViewW,ESPShared.Frame.ViewH
@@ -4059,7 +4059,7 @@ function ESPShared.NativeProject(pc,location,pix)
     return pc:ProjectWorldLocationToScreen(location,pix,true)
 end
 function ESPShared.ActorProbeLocations(actor,entry)
-    local center,height,x,y,z=g_UXOfficial_ESPGetCharacterVerticalBounds(actor,entry.Location)
+    local center,height,x,y,z=g_POLO_OWNERl_ESPGetCharacterVerticalBounds(actor,entry.Location)
     if not x or not height then return nil,nil end
     entry.WorldHead=ESPShared.UpdateProbeVector(entry.WorldHead,x,y,z+height)
     entry.WorldFeet=ESPShared.UpdateProbeVector(entry.WorldFeet,x,y,z-height)
@@ -4067,7 +4067,7 @@ function ESPShared.ActorProbeLocations(actor,entry)
 end
 function ESPShared.ProjectRaw(pc,location,pix)
     if not ESPShared.VectorValues(location) or not ESPShared.ProjectionControllerValid(pc) then return nil end
-    pix=pix or g_UXOfficial_ESPV2(0,0);pix.X=0;pix.Y=0
+    pix=pix or g_POLO_OWNERl_ESPV2(0,0);pix.X=0;pix.Y=0
     local ok,result,out=pcall(ESPShared.NativeProject,pc,location,pix)
     if out then pix=out end
     local good,x,y=pcall(function() return tonumber(pix.X),tonumber(pix.Y) end)
@@ -4082,14 +4082,14 @@ function ESPShared.ProbeActor(pc,actor)
     if not entry.Alive or not entry.Location then return entry end
     local ok,head,feet=pcall(ESPShared.ActorProbeLocations,actor,entry)
     if not ok then return entry end
-    entry.RawHead=entry.RawHead or g_UXOfficial_ESPV2(0,0)
-    entry.RawFeet=entry.RawFeet or g_UXOfficial_ESPV2(0,0)
+    entry.RawHead=entry.RawHead or g_POLO_OWNERl_ESPV2(0,0)
+    entry.RawFeet=entry.RawFeet or g_POLO_OWNERl_ESPV2(0,0)
     local hp=ESPShared.ProjectRaw(pc,head,entry.RawHead)
     local fp=ESPShared.ProjectRaw(pc,feet,entry.RawFeet)
     if hp then entry.RawHead=hp end;if fp then entry.RawFeet=fp end
     entry.HasHead=hp~=nil;entry.HasFeet=fp~=nil
     local width,height=ESPShared.ViewSize(pc)
-    entry.OnScreen=g_UXOfficial_ESPActorOnScreen(hp,fp,0,0,width,height)
+    entry.OnScreen=g_POLO_OWNERl_ESPActorOnScreen(hp,fp,0,0,width,height)
     return entry
 end
 function ESPShared.CanvasBounds(pc,state)
@@ -4106,30 +4106,30 @@ function ESPShared.ProjectActor(pc,actor,state)
     local sx,sy,ox,oy=ESPShared.CanvasTransform(state)
     local prefix="V2"
     local function convert(raw,field)
-        local p=entry[field] or g_UXOfficial_ESPV2(0,0);entry[field]=p
+        local p=entry[field] or g_POLO_OWNERl_ESPV2(0,0);entry[field]=p
         p.X=raw.X*sx+ox;p.Y=raw.Y*sy+oy;return p
     end
     local head=entry.HasHead and convert(entry.RawHead,prefix.."Head") or nil
     local feet=entry.HasFeet and convert(entry.RawFeet,prefix.."Feet") or nil
     local minX,minY,maxX,maxY=ESPShared.CanvasBounds(pc,state)
-    return head,feet,g_UXOfficial_ESPActorOnScreen(head,feet,minX,minY,maxX,maxY)
+    return head,feet,g_POLO_OWNERl_ESPActorOnScreen(head,feet,minX,minY,maxX,maxY)
 end
 
 
 -- ESP text setter with FText conversion fallback
 
--- ESP font style made by @UXOfficial
-local function g_UXOfficial_ESPSetFont(textWidget, size)
-    if not g_UXOfficial_ESPValid(textWidget) then return end
-    g_UXOfficial_ESPGetTemplateTextStyle()
+-- ESP font style made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPSetFont(textWidget, size)
+    if not g_POLO_OWNERl_ESPValid(textWidget) then return end
+    g_POLO_OWNERl_ESPGetTemplateTextStyle()
     pcall(function()
-        local f = textWidget.Font or g_UXOfficial_ShotESP.TemplateFont
+        local f = textWidget.Font or g_POLO_OWNERl_ShotESP.TemplateFont
         if f then
-            if g_UXOfficial_ESPValid(g_UXOfficial_ShotESP.TemplateFontObject) then
-                pcall(function() f.FontObject = g_UXOfficial_ShotESP.TemplateFontObject end)
+            if g_POLO_OWNERl_ESPValid(g_POLO_OWNERl_ShotESP.TemplateFontObject) then
+                pcall(function() f.FontObject = g_POLO_OWNERl_ShotESP.TemplateFontObject end)
             end
-            if g_UXOfficial_ShotESP.TemplateTypeface then
-                pcall(function() f.TypefaceFontName = g_UXOfficial_ShotESP.TemplateTypeface end)
+            if g_POLO_OWNERl_ShotESP.TemplateTypeface then
+                pcall(function() f.TypefaceFontName = g_POLO_OWNERl_ShotESP.TemplateTypeface end)
             end
             pcall(function() f.Size = size end)
             if f.OutlineSettings then
@@ -4144,7 +4144,7 @@ local function g_UXOfficial_ESPSetFont(textWidget, size)
             pcall(function() textWidget.Font = f end)
         end
         if textWidget.SetShadowOffset then
-            pcall(function() textWidget:SetShadowOffset(g_UXOfficial_ESPV2(0.0,0.0)) end)
+            pcall(function() textWidget:SetShadowOffset(g_POLO_OWNERl_ESPV2(0.0,0.0)) end)
         end
         if textWidget.SetShadowColorAndOpacity then
             pcall(function() textWidget:SetShadowColorAndOpacity(ESP_TEXT_CLEAR) end)
@@ -4152,12 +4152,12 @@ local function g_UXOfficial_ESPSetFont(textWidget, size)
     end)
 end
 
--- ESP text color made by @UXOfficial
-local function g_UXOfficial_ESPSetTextColor(textWidget, color)
-    if not g_UXOfficial_ESPValid(textWidget) or not color then return end
+-- ESP text color made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPSetTextColor(textWidget, color)
+    if not g_POLO_OWNERl_ESPValid(textWidget) or not color then return end
     local applied = false
     pcall(function()
-        local sc = textWidget.ColorAndOpacity or g_UXOfficial_ShotESP.TemplateColorAndOpacity or (SlateColor and SlateColor())
+        local sc = textWidget.ColorAndOpacity or g_POLO_OWNERl_ShotESP.TemplateColorAndOpacity or (SlateColor and SlateColor())
         if sc then
             sc.SpecifiedColor = color
             pcall(function() sc.ColorUseRule = 0 end)
@@ -4176,16 +4176,16 @@ local function g_UXOfficial_ESPSetTextColor(textWidget, color)
     pcall(function() if textWidget.SetRenderOpacity then textWidget:SetRenderOpacity(1.0) end end)
 end
 
--- ESP line widget made by @UXOfficial
-local function g_UXOfficial_ESPCreateLine(color,parent)
-    local canvas = parent or g_UXOfficial_ESPGetCanvas()
-    if not g_UXOfficial_ESPValid(canvas) then return nil end
-    local budget = g_UXOfficial_ShotESP.BuildRemaining
+-- ESP line widget made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPCreateLine(color,parent)
+    local canvas = parent or g_POLO_OWNERl_ESPGetCanvas()
+    if not g_POLO_OWNERl_ESPValid(canvas) then return nil end
+    local budget = g_POLO_OWNERl_ShotESP.BuildRemaining
     if budget ~= nil then
         if budget <= 0 then return nil end
-        g_UXOfficial_ShotESP.BuildRemaining = budget - 1
+        g_POLO_OWNERl_ShotESP.BuildRemaining = budget - 1
     end
-    local pooled=canvas==g_UXOfficial_ShotESP.Canvas and ESPWidgetPool.Take(ESPWidgetPool.V2,"Line",canvas)
+    local pooled=canvas==g_POLO_OWNERl_ShotESP.Canvas and ESPWidgetPool.Take(ESPWidgetPool.V2,"Line",canvas)
     if pooled then
         local ok=pcall(function() pooled.Widget:SetBrushColor(color) end)
         if ok then pooled.Visible=false;return pooled end
@@ -4193,23 +4193,23 @@ local function g_UXOfficial_ESPCreateLine(color,parent)
     end
     local border = nil
     pcall(function() border = CGame:NewObjectFromPath("/Script/UMG.Border", canvas) end)
-    if not g_UXOfficial_ESPValid(border) then return nil end
+    if not g_POLO_OWNERl_ESPValid(border) then return nil end
     pcall(function()
         border:SetBrushColor(color)
         border:SetWidgetVisibility(UEnums.ESlateVisibility.SelfHitTestInvisible)
-        border:SetRenderTransformPivot(g_UXOfficial_ESPV2(0.0, 0.5))
+        border:SetRenderTransformPivot(g_POLO_OWNERl_ESPV2(0.0, 0.5))
     end)
     local slot = nil
     pcall(function() slot = canvas:AddChildToCanvas(border) end)
-    if not slot then g_UXOfficial_ESPDestroyWidgetData({Widget=border}) return nil end
+    if not slot then g_POLO_OWNERl_ESPDestroyWidgetData({Widget=border}) return nil end
     pcall(function() slot:SetAutoSize(false) slot:SetZOrder(30) end)
     local data={Widget=border, Slot=slot}
-    if canvas==g_UXOfficial_ShotESP.Canvas then ESPWidgetPool.Tag(ESPWidgetPool.V2,"Line",canvas,data) end
+    if canvas==g_POLO_OWNERl_ShotESP.Canvas then ESPWidgetPool.Tag(ESPWidgetPool.V2,"Line",canvas,data) end
     return data
 end
 
--- ESP line made by @UXOfficial
-local function g_UXOfficial_ESPDrawLine(data, x1, y1, x2, y2, thickness)
+-- ESP line made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPDrawLine(data, x1, y1, x2, y2, thickness)
     if not data or not data.Widget or not data.Slot then return false end
     local dx, dy = x2-x1, y2-y1
     local len = math.sqrt(dx*dx + dy*dy)
@@ -4230,11 +4230,11 @@ local function g_UXOfficial_ESPDrawLine(data, x1, y1, x2, y2, thickness)
     -- that reject mutable structs fall back once to the original setter path.
     local setterOK=pcall(function()
         if data.VectorReuseDisabled then
-            data.Slot:SetPosition(g_UXOfficial_ESPV2(x1, y1 - thickness*0.5))
-            data.Slot:SetSize(g_UXOfficial_ESPV2(len, thickness))
+            data.Slot:SetPosition(g_POLO_OWNERl_ESPV2(x1, y1 - thickness*0.5))
+            data.Slot:SetSize(g_POLO_OWNERl_ESPV2(len, thickness))
         else
-            data.PosVec=data.PosVec or g_UXOfficial_ESPV2(x1, y1 - thickness*0.5)
-            data.SizeVec=data.SizeVec or g_UXOfficial_ESPV2(len, thickness)
+            data.PosVec=data.PosVec or g_POLO_OWNERl_ESPV2(x1, y1 - thickness*0.5)
+            data.SizeVec=data.SizeVec or g_POLO_OWNERl_ESPV2(len, thickness)
             data.PosVec.X=x1;data.PosVec.Y=y1-thickness*0.5
             data.SizeVec.X=len;data.SizeVec.Y=thickness
             data.Slot:SetPosition(data.PosVec)
@@ -4246,8 +4246,8 @@ local function g_UXOfficial_ESPDrawLine(data, x1, y1, x2, y2, thickness)
     if not setterOK and not data.VectorReuseDisabled then
         data.VectorReuseDisabled=true;data.PosVec=nil;data.SizeVec=nil
         setterOK=pcall(function()
-            data.Slot:SetPosition(g_UXOfficial_ESPV2(x1, y1 - thickness*0.5))
-            data.Slot:SetSize(g_UXOfficial_ESPV2(len, thickness))
+            data.Slot:SetPosition(g_POLO_OWNERl_ESPV2(x1, y1 - thickness*0.5))
+            data.Slot:SetSize(g_POLO_OWNERl_ESPV2(len, thickness))
             data.Widget:SetRenderAngle(angle)
             if not data.Visible then data.Widget:SetWidgetVisibility(UEnums.ESlateVisibility.SelfHitTestInvisible) end
         end)
@@ -4259,8 +4259,8 @@ local function g_UXOfficial_ESPDrawLine(data, x1, y1, x2, y2, thickness)
     return true
 end
 
--- ESP widget hide made by @UXOfficial
-local function g_UXOfficial_ESPHide(data)
+-- ESP widget hide made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPHide(data)
     if data and data.Visible~=false and data.Widget then
         local ok=pcall(function() data.Widget:SetWidgetVisibility(UEnums.ESlateVisibility.Collapsed) end)
         if not ok then data.Broken=true end
@@ -4268,48 +4268,48 @@ local function g_UXOfficial_ESPHide(data)
     end
 end
 
-local function g_UXOfficial_ESPDestroyGroup(group)
+local function g_POLO_OWNERl_ESPDestroyGroup(group)
     if not group then return end
-    for _, data in ipairs(group) do g_UXOfficial_ESPDestroyWidgetData(data) end
+    for _, data in ipairs(group) do g_POLO_OWNERl_ESPDestroyWidgetData(data) end
 end
 
 -- Check native widget validity at discovery cadence; failed setters mark a
 -- piece broken immediately. This avoids an IsValid bridge call per piece/frame.
-local function g_UXOfficial_ESPGroupHealthy(group)
+local function g_POLO_OWNERl_ESPGroupHealthy(group)
     if not group then return false end
-    local now = g_UXOfficial_ShotESP.Now
+    local now = g_POLO_OWNERl_ShotESP.Now
     local validate = not group.ValidatedAt or now < group.ValidatedAt or now-group.ValidatedAt >= 0.35
     for _, data in ipairs(group) do
-        if data.Broken or (validate and not g_UXOfficial_ESPValid(data.Widget)) then return false end
+        if data.Broken or (validate and not g_POLO_OWNERl_ESPValid(data.Widget)) then return false end
     end
     if validate then group.ValidatedAt = now end
     return true
 end
 
 -- Keep partial groups across ticks; budgeted creation prevents first-visibility spikes.
-local function g_UXOfficial_ESPLineGroup(registry, key, count, color, parent)
+local function g_POLO_OWNERl_ESPLineGroup(registry, key, count, color, parent)
     local group = registry[key]
-    if group and not g_UXOfficial_ESPGroupHealthy(group) then
-        g_UXOfficial_ESPDestroyGroup(group)
+    if group and not g_POLO_OWNERl_ESPGroupHealthy(group) then
+        g_POLO_OWNERl_ESPDestroyGroup(group)
         group = nil
     end
     if not group or #group > count then
-        g_UXOfficial_ESPDestroyGroup(group)
+        g_POLO_OWNERl_ESPDestroyGroup(group)
         group = {}
         registry[key] = group
     end
     while #group < count do
-        local data = g_UXOfficial_ESPCreateLine(color, parent)
+        local data = g_POLO_OWNERl_ESPCreateLine(color, parent)
         if not data then return nil end
         group[#group + 1] = data
-        g_UXOfficial_ESPHide(data)
+        g_POLO_OWNERl_ESPHide(data)
     end
     return group
 end
 
 -- Existing geometry and widgets are reused. Stable identity performs no native
 -- color setters; failed brush assignments remain eligible for retry.
-local function g_UXOfficial_ESPApplyGroupTheme(group,theme,kind)
+local function g_POLO_OWNERl_ESPApplyGroupTheme(group,theme,kind)
     if not group or group.ThemeKey==theme.Key then return end
     local ok=pcall(function()
         for i,piece in ipairs(group) do
@@ -4332,43 +4332,43 @@ local function g_UXOfficial_ESPApplyGroupTheme(group,theme,kind)
     if ok then group.ThemeKey=theme.Key end
 end
 
-local function g_UXOfficial_ESPHideGroup(group)
+local function g_POLO_OWNERl_ESPHideGroup(group)
     if not group then return end
-    for _, data in ipairs(group) do g_UXOfficial_ESPHide(data) end
+    for _, data in ipairs(group) do g_POLO_OWNERl_ESPHide(data) end
 end
 
-local function g_UXOfficial_ESPHideDetailedEnemy(key)
-    g_UXOfficial_ESPHide(g_UXOfficial_ShotESP.Lines[key])
-    g_UXOfficial_ESPHideGroup(g_UXOfficial_ShotESP.Boxes[key])
-    g_UXOfficial_ESPHideGroup(g_UXOfficial_ShotESP.HealthBars[key])
-    g_UXOfficial_ESPHideGroup(g_UXOfficial_ShotESP.Skeletons[key])
-    g_UXOfficial_ESPHideGroup(g_UXOfficial_ShotESP.Headers[key])
-    local decor=g_UXOfficial_ShotESP.Decorations[key]
+local function g_POLO_OWNERl_ESPHideDetailedEnemy(key)
+    g_POLO_OWNERl_ESPHide(g_POLO_OWNERl_ShotESP.Lines[key])
+    g_POLO_OWNERl_ESPHideGroup(g_POLO_OWNERl_ShotESP.Boxes[key])
+    g_POLO_OWNERl_ESPHideGroup(g_POLO_OWNERl_ShotESP.HealthBars[key])
+    g_POLO_OWNERl_ESPHideGroup(g_POLO_OWNERl_ShotESP.Skeletons[key])
+    g_POLO_OWNERl_ESPHideGroup(g_POLO_OWNERl_ShotESP.Headers[key])
+    local decor=g_POLO_OWNERl_ShotESP.Decorations[key]
     if decor and decor.Visible~=false then pcall(function() decor.Widget:SetWidgetVisibility(UEnums.ESlateVisibility.Collapsed) end) decor.Visible=false end
 end
 
-local g_UXOfficial_ESPHealthRatio
+local g_POLO_OWNERl_ESPHealthRatio
 
-local function g_UXOfficial_ESPSetGroupVisible(group,visible)
+local function g_POLO_OWNERl_ESPSetGroupVisible(group,visible)
     if not group or group.GroupVisible==visible then return end
     for _,data in ipairs(group) do
         if visible then
             pcall(function() data.Widget:SetWidgetVisibility(UEnums.ESlateVisibility.SelfHitTestInvisible) end)
             data.Visible=true
-        else g_UXOfficial_ESPHide(data) end
+        else g_POLO_OWNERl_ESPHide(data) end
     end
     group.GroupVisible=visible
 end
 
-local function g_UXOfficial_ESPCreateDecorationRoot(poolKind)
-    local canvas=g_UXOfficial_ESPGetCanvas()
-    if not g_UXOfficial_ESPValid(canvas) then return nil end
+local function g_POLO_OWNERl_ESPCreateDecorationRoot(poolKind)
+    local canvas=g_POLO_OWNERl_ESPGetCanvas()
+    if not g_POLO_OWNERl_ESPValid(canvas) then return nil end
     poolKind=poolKind or "Decor"
     local pooled=ESPWidgetPool.Take(ESPWidgetPool.V2,poolKind,canvas)
     if pooled then
         local ok=pcall(function()
             pooled.Slot:SetZOrder(poolKind=="Header" and 30 or 29)
-            pooled.Widget:SetRenderScale(g_UXOfficial_ESPV2(1.0,1.0))
+            pooled.Widget:SetRenderScale(g_POLO_OWNERl_ESPV2(1.0,1.0))
             pooled.Widget:SetWidgetVisibility(UEnums.ESlateVisibility.SelfHitTestInvisible)
         end)
         if ok then pooled.Visible=true;return pooled end
@@ -4376,27 +4376,27 @@ local function g_UXOfficial_ESPCreateDecorationRoot(poolKind)
     end
     local root=nil
     pcall(function() root=CGame:NewObjectFromPath("/Script/UMG.CanvasPanel",canvas) end)
-    if not g_UXOfficial_ESPValid(root) then return nil end
+    if not g_POLO_OWNERl_ESPValid(root) then return nil end
     local slot=nil
     pcall(function() slot=canvas:AddChildToCanvas(root) end)
-    if not slot then g_UXOfficial_ESPDestroyWidgetData({Widget=root}) return nil end
+    if not slot then g_POLO_OWNERl_ESPDestroyWidgetData({Widget=root}) return nil end
     pcall(function()
         slot:SetAutoSize(false)
-        slot:SetSize(g_UXOfficial_ESPV2(1000.0,1400.0))
+        slot:SetSize(g_POLO_OWNERl_ESPV2(1000.0,1400.0))
         slot:SetZOrder(29)
-        root:SetRenderTransformPivot(g_UXOfficial_ESPV2(0.0,0.0))
+        root:SetRenderTransformPivot(g_POLO_OWNERl_ESPV2(0.0,0.0))
         root:SetWidgetVisibility(UEnums.ESlateVisibility.SelfHitTestInvisible)
     end)
     return ESPWidgetPool.Tag(ESPWidgetPool.V2,poolKind,canvas,{Widget=root,Slot=slot,Groups={},Visible=true})
 end
 
-local function g_UXOfficial_ESPDecorGroup(data,name,count,color)
-    return g_UXOfficial_ESPLineGroup(data.Groups,name,count,color,data.Widget)
+local function g_POLO_OWNERl_ESPDecorGroup(data,name,count,color)
+    return g_POLO_OWNERl_ESPLineGroup(data.Groups,name,count,color,data.Widget)
 end
 
 
-local function g_UXOfficial_ESPBuildArcs(data)
-    local group=g_UXOfficial_ESPDecorGroup(data,"Arcs",26,ESP_REAL)
+local function g_POLO_OWNERl_ESPBuildArcs(data)
+    local group=g_POLO_OWNERl_ESPDecorGroup(data,"Arcs",26,ESP_REAL)
     if not group then return nil end
     if group.Built then return group end
     -- APEX star-diamond reticle: layered facets and four sharp crown accents.
@@ -4427,14 +4427,14 @@ local function g_UXOfficial_ESPBuildArcs(data)
     }
     for i,line in ipairs(lines) do
         if i>=17 then pcall(function() group[i].Widget:SetBrushColor(ESP_WHITE) end) end
-        g_UXOfficial_ESPDrawLine(group[i],line[1],line[2],line[3],line[4],i<=8 and 3.2 or (i<=16 and 1.5 or 1.8))
+        g_POLO_OWNERl_ESPDrawLine(group[i],line[1],line[2],line[3],line[4],i<=8 and 3.2 or (i<=16 and 1.5 or 1.8))
     end
     group.Built=true group.GroupVisible=true
     return group
 end
 
-local function g_UXOfficial_ESPBuildHealth(data)
-    local group=g_UXOfficial_ESPDecorGroup(data,"Health",11,ESP_REAL)
+local function g_POLO_OWNERl_ESPBuildHealth(data)
+    local group=g_POLO_OWNERl_ESPDecorGroup(data,"Health",11,ESP_REAL)
     if not group then return nil end
     if group.Built then return group end
     -- Compact horizontal health bar, centered just above the character's head.
@@ -4444,43 +4444,43 @@ local function g_UXOfficial_ESPBuildHealth(data)
     pcall(function()
         for i=1,11 do group[i].Widget:SetBrushColor(ESP_REAL) end
     end)
-    g_UXOfficial_ESPDrawLine(group[1],left,barY,right,barY,barH+2.0)
+    g_POLO_OWNERl_ESPDrawLine(group[1],left,barY,right,barY,barH+2.0)
     local segmentW=barW/8
     for i=1,8 do
         local x1=left+(i-1)*segmentW+1.5
         local x2=left+i*segmentW-1.5
-        g_UXOfficial_ESPDrawLine(group[i+1],x1,barY,x2,barY,barH)
+        g_POLO_OWNERl_ESPDrawLine(group[i+1],x1,barY,x2,barY,barH)
     end
-    g_UXOfficial_ESPDrawLine(group[10],left,barY-barH*.5-2.0,right,barY-barH*.5-2.0,1.2)
-    g_UXOfficial_ESPDrawLine(group[11],left,barY+barH*.5+2.0,right,barY+barH*.5+2.0,1.2)
+    g_POLO_OWNERl_ESPDrawLine(group[10],left,barY-barH*.5-2.0,right,barY-barH*.5-2.0,1.2)
+    g_POLO_OWNERl_ESPDrawLine(group[11],left,barY+barH*.5+2.0,right,barY+barH*.5+2.0,1.2)
     group.Built=true group.GroupVisible=true group.Filled=-1
     return group
 end
 
-local function g_UXOfficial_ESPBuildFooter(data)
-    local group=g_UXOfficial_ESPDecorGroup(data,"Footer",6,ESP_WHITE)
+local function g_POLO_OWNERl_ESPBuildFooter(data)
+    local group=g_POLO_OWNERl_ESPDecorGroup(data,"Footer",6,ESP_WHITE)
     if not group then return nil end
     if group.Built then return group end
     local cx,y,w=500.0,1243.0,394.0
     local s={{cx-w*.5,y,cx-w*.5+18,y-10},{cx-w*.5+18,y-10,cx-w*.5+36,y},
       {cx+w*.5-36,y,cx+w*.5-18,y-10},{cx+w*.5-18,y-10,cx+w*.5,y},
       {cx-15,y,cx,y-9},{cx,y-9,cx+15,y}}
-    for i,v in ipairs(s) do pcall(function() group[i].Widget:SetBrushColor(i>=5 and ESP_REAL or ESP_WHITE) end) g_UXOfficial_ESPDrawLine(group[i],v[1],v[2],v[3],v[4],i>=5 and 2.8 or 2.0) end
+    for i,v in ipairs(s) do pcall(function() group[i].Widget:SetBrushColor(i>=5 and ESP_REAL or ESP_WHITE) end) g_POLO_OWNERl_ESPDrawLine(group[i],v[1],v[2],v[3],v[4],i>=5 and 2.8 or 2.0) end
     group.Built=true group.GroupVisible=true
     return group
 end
 
-local function g_UXOfficial_ESPUpdateDecoration(key,character,head,feet,opt,stage,isBot)
+local function g_POLO_OWNERl_ESPUpdateDecoration(key,character,head,feet,opt,stage,isBot)
     local enabled=opt.Name or opt.Box or opt.Health or opt.Distance
-    local data=g_UXOfficial_ShotESP.Decorations[key]
+    local data=g_POLO_OWNERl_ShotESP.Decorations[key]
     if not enabled or not head or not feet then
         if data and data.Visible~=false then pcall(function() data.Widget:SetWidgetVisibility(UEnums.ESlateVisibility.Collapsed) end) data.Visible=false end
         return
     end
-    if not data or not g_UXOfficial_ESPValid(data.Widget) then
-        g_UXOfficial_ESPDestroyWidgetData(data)
-        data=g_UXOfficial_ESPCreateDecorationRoot()
-        g_UXOfficial_ShotESP.Decorations[key]=data
+    if not data or not g_POLO_OWNERl_ESPValid(data.Widget) then
+        g_POLO_OWNERl_ESPDestroyWidgetData(data)
+        data=g_POLO_OWNERl_ESPCreateDecorationRoot()
+        g_POLO_OWNERl_ShotESP.Decorations[key]=data
     end
     if not data then return end
     local h=math.abs(feet.Y-head.Y)
@@ -4490,11 +4490,11 @@ local function g_UXOfficial_ESPUpdateDecoration(key,character,head,feet,opt,stag
     local moved=not data.X or math.abs(data.X-x)>=.25 or math.abs(data.Y-y)>=.25
     local scaled=not data.Scale or math.abs(data.Scale-scale)>=.001
     if moved then
-        local ok=pcall(function() data.Slot:SetPosition(g_UXOfficial_ESPV2(x,y)) end)
+        local ok=pcall(function() data.Slot:SetPosition(g_POLO_OWNERl_ESPV2(x,y)) end)
         if ok then data.X,data.Y=x,y end
     end
     if scaled then
-        local ok=pcall(function() data.Widget:SetRenderScale(g_UXOfficial_ESPV2(scale,scale)) end)
+        local ok=pcall(function() data.Widget:SetRenderScale(g_POLO_OWNERl_ESPV2(scale,scale)) end)
         if ok then data.Scale=scale else data.Scale=nil end
     end
     if data.Visible~=true then
@@ -4502,33 +4502,33 @@ local function g_UXOfficial_ESPUpdateDecoration(key,character,head,feet,opt,stag
         if ok then data.Visible=true end
     end
     -- Header: handled by ESPUpdateHeaderFrame (screen-space, dynamic width) — hide DecorationRoot version
-    if data.Groups.Header then g_UXOfficial_ESPSetGroupVisible(data.Groups.Header, false) end
-    local theme=g_UXOfficial_ESPTheme(isBot)
+    if data.Groups.Header then g_POLO_OWNERl_ESPSetGroupVisible(data.Groups.Header, false) end
+    local theme=g_POLO_OWNERl_ESPTheme(isBot)
     local arcs=data.Groups.Arcs
-    if opt.Box then arcs=g_UXOfficial_ESPBuildArcs(data) end
-    if arcs then g_UXOfficial_ESPApplyGroupTheme(arcs,theme,"Arcs") end
-    g_UXOfficial_ESPSetGroupVisible(arcs,opt.Box==true)
+    if opt.Box then arcs=g_POLO_OWNERl_ESPBuildArcs(data) end
+    if arcs then g_POLO_OWNERl_ESPApplyGroupTheme(arcs,theme,"Arcs") end
+    g_POLO_OWNERl_ESPSetGroupVisible(arcs,opt.Box==true)
     local health=data.Groups.Health
-    if opt.Health then health=g_UXOfficial_ESPBuildHealth(data) end
+    if opt.Health then health=g_POLO_OWNERl_ESPBuildHealth(data) end
     local healthTypeChanged=health and health.ThemeKey~=theme.Key
-    if health then g_UXOfficial_ESPApplyGroupTheme(health,theme,"Health") end
-    g_UXOfficial_ESPSetGroupVisible(health,opt.Health==true)
+    if health then g_POLO_OWNERl_ESPApplyGroupTheme(health,theme,"Health") end
+    g_POLO_OWNERl_ESPSetGroupVisible(health,opt.Health==true)
     if health and opt.Health then
-        local ratio=g_UXOfficial_ESPHealthRatio(character)
+        local ratio=g_POLO_OWNERl_ESPHealthRatio(character)
         local filled=math.ceil(ratio*8-.001)
         -- Low health is red, medium health is yellow, and high/full health is green.
         local healthColor
         if ratio<=0.30 then
-            healthColor=g_UXOfficial_ESPColor(1.0,0.30,0.22,1.0)
+            healthColor=g_POLO_OWNERl_ESPColor(1.0,0.30,0.22,1.0)
         elseif ratio<=0.70 then
-            healthColor=g_UXOfficial_ESPColor(1.0,0.90,0.42,1.0)
+            healthColor=g_POLO_OWNERl_ESPColor(1.0,0.90,0.42,1.0)
         else
-            healthColor=g_UXOfficial_ESPColor(1.0,0.72,0.20,1.0)
+            healthColor=g_POLO_OWNERl_ESPColor(1.0,0.72,0.20,1.0)
         end
         if health.Filled~=filled or health.HealthColorKey~= (ratio<=0.30 and "red" or (ratio<=0.70 and "yellow" or "green")) or healthTypeChanged then
             local ok=pcall(function()
-                for i=1,8 do health[i+1].Widget:SetBrushColor(i<=filled and healthColor or g_UXOfficial_ESPColor(0.035,0.04,0.05,0.88)) end
-                health[1].Widget:SetBrushColor(g_UXOfficial_ESPColor(0.005,0.007,0.010,0.95))
+                for i=1,8 do health[i+1].Widget:SetBrushColor(i<=filled and healthColor or g_POLO_OWNERl_ESPColor(0.035,0.04,0.05,0.88)) end
+                health[1].Widget:SetBrushColor(g_POLO_OWNERl_ESPColor(0.005,0.007,0.010,0.95))
                 health[10].Widget:SetBrushColor(healthColor)
                 health[11].Widget:SetBrushColor(healthColor)
             end)
@@ -4539,19 +4539,19 @@ local function g_UXOfficial_ESPUpdateDecoration(key,character,head,feet,opt,stag
         end
     end
     local footer=data.Groups.Footer
-    if opt.Distance then footer=g_UXOfficial_ESPBuildFooter(data) end
-    if footer then g_UXOfficial_ESPApplyGroupTheme(footer,theme,"Footer") end
-    g_UXOfficial_ESPSetGroupVisible(footer,opt.Distance==true)
+    if opt.Distance then footer=g_POLO_OWNERl_ESPBuildFooter(data) end
+    if footer then g_POLO_OWNERl_ESPApplyGroupTheme(footer,theme,"Footer") end
+    g_POLO_OWNERl_ESPSetGroupVisible(footer,opt.Distance==true)
 end
 
-local function g_UXOfficial_ESPUpdateHeaderFrame(key,head,feet,enabled,isBot)
-    local group=g_UXOfficial_ShotESP.Headers[key]
-    if not enabled or not head or not feet then g_UXOfficial_ESPHideGroup(group) return end
+local function g_POLO_OWNERl_ESPUpdateHeaderFrame(key,head,feet,enabled,isBot)
+    local group=g_POLO_OWNERl_ShotESP.Headers[key]
+    if not enabled or not head or not feet then g_POLO_OWNERl_ESPHideGroup(group) return end
     local h=math.abs(feet.Y-head.Y)
     -- Compact distance scaling.  The bottom edge stays above the head and all
     -- height growth happens upward, so zooming never pushes the plate onto the body.
     local w=math.max(68.0,math.min(232.0,h*0.315))
-    local cached=g_UXOfficial_ShotESP.Names[key] and g_UXOfficial_ShotESP.Names[key].CachedName or ""
+    local cached=g_POLO_OWNERl_ShotESP.Names[key] and g_POLO_OWNERl_ShotESP.Names[key].CachedName or ""
     w=math.max(w,math.min(232.0,28.0+#tostring(cached)*6.0))
     local hh=math.max(18.0,math.min(48.0,h*0.070))
     local headGap=math.max(4.0,math.min(10.0,h*0.025))
@@ -4564,18 +4564,18 @@ local function g_UXOfficial_ESPUpdateHeaderFrame(key,head,feet,enabled,isBot)
     -- 25 frame/background widgets + 8 horizontal fill bands per corner.
     -- The bands approximate true triangles without using rotated rectangles,
     -- which were the source of the original black corner leakage.
-    local root = g_UXOfficial_ShotESP.HeaderRoots[key]
-    if not root or not g_UXOfficial_ESPValid(root.Widget) then
-        g_UXOfficial_ESPDestroyGroup(group)
-        g_UXOfficial_ShotESP.Headers[key] = nil
+    local root = g_POLO_OWNERl_ShotESP.HeaderRoots[key]
+    if not root or not g_POLO_OWNERl_ESPValid(root.Widget) then
+        g_POLO_OWNERl_ESPDestroyGroup(group)
+        g_POLO_OWNERl_ShotESP.Headers[key] = nil
         group = nil
-        g_UXOfficial_ESPDestroyWidgetData(root)
-        root = g_UXOfficial_ESPCreateDecorationRoot("Header")
-        g_UXOfficial_ShotESP.HeaderRoots[key] = root
+        g_POLO_OWNERl_ESPDestroyWidgetData(root)
+        root = g_POLO_OWNERl_ESPCreateDecorationRoot("Header")
+        g_POLO_OWNERl_ShotESP.HeaderRoots[key] = root
         if not root then return end
         group=root.Groups.__Header
         root.Groups.__Header=nil
-        g_UXOfficial_ShotESP.Headers[key]=group
+        g_POLO_OWNERl_ShotESP.Headers[key]=group
         pcall(function() root.Slot:SetZOrder(30) end)
     end
     -- Move 57 header pieces with one parent slot. Width/height changes still
@@ -4583,14 +4583,14 @@ local function g_UXOfficial_ESPUpdateHeaderFrame(key,head,feet,enabled,isBot)
     local rootY = b
     local moved = not root.X or math.abs(root.X-cx) >= 0.25 or math.abs(root.Y-rootY) >= 0.25
     if moved then
-        local ok = pcall(function() root.Slot:SetPosition(g_UXOfficial_ESPV2(cx,rootY)) end)
+        local ok = pcall(function() root.Slot:SetPosition(g_POLO_OWNERl_ESPV2(cx,rootY)) end)
         if ok then root.X,root.Y = cx,rootY end
     end
-    local theme=g_UXOfficial_ESPTheme(isBot)
+    local theme=g_POLO_OWNERl_ESPTheme(isBot)
     local ready = group and #group == 57
-    if ready then g_UXOfficial_ESPApplyGroupTheme(group,theme,"Header") end
+    if ready then g_POLO_OWNERl_ESPApplyGroupTheme(group,theme,"Header") end
     if ready and group.Width and math.abs(group.Width-w) < 0.25 and math.abs(group.Height-hh) < 0.25 then
-        local healthy = g_UXOfficial_ESPGroupHealthy(group)
+        local healthy = g_POLO_OWNERl_ESPGroupHealthy(group)
         if healthy then
             for _, piece in ipairs(group) do
                 if piece.Drawn then
@@ -4598,12 +4598,12 @@ local function g_UXOfficial_ESPUpdateHeaderFrame(key,head,feet,enabled,isBot)
                         local ok = pcall(function() piece.Widget:SetWidgetVisibility(UEnums.ESlateVisibility.SelfHitTestInvisible) end)
                         if ok then piece.Visible = true end
                     end
-                else g_UXOfficial_ESPHide(piece) end
+                else g_POLO_OWNERl_ESPHide(piece) end
             end
             return
         end
     end
-    group=g_UXOfficial_ESPLineGroup(g_UXOfficial_ShotESP.Headers,key,57,ESP_REAL,root.Widget)
+    group=g_POLO_OWNERl_ESPLineGroup(g_POLO_OWNERl_ShotESP.Headers,key,57,ESP_REAL,root.Widget)
     if not group then return end
     cx, b, t, cy = 0.0, 0.0, -hh, -hh*0.5
     l, r = -w*0.5, w*0.5
@@ -4612,31 +4612,31 @@ local function g_UXOfficial_ESPUpdateHeaderFrame(key,head,feet,enabled,isBot)
         local ok=pcall(function() for i=23,57 do group[i].Slot:SetZOrder(0) end end)
         if ok then group.HeaderStyled=true end
     end
-    g_UXOfficial_ESPApplyGroupTheme(group,theme,"Header")
+    g_POLO_OWNERl_ESPApplyGroupTheme(group,theme,"Header")
     -- octagon border
-    for i,s in ipairs(seg) do g_UXOfficial_ESPDrawLine(group[i],s[1],s[2],s[3],s[4],2.0) end
+    for i,s in ipairs(seg) do g_POLO_OWNERl_ESPDrawLine(group[i],s[1],s[2],s[3],s[4],2.0) end
     -- white inner accent lines on top/bottom edges
-    g_UXOfficial_ESPDrawLine(group[9],l+cut*1.05,t,l+w*0.16,t,1.25)
-    g_UXOfficial_ESPDrawLine(group[10],r-w*0.16,t,r-cut*1.05,t,1.25)
-    g_UXOfficial_ESPDrawLine(group[11],l+cut*1.05,b,l+w*0.16,b,1.25)
-    g_UXOfficial_ESPDrawLine(group[12],r-w*0.16,b,r-cut*1.05,b,1.25)
+    g_POLO_OWNERl_ESPDrawLine(group[9],l+cut*1.05,t,l+w*0.16,t,1.25)
+    g_POLO_OWNERl_ESPDrawLine(group[10],r-w*0.16,t,r-cut*1.05,t,1.25)
+    g_POLO_OWNERl_ESPDrawLine(group[11],l+cut*1.05,b,l+w*0.16,b,1.25)
+    g_POLO_OWNERl_ESPDrawLine(group[12],r-w*0.16,b,r-cut*1.05,b,1.25)
     -- bottom spike
-    g_UXOfficial_ESPDrawLine(group[13],cx-cut*0.7,b,cx,b+cut,2.0)
-    g_UXOfficial_ESPDrawLine(group[14],cx,b+cut,cx+cut*0.7,b,2.0)
+    g_POLO_OWNERl_ESPDrawLine(group[13],cx-cut*0.7,b,cx,b+cut,2.0)
+    g_POLO_OWNERl_ESPDrawLine(group[14],cx,b+cut,cx+cut*0.7,b,2.0)
     -- chevrons (side arrows)
     local co=cut*0.70
-    g_UXOfficial_ESPDrawLine(group[15],l-co*1.9,cy,l-co*1.25,cy-co,2.2)
-    g_UXOfficial_ESPDrawLine(group[16],l-co*1.9,cy,l-co*1.25,cy+co,2.2)
-    g_UXOfficial_ESPDrawLine(group[17],r+co*1.9,cy,r+co*1.25,cy-co,2.2)
-    g_UXOfficial_ESPDrawLine(group[18],r+co*1.9,cy,r+co*1.25,cy+co,2.2)
-    g_UXOfficial_ESPDrawLine(group[19],l-co*2.8,cy,l-co*2.15,cy-co,2.2)
-    g_UXOfficial_ESPDrawLine(group[20],l-co*2.8,cy,l-co*2.15,cy+co,2.2)
-    g_UXOfficial_ESPDrawLine(group[21],r+co*2.8,cy,r+co*2.15,cy-co,2.2)
-    g_UXOfficial_ESPDrawLine(group[22],r+co*2.8,cy,r+co*2.15,cy+co,2.2)
+    g_POLO_OWNERl_ESPDrawLine(group[15],l-co*1.9,cy,l-co*1.25,cy-co,2.2)
+    g_POLO_OWNERl_ESPDrawLine(group[16],l-co*1.9,cy,l-co*1.25,cy+co,2.2)
+    g_POLO_OWNERl_ESPDrawLine(group[17],r+co*1.9,cy,r+co*1.25,cy-co,2.2)
+    g_POLO_OWNERl_ESPDrawLine(group[18],r+co*1.9,cy,r+co*1.25,cy+co,2.2)
+    g_POLO_OWNERl_ESPDrawLine(group[19],l-co*2.8,cy,l-co*2.15,cy-co,2.2)
+    g_POLO_OWNERl_ESPDrawLine(group[20],l-co*2.8,cy,l-co*2.15,cy+co,2.2)
+    g_POLO_OWNERl_ESPDrawLine(group[21],r+co*2.8,cy,r+co*2.15,cy-co,2.2)
+    g_POLO_OWNERl_ESPDrawLine(group[22],r+co*2.8,cy,r+co*2.15,cy+co,2.2)
     -- background: center + left strip + right strip (3-part fill of octagon interior)
-    g_UXOfficial_ESPDrawLine(group[23],l+cut,cy,r-cut,cy,hh)
-    g_UXOfficial_ESPDrawLine(group[24],l,cy,l+cut,cy,hh-2*cut)
-    g_UXOfficial_ESPDrawLine(group[25],r-cut,cy,r,cy,hh-2*cut)
+    g_POLO_OWNERl_ESPDrawLine(group[23],l+cut,cy,r-cut,cy,hh)
+    g_POLO_OWNERl_ESPDrawLine(group[24],l,cy,l+cut,cy,hh-2*cut)
+    g_POLO_OWNERl_ESPDrawLine(group[25],r-cut,cy,r,cy,hh-2*cut)
     -- Fill each missing corner triangle with horizontal stepped bands.  Every
     -- band starts inside the diagonal, so black cannot cross the red border.
     local cornerSteps=8
@@ -4649,15 +4649,15 @@ local function g_UXOfficial_ESPUpdateHeaderFrame(key,head,feet,enabled,isBot)
         local rightEnd=r-cut+inset
 
         if inset>0.5 then
-            g_UXOfficial_ESPDrawLine(group[25+i],leftStart,topY,l+cut+0.5,topY,bandH)
-            g_UXOfficial_ESPDrawLine(group[33+i],r-cut-0.5,topY,rightEnd,topY,bandH)
-            g_UXOfficial_ESPDrawLine(group[41+i],leftStart,bottomY,l+cut+0.5,bottomY,bandH)
-            g_UXOfficial_ESPDrawLine(group[49+i],r-cut-0.5,bottomY,rightEnd,bottomY,bandH)
+            g_POLO_OWNERl_ESPDrawLine(group[25+i],leftStart,topY,l+cut+0.5,topY,bandH)
+            g_POLO_OWNERl_ESPDrawLine(group[33+i],r-cut-0.5,topY,rightEnd,topY,bandH)
+            g_POLO_OWNERl_ESPDrawLine(group[41+i],leftStart,bottomY,l+cut+0.5,bottomY,bandH)
+            g_POLO_OWNERl_ESPDrawLine(group[49+i],r-cut-0.5,bottomY,rightEnd,bottomY,bandH)
         else
-            g_UXOfficial_ESPHide(group[25+i])
-            g_UXOfficial_ESPHide(group[33+i])
-            g_UXOfficial_ESPHide(group[41+i])
-            g_UXOfficial_ESPHide(group[49+i])
+            g_POLO_OWNERl_ESPHide(group[25+i])
+            g_POLO_OWNERl_ESPHide(group[33+i])
+            g_POLO_OWNERl_ESPHide(group[41+i])
+            g_POLO_OWNERl_ESPHide(group[49+i])
         end
     end
     group.Width, group.Height = w, hh
@@ -4666,7 +4666,7 @@ end
 
 
 
-g_UXOfficial_ESPHealthRatio = function(character)
+g_POLO_OWNERl_ESPHealthRatio = function(character)
     local hp, maxHp = nil, nil
     pcall(function()
         hp = character.Health or character.HP or character.CurrentHealth
@@ -4682,7 +4682,7 @@ end
 
 
 
-local g_UXOfficial_ESPBones = {
+local g_POLO_OWNERl_ESPBones = {
     head={"Head","head","head_01"}, neck={"neck_01","Neck","neck"},
     chest={"spine_03","Spine3","chest","Chest"}, spine={"spine_02","Spine2","spine"}, pelvis={"pelvis","Pelvis"},
     ls={"clavicle_l","upperarm_l","UpperArm_L"}, le={"lowerarm_l","LowerArm_L"}, lw={"hand_l","Hand_L"},
@@ -4691,17 +4691,17 @@ local g_UXOfficial_ESPBones = {
     rh={"thigh_r","Thigh_R","hip_r"}, rk={"calf_r","Calf_R","knee_r"}, ra={"foot_r","Foot_R"}
 }
 -- Full-length articulated skeleton: head, torso, shoulders, arms, pelvis and legs.
-local g_UXOfficial_ESPBoneLinks={{"head","neck"},{"neck","chest"},{"chest","spine"},{"spine","pelvis"},{"chest","ls"},{"ls","le"},{"le","lw"},{"chest","rs"},{"rs","re"},{"re","rw"},{"pelvis","lh"},{"lh","lk"},{"lk","la"},{"pelvis","rh"},{"rh","rk"},{"rk","ra"}}
+local g_POLO_OWNERl_ESPBoneLinks={{"head","neck"},{"neck","chest"},{"chest","spine"},{"spine","pelvis"},{"chest","ls"},{"ls","le"},{"le","lw"},{"chest","rs"},{"rs","re"},{"re","rw"},{"pelvis","lh"},{"lh","lk"},{"lk","la"},{"pelvis","rh"},{"rh","rk"},{"rk","ra"}}
 
 -- Cache only the bone-name lookup; world positions and camera projections remain fresh.
-local function g_UXOfficial_ESPBoneScreen(pc, mesh, id, names, cache)
+local function g_POLO_OWNERl_ESPBoneScreen(pc, mesh, id, names, cache)
     local cached = cache[id]
     if cached then
         local ok, loc = pcall(function()
             if mesh.GetSocketLocation then return mesh:GetSocketLocation(cached)
             elseif mesh.GetBoneLocation then return mesh:GetBoneLocation(cached) end
         end)
-        if ok and loc and tonumber(loc.X) then return g_UXOfficial_ESPProject(pc,loc) end
+        if ok and loc and tonumber(loc.X) then return g_POLO_OWNERl_ESPProject(pc,loc) end
         cache[id] = nil
     end
     for _, name in ipairs(names) do
@@ -4716,45 +4716,45 @@ local function g_UXOfficial_ESPBoneScreen(pc, mesh, id, names, cache)
         end)
         if ok and loc and tonumber(loc.X) then
             cache[id] = name
-            return g_UXOfficial_ESPProject(pc,loc)
+            return g_POLO_OWNERl_ESPProject(pc,loc)
         end
     end
     return nil
 end
 
-local function g_UXOfficial_ESPUpdateSkeleton(key, character, pc, enabled, isBot, visibilityColor)
-    local group = g_UXOfficial_ShotESP.Skeletons[key]
-    if not enabled then g_UXOfficial_ESPHideGroup(group) return end
+local function g_POLO_OWNERl_ESPUpdateSkeleton(key, character, pc, enabled, isBot, visibilityColor)
+    local group = g_POLO_OWNERl_ShotESP.Skeletons[key]
+    if not enabled then g_POLO_OWNERl_ESPHideGroup(group) return end
     local mesh = nil
     pcall(function() mesh=character.Mesh or (character.GetMesh and character:GetMesh()) end)
-    if not g_UXOfficial_ESPValid(mesh) then g_UXOfficial_ESPHideGroup(group) return end
-    if g_UXOfficial_ShotESP.BoneMeshes[key] ~= mesh then
-        g_UXOfficial_ShotESP.BoneMeshes[key] = mesh
-        g_UXOfficial_ShotESP.BoneNameCache[key] = {}
-        g_UXOfficial_ShotESP.BonePoints[key] = {}
+    if not g_POLO_OWNERl_ESPValid(mesh) then g_POLO_OWNERl_ESPHideGroup(group) return end
+    if g_POLO_OWNERl_ShotESP.BoneMeshes[key] ~= mesh then
+        g_POLO_OWNERl_ShotESP.BoneMeshes[key] = mesh
+        g_POLO_OWNERl_ShotESP.BoneNameCache[key] = {}
+        g_POLO_OWNERl_ShotESP.BonePoints[key] = {}
     end
-    local points = g_UXOfficial_ShotESP.BonePoints[key]
-    local cache = g_UXOfficial_ShotESP.BoneNameCache[key]
-    local theme=g_UXOfficial_ESPTheme(isBot)
-    local baseCount=#g_UXOfficial_ESPBoneLinks
+    local points = g_POLO_OWNERl_ShotESP.BonePoints[key]
+    local cache = g_POLO_OWNERl_ShotESP.BoneNameCache[key]
+    local theme=g_POLO_OWNERl_ESPTheme(isBot)
+    local baseCount=#g_POLO_OWNERl_ESPBoneLinks
     local detailCount=60
-    group = g_UXOfficial_ESPLineGroup(g_UXOfficial_ShotESP.Skeletons,key,baseCount+detailCount,ESP_SKELETON_YELLOW)
+    group = g_POLO_OWNERl_ESPLineGroup(g_POLO_OWNERl_ShotESP.Skeletons,key,baseCount+detailCount,ESP_SKELETON_YELLOW)
     if not group then return end
     local skeletonColor = visibilityColor or ESP_SKELETON_YELLOW
-    g_UXOfficial_ESPApplyGroupTheme(group,{Key=theme.Key.."_NOVA_APEX_V14_ECLIPSE",Main=skeletonColor,Light=skeletonColor,Background=theme.Background,Empty=theme.Empty},"Skeleton")
-    for id, names in pairs(g_UXOfficial_ESPBones) do
-        points[id] = g_UXOfficial_ESPBoneScreen(pc,mesh,id,names,cache)
+    g_POLO_OWNERl_ESPApplyGroupTheme(group,{Key=theme.Key.."_NOVA_APEX_V14_ECLIPSE",Main=skeletonColor,Light=skeletonColor,Background=theme.Background,Empty=theme.Empty},"Skeleton")
+    for id, names in pairs(g_POLO_OWNERl_ESPBones) do
+        points[id] = g_POLO_OWNERl_ESPBoneScreen(pc,mesh,id,names,cache)
     end
     local ankle = points.la or points.ra
     local skeletonH = (points.head and ankle) and math.abs(ankle.Y-points.head.Y) or 360.0
     local thickness = math.max(1.15,math.min(3.0,skeletonH*0.00325))
-    local spectrum={g_UXOfficial_ESPColor(0.20,1.0,0.82,1.0),
-        g_UXOfficial_ESPColor(0.10,0.72,1.0,1.0),
-        g_UXOfficial_ESPColor(0.42,0.38,1.0,1.0),
-        g_UXOfficial_ESPColor(0.82,0.28,1.0,1.0),
-        g_UXOfficial_ESPColor(1.0,0.32,0.58,1.0),
-        g_UXOfficial_ESPColor(1.0,0.68,0.20,1.0),
-        g_UXOfficial_ESPColor(0.92,1.0,0.34,1.0)}
+    local spectrum={g_POLO_OWNERl_ESPColor(0.20,1.0,0.82,1.0),
+        g_POLO_OWNERl_ESPColor(0.10,0.72,1.0,1.0),
+        g_POLO_OWNERl_ESPColor(0.42,0.38,1.0,1.0),
+        g_POLO_OWNERl_ESPColor(0.82,0.28,1.0,1.0),
+        g_POLO_OWNERl_ESPColor(1.0,0.32,0.58,1.0),
+        g_POLO_OWNERl_ESPColor(1.0,0.68,0.20,1.0),
+        g_POLO_OWNERl_ESPColor(0.92,1.0,0.34,1.0)}
     local phase=math.floor((os.clock and os.clock() or 0)*7.0)
     for i=1,baseCount+detailCount do
         local color=spectrum[((i+phase-1)%#spectrum)+1]
@@ -4764,10 +4764,10 @@ local function g_UXOfficial_ESPUpdateSkeleton(key, character, pc, enabled, isBot
             piece.SpectrumPhase=phase
         end
     end
-    for i, link in ipairs(g_UXOfficial_ESPBoneLinks) do
+    for i, link in ipairs(g_POLO_OWNERl_ESPBoneLinks) do
         local a, b = points[link[1]], points[link[2]]
-        if a and b then g_UXOfficial_ESPDrawLine(group[i],a.X,a.Y,b.X,b.Y,thickness)
-        else g_UXOfficial_ESPHide(group[i]) end
+        if a and b then g_POLO_OWNERl_ESPDrawLine(group[i],a.X,a.Y,b.X,b.Y,thickness)
+        else g_POLO_OWNERl_ESPHide(group[i]) end
     end
     local extra={}
     local function add(x1,y1,x2,y2,w)
@@ -4851,44 +4851,44 @@ local function g_UXOfficial_ESPUpdateSkeleton(key, character, pc, enabled, isBot
     for j=1,detailCount do
         local line=extra[j]
         local idx=baseCount+j
-        if line then g_UXOfficial_ESPDrawLine(group[idx],line[1],line[2],line[3],line[4],line[5])
-        else g_UXOfficial_ESPHide(group[idx]) end
+        if line then g_POLO_OWNERl_ESPDrawLine(group[idx],line[1],line[2],line[3],line[4],line[5])
+        else g_POLO_OWNERl_ESPHide(group[idx]) end
     end
 end
--- ESP enemy name widget made by @UXOfficial
-local function g_UXOfficial_ESPCreateNameTag(isBot)
-    local canvas = g_UXOfficial_ESPGetCanvas()
-    if not g_UXOfficial_ESPValid(canvas) then return nil end
+-- ESP enemy name widget made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPCreateNameTag(isBot)
+    local canvas = g_POLO_OWNERl_ESPGetCanvas()
+    if not g_POLO_OWNERl_ESPValid(canvas) then return nil end
     local pooled=ESPWidgetPool.Take(ESPWidgetPool.V2,"NameV2",canvas)
     if pooled then
-        local theme=g_UXOfficial_ESPTheme(isBot)
-        g_UXOfficial_ESPSetTextColor(pooled.Text,theme.Text)
-        g_UXOfficial_ESPSetTextColor(pooled.DistanceText,theme.Text)
-        g_UXOfficial_ESPSetFont(pooled.Text,tonumber(_G.g_UXOfficial_UXOfficialShotESP.NameFontSize) or 16,0)
-        g_UXOfficial_ESPSetFont(pooled.DistanceText,tonumber(_G.g_UXOfficial_UXOfficialShotESP.DistanceFontSize) or 20,0)
+        local theme=g_POLO_OWNERl_ESPTheme(isBot)
+        g_POLO_OWNERl_ESPSetTextColor(pooled.Text,theme.Text)
+        g_POLO_OWNERl_ESPSetTextColor(pooled.DistanceText,theme.Text)
+        g_POLO_OWNERl_ESPSetFont(pooled.Text,tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.NameFontSize) or 16,0)
+        g_POLO_OWNERl_ESPSetFont(pooled.DistanceText,tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.DistanceFontSize) or 20,0)
         pooled.IsBot=isBot;pooled.ContainerVisible=false
         if pooled then return pooled end
     end
 
     local container, nameText, distanceText, namePlate, badgeText = nil, nil, nil, nil, nil
     pcall(function() container = CGame:NewObjectFromPath("/Script/UMG.CanvasPanel", canvas) end)
-    if not g_UXOfficial_ESPValid(container) then return nil end
+    if not g_POLO_OWNERl_ESPValid(container) then return nil end
     -- APEX target plate: compact obsidian glass with solar / glacier identity.
     pcall(function() namePlate = CGame:NewObjectFromPath("/Script/UMG.Border", container) end)
     pcall(function() badgeText = CGame:NewObjectFromPath("/Script/UMG.TextBlock", container) end)
     pcall(function() nameText = CGame:NewObjectFromPath("/Script/UMG.TextBlock", container) end)
     pcall(function() distanceText = CGame:NewObjectFromPath("/Script/UMG.TextBlock", container) end)
-    if not g_UXOfficial_ESPValid(nameText) or not g_UXOfficial_ESPValid(distanceText) then
+    if not g_POLO_OWNERl_ESPValid(nameText) or not g_POLO_OWNERl_ESPValid(distanceText) then
         pcall(function() container:RemoveFromParent() end)
         return nil
     end
 
     pcall(function()
-        if g_UXOfficial_ESPValid(namePlate) then
-            namePlate:SetBrushColor(isBot and g_UXOfficial_ESPColor(0.012,0.042,0.075,0.96) or g_UXOfficial_ESPColor(0.055,0.026,0.012,0.96))
+        if g_POLO_OWNERl_ESPValid(namePlate) then
+            namePlate:SetBrushColor(isBot and g_POLO_OWNERl_ESPColor(0.012,0.042,0.075,0.96) or g_POLO_OWNERl_ESPColor(0.055,0.026,0.012,0.96))
             namePlate:SetWidgetVisibility(UEnums.ESlateVisibility.SelfHitTestInvisible)
         end
-        if g_UXOfficial_ESPValid(badgeText) then
+        if g_POLO_OWNERl_ESPValid(badgeText) then
             badgeText:SetText(isBot and "B" or "D")
             badgeText:SetWidgetVisibility(UEnums.ESlateVisibility.SelfHitTestInvisible)
             if badgeText.SetJustification then badgeText:SetJustification(1) end
@@ -4898,23 +4898,23 @@ local function g_UXOfficial_ESPCreateNameTag(isBot)
         nameText:SetWidgetVisibility(UEnums.ESlateVisibility.SelfHitTestInvisible)
         distanceText:SetWidgetVisibility(UEnums.ESlateVisibility.SelfHitTestInvisible)
         if nameText.SetJustification then nameText:SetJustification(1) end
-        if nameText.SetRenderTransformPivot then nameText:SetRenderTransformPivot(g_UXOfficial_ESPV2(.5,.5)) end
+        if nameText.SetRenderTransformPivot then nameText:SetRenderTransformPivot(g_POLO_OWNERl_ESPV2(.5,.5)) end
         if distanceText.SetJustification then distanceText:SetJustification(1) end
-        if distanceText.SetRenderTransformPivot then distanceText:SetRenderTransformPivot(g_UXOfficial_ESPV2(.5,.5)) end
+        if distanceText.SetRenderTransformPivot then distanceText:SetRenderTransformPivot(g_POLO_OWNERl_ESPV2(.5,.5)) end
     end)
 
-    local theme=g_UXOfficial_ESPTheme(isBot)
+    local theme=g_POLO_OWNERl_ESPTheme(isBot)
     -- Crisp ivory typography with team-colored metadata.
-    g_UXOfficial_ESPSetTextColor(nameText, g_UXOfficial_ESPColor(1.0,0.97,0.88,1.0))
-    g_UXOfficial_ESPSetTextColor(distanceText, theme.Text)
-    g_UXOfficial_ESPSetTextColor(badgeText, theme.Light)
-    g_UXOfficial_ESPSetFont(badgeText, 11, 0)
-    g_UXOfficial_ESPSetFont(nameText, math.min(12,tonumber(_G.g_UXOfficial_UXOfficialShotESP.NameFontSize) or 12), 0)
+    g_POLO_OWNERl_ESPSetTextColor(nameText, g_POLO_OWNERl_ESPColor(1.0,0.97,0.88,1.0))
+    g_POLO_OWNERl_ESPSetTextColor(distanceText, theme.Text)
+    g_POLO_OWNERl_ESPSetTextColor(badgeText, theme.Light)
+    g_POLO_OWNERl_ESPSetFont(badgeText, 11, 0)
+    g_POLO_OWNERl_ESPSetFont(nameText, math.min(12,tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.NameFontSize) or 12), 0)
     -- Distance labels are intentionally borderless; the larger glyphs provide clarity.
-    g_UXOfficial_ESPSetFont(distanceText, math.min(14,tonumber(_G.g_UXOfficial_UXOfficialShotESP.DistanceFontSize) or 14), 0)
+    g_POLO_OWNERl_ESPSetFont(distanceText, math.min(14,tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.DistanceFontSize) or 14), 0)
     local nameSlot, distanceSlot, mainSlot, plateSlot, badgeSlot = nil, nil, nil, nil, nil
-    if g_UXOfficial_ESPValid(namePlate) then pcall(function() plateSlot = container:AddChildToCanvas(namePlate) end) end
-    if g_UXOfficial_ESPValid(badgeText) then pcall(function() badgeSlot = container:AddChildToCanvas(badgeText) end) end
+    if g_POLO_OWNERl_ESPValid(namePlate) then pcall(function() plateSlot = container:AddChildToCanvas(namePlate) end) end
+    if g_POLO_OWNERl_ESPValid(badgeText) then pcall(function() badgeSlot = container:AddChildToCanvas(badgeText) end) end
     pcall(function() nameSlot = container:AddChildToCanvas(nameText) end)
     pcall(function() distanceSlot = container:AddChildToCanvas(distanceText) end)
     if not nameSlot or not distanceSlot then
@@ -4929,25 +4929,25 @@ local function g_UXOfficial_ESPCreateNameTag(isBot)
 
     pcall(function()
         mainSlot:SetAutoSize(false)
-        mainSlot:SetAlignment(g_UXOfficial_ESPV2(0.0, 0.0))
+        mainSlot:SetAlignment(g_POLO_OWNERl_ESPV2(0.0, 0.0))
         mainSlot:SetZOrder(65)
         if plateSlot then
             plateSlot:SetAutoSize(false)
-            plateSlot:SetPosition(g_UXOfficial_ESPV2(0,0))
-            plateSlot:SetSize(g_UXOfficial_ESPV2(180,28))
+            plateSlot:SetPosition(g_POLO_OWNERl_ESPV2(0,0))
+            plateSlot:SetSize(g_POLO_OWNERl_ESPV2(180,28))
             plateSlot:SetZOrder(0)
         end
         if badgeSlot then
             badgeSlot:SetAutoSize(false)
-            badgeSlot:SetPosition(g_UXOfficial_ESPV2(8,0))
-            badgeSlot:SetSize(g_UXOfficial_ESPV2(22,28))
+            badgeSlot:SetPosition(g_POLO_OWNERl_ESPV2(8,0))
+            badgeSlot:SetSize(g_POLO_OWNERl_ESPV2(22,28))
             badgeSlot:SetZOrder(2)
         end
         nameSlot:SetAutoSize(true)
-        nameSlot:SetAlignment(g_UXOfficial_ESPV2(0.5, 0.5))
+        nameSlot:SetAlignment(g_POLO_OWNERl_ESPV2(0.5, 0.5))
         nameSlot:SetZOrder(1)
         distanceSlot:SetAutoSize(true)
-        distanceSlot:SetAlignment(g_UXOfficial_ESPV2(0.5, 0.5))
+        distanceSlot:SetAlignment(g_POLO_OWNERl_ESPV2(0.5, 0.5))
         distanceSlot:SetZOrder(1)
     end)
 
@@ -4967,15 +4967,15 @@ local function g_UXOfficial_ESPCreateNameTag(isBot)
     return ESPWidgetPool.Tag(ESPWidgetPool.V2,"NameV2",canvas,data)
 end
 
--- ESP enemy name and distance made by @UXOfficial
-local function g_UXOfficial_ESPUpdateNameTag(key, character, headScreen, footScreen, isBot, distance, forceName, forceDistance, distanceColor, distanceColorKey)
-    local showName = _G.g_UXOfficial_ESPOptions.Name == true
-    local showDistance = _G.g_UXOfficial_ESPOptions.Distance == true
+-- ESP enemy name and distance made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPUpdateNameTag(key, character, headScreen, footScreen, isBot, distance, forceName, forceDistance, distanceColor, distanceColorKey)
+    local showName = _G.g_POLO_OWNERl_ESPOptions.Name == true
+    local showDistance = _G.g_POLO_OWNERl_ESPOptions.Distance == true
     if forceName~=nil then showName=forceName==true end
     if forceDistance~=nil then showDistance=forceDistance==true end
-    local data = g_UXOfficial_ShotESP.Names[key]
+    local data = g_POLO_OWNERl_ShotESP.Names[key]
     if not showName and not showDistance then
-        if data and data.ContainerVisible~=false and g_UXOfficial_ESPValid(data.Widget) then pcall(function() data.Widget:SetWidgetVisibility(UEnums.ESlateVisibility.Collapsed) end) data.ContainerVisible=false end
+        if data and data.ContainerVisible~=false and g_POLO_OWNERl_ESPValid(data.Widget) then pcall(function() data.Widget:SetWidgetVisibility(UEnums.ESlateVisibility.Collapsed) end) data.ContainerVisible=false end
         return
     end
     -- Fix: only cache non-empty resolved names; "" is truthy in Lua so never cache it
@@ -4985,7 +4985,7 @@ local function g_UXOfficial_ESPUpdateNameTag(key, character, headScreen, footScr
         if type(cached) == "string" and #cached > 0 then
             name = cached
         else
-            name = g_UXOfficial_ESPResolvePlayerName(character)
+            name = g_POLO_OWNERl_ESPResolvePlayerName(character)
             if data and type(name) == "string" and #name > 0 then
                 data.CachedName = name
             end
@@ -4998,17 +4998,17 @@ local function g_UXOfficial_ESPUpdateNameTag(key, character, headScreen, footScr
         name = ""
     end
     if not headScreen then
-        if data and g_UXOfficial_ESPValid(data.Widget) then
+        if data and g_POLO_OWNERl_ESPValid(data.Widget) then
             pcall(function() data.Widget:SetWidgetVisibility(UEnums.ESlateVisibility.Collapsed) end)
             data.ContainerVisible=false
         end
         return
     end
 
-    if not data or not g_UXOfficial_ESPValid(data.Widget) then
-        g_UXOfficial_ESPDestroyWidgetData(data)
-        data = g_UXOfficial_ESPCreateNameTag(isBot)
-        g_UXOfficial_ShotESP.Names[key] = data
+    if not data or not g_POLO_OWNERl_ESPValid(data.Widget) then
+        g_POLO_OWNERl_ESPDestroyWidgetData(data)
+        data = g_POLO_OWNERl_ESPCreateNameTag(isBot)
+        g_POLO_OWNERl_ShotESP.Names[key] = data
         -- Only cache real resolved names on creation, not fallback labels
         if data and type(name)=="string" and #name>0 and name~="BOT" and name~="BOT PLAYER" and name~="PLAYER" then
             data.CachedName = name
@@ -5016,14 +5016,14 @@ local function g_UXOfficial_ESPUpdateNameTag(key, character, headScreen, footScr
     end
     if not data then return end
     if data.IsBot~=isBot then
-        local theme=g_UXOfficial_ESPTheme(isBot)
-        g_UXOfficial_ESPSetTextColor(data.Text,theme.Text)
+        local theme=g_POLO_OWNERl_ESPTheme(isBot)
+        g_POLO_OWNERl_ESPSetTextColor(data.Text,theme.Text)
         data.IsBot=isBot
     end
     -- Distance label always uses the exact same live color as the skeleton
     -- and snap line: cover = black; otherwise health = red/yellow/green.
     if distanceColor then
-        g_UXOfficial_ESPSetTextColor(data.DistanceText,distanceColor)
+        g_POLO_OWNERl_ESPSetTextColor(data.DistanceText,distanceColor)
         data.DistanceColorKey=distanceColorKey
     end
 
@@ -5064,7 +5064,7 @@ local function g_UXOfficial_ESPUpdateNameTag(key, character, headScreen, footScr
         local shownName = showName and (targetPrefix .. name) or ""
         local shownDistance = showDistance and distanceLabel or ""
         if data.PlateSlot then
-            data.PlateSlot:SetSize(g_UXOfficial_ESPV2(math.max(112.0,math.min(250.0,w+22.0)),hh))
+            data.PlateSlot:SetSize(g_POLO_OWNERl_ESPV2(math.max(112.0,math.min(250.0,w+22.0)),hh))
         end
         if data.BadgeText and data.LastBadgeType ~= isBot then
             data.BadgeText:SetText(isBot and "B" or "D")
@@ -5074,8 +5074,8 @@ local function g_UXOfficial_ESPUpdateNameTag(key, character, headScreen, footScr
             data.Text:SetText(shownName)
             data.LastName = shownName
         end
-        if data.NameScale~=nameScale then data.Text:SetRenderScale(g_UXOfficial_ESPV2(nameScale,nameScale)) end
-        if data.DistanceScale~=distanceScale then data.DistanceText:SetRenderScale(g_UXOfficial_ESPV2(distanceScale,distanceScale)) end
+        if data.NameScale~=nameScale then data.Text:SetRenderScale(g_POLO_OWNERl_ESPV2(nameScale,nameScale)) end
+        if data.DistanceScale~=distanceScale then data.DistanceText:SetRenderScale(g_POLO_OWNERl_ESPV2(distanceScale,distanceScale)) end
         if data.LastDistance ~= shownDistance then
             data.DistanceText:SetText(shownDistance)
             data.LastDistance = shownDistance
@@ -5089,19 +5089,19 @@ local function g_UXOfficial_ESPUpdateNameTag(key, character, headScreen, footScr
 
         -- Move the container to match the header octagon exactly
         if layoutChanged then
-            data.Slot:SetPosition(g_UXOfficial_ESPV2(x, y))
-            data.Slot:SetSize(g_UXOfficial_ESPV2(w, hh))
+            data.Slot:SetPosition(g_POLO_OWNERl_ESPV2(x, y))
+            data.Slot:SetSize(g_POLO_OWNERl_ESPV2(w, hh))
         end
 
         -- Name text centered inside container (matches header box center)
         if data.LayoutW~=w or data.LayoutH~=hh then
-            data.TextSlot:SetPosition(g_UXOfficial_ESPV2(w*0.5, hh*0.5))
+            data.TextSlot:SetPosition(g_POLO_OWNERl_ESPV2(w*0.5, hh*0.5))
         end
 
         -- Distance text below the header box
         local distChanged = not data.DistX or math.abs(data.DistX-distX)>=0.25 or math.abs((data.DistY or 0)-distY)>=0.25
         if distChanged then
-            data.DistanceSlot:SetPosition(g_UXOfficial_ESPV2(distX, distY))
+            data.DistanceSlot:SetPosition(g_POLO_OWNERl_ESPV2(distX, distY))
         end
 
         if data.ContainerVisible~=true then
@@ -5118,12 +5118,12 @@ local function g_UXOfficial_ESPUpdateNameTag(key, character, headScreen, footScr
 end
 
 -- Unified premium gold HUD: enemy/bot counter + model-target plates
-local function g_UXOfficial_ESPCreateCounter()
-    local canvas = g_UXOfficial_ESPGetCanvas()
-    if not g_UXOfficial_ESPValid(canvas) then return nil end
+local function g_POLO_OWNERl_ESPCreateCounter()
+    local canvas = g_POLO_OWNERl_ESPGetCanvas()
+    if not g_POLO_OWNERl_ESPValid(canvas) then return nil end
     local container=nil
     pcall(function() container=CGame:NewObjectFromPath("/Script/UMG.CanvasPanel",canvas) end)
-    if not g_UXOfficial_ESPValid(container) then return nil end
+    if not g_POLO_OWNERl_ESPValid(container) then return nil end
     -- Compact premium frame: player side uses the visibility/health palette; bot side uses teal.
     local displayW,displayH=360.0,46.0
     local fontSize,fontScale=12,0.94
@@ -5136,15 +5136,15 @@ local function g_UXOfficial_ESPCreateCounter()
     local function addRect(x,y,w,h,color,z)
         local widget=nil
         pcall(function() widget=CGame:NewObjectFromPath("/Script/UMG.Border",container) end)
-        if not g_UXOfficial_ESPValid(widget) then return nil end
+        if not g_POLO_OWNERl_ESPValid(widget) then return nil end
         local slot=nil
         pcall(function()
             widget:SetBrushColor(color)
             widget:SetWidgetVisibility(UEnums.ESlateVisibility.SelfHitTestInvisible)
             slot=container:AddChildToCanvas(widget)
             slot:SetAutoSize(false)
-            slot:SetPosition(g_UXOfficial_ESPV2(x*sx,y*sy))
-            slot:SetSize(g_UXOfficial_ESPV2(math.max(1.0,w*sx),math.max(1.0,h*sy)))
+            slot:SetPosition(g_POLO_OWNERl_ESPV2(x*sx,y*sy))
+            slot:SetSize(g_POLO_OWNERl_ESPV2(math.max(1.0,w*sx),math.max(1.0,h*sy)))
             slot:SetZOrder(z or 1)
         end)
         if not slot then return nil end
@@ -5153,10 +5153,10 @@ local function g_UXOfficial_ESPCreateCounter()
     end
 
     local function addLine(x1,y1,x2,y2,thickness,color,z)
-        local line=g_UXOfficial_ESPCreateLine(color,container)
+        local line=g_POLO_OWNERl_ESPCreateLine(color,container)
         if not line then return nil end
         pcall(function() line.Slot:SetZOrder(z or 8) end)
-        g_UXOfficial_ESPDrawLine(line,x1*sx,y1*sy,x2*sx,y2*sy,thickness*strokeScale)
+        g_POLO_OWNERl_ESPDrawLine(line,x1*sx,y1*sy,x2*sx,y2*sy,thickness*strokeScale)
         pieces[#pieces+1]=line
         return line
     end
@@ -5172,20 +5172,20 @@ local function g_UXOfficial_ESPCreateCounter()
         local innerInset=48.0-t*31.0
         local leftRight=half-innerInset
         local rightLeft=half+innerInset
-        local enemyBase=g_UXOfficial_ESPColor(0.055,0.17,0.075,0.76+t*0.08)
-        local botBase=g_UXOfficial_ESPColor(0.045,0.10,0.20,0.76+t*0.08)
+        local enemyBase=g_POLO_OWNERl_ESPColor(0.055,0.17,0.075,0.76+t*0.08)
+        local botBase=g_POLO_OWNERl_ESPColor(0.045,0.10,0.20,0.76+t*0.08)
         addRect(outerInset,y,leftRight-outerInset,bandH+0.15,enemyBase,1)
         addRect(rightLeft,y,width-outerInset-rightLeft,bandH+0.15,botBase,1)
     end
 
     -- Military status palette: green hostiles panel, blue bot panel, amber warning seams.
     local enemyGlow={
-        g_UXOfficial_ESPColor(0.20,0.98,0.34,1.0),
-        g_UXOfficial_ESPColor(0.66,0.92,0.20,1.0),
-        g_UXOfficial_ESPColor(1.0,0.78,0.12,1.0),
-        g_UXOfficial_ESPColor(0.22,0.72,0.30,1.0),
-        g_UXOfficial_ESPColor(0.92,0.92,0.42,1.0),
-        g_UXOfficial_ESPColor(0.30,0.86,0.38,1.0)
+        g_POLO_OWNERl_ESPColor(0.20,0.98,0.34,1.0),
+        g_POLO_OWNERl_ESPColor(0.66,0.92,0.20,1.0),
+        g_POLO_OWNERl_ESPColor(1.0,0.78,0.12,1.0),
+        g_POLO_OWNERl_ESPColor(0.22,0.72,0.30,1.0),
+        g_POLO_OWNERl_ESPColor(0.92,0.92,0.42,1.0),
+        g_POLO_OWNERl_ESPColor(0.30,0.86,0.38,1.0)
     }
     local enemyMultiColorPieces={}
     local lp={{4,3},{half-48,3},{half-26,height*0.62},{half-13,height-3},{25,height-3},{4,3}}
@@ -5198,7 +5198,7 @@ local function g_UXOfficial_ESPCreateCounter()
             enemyMultiColorPieces[#enemyMultiColorPieces+1]=glowPiece
         end
     end
-    local botAccent=g_UXOfficial_ESPColor(0.20,0.62,1.0,1.0)
+    local botAccent=g_POLO_OWNERl_ESPColor(0.20,0.62,1.0,1.0)
     for i=1,#rp-1 do addLine(rp[i][1],rp[i][2],rp[i+1][1],rp[i+1][2],2.8,botAccent,7) end
 
     -- Central armored spine with stepped warning bars and a downward shield tip.
@@ -5210,11 +5210,11 @@ local function g_UXOfficial_ESPCreateCounter()
         local hw
         if t<0.58 then hw=39.0-t*17.0 else hw=29.0-(t-0.58)*46.0 end
         hw=math.max(10.0,hw)
-        local centerColor=(i%4==0) and g_UXOfficial_ESPColor(0.28,0.34,0.12,0.98) or ESP_COUNTER_CENTER
+        local centerColor=(i%4==0) and g_POLO_OWNERl_ESPColor(0.28,0.34,0.12,0.98) or ESP_COUNTER_CENTER
         addRect(half-hw,y,hw*2.0,shieldBand+0.15,centerColor,5)
     end
-    addLine(half-7,4,half-7,height*0.64,1.2,g_UXOfficial_ESPColor(0.92,0.72,0.16,0.96),8)
-    addLine(half+7,4,half+7,height*0.64,1.2,g_UXOfficial_ESPColor(0.92,0.72,0.16,0.96),8)
+    addLine(half-7,4,half-7,height*0.64,1.2,g_POLO_OWNERl_ESPColor(0.92,0.72,0.16,0.96),8)
+    addLine(half+7,4,half+7,height*0.64,1.2,g_POLO_OWNERl_ESPColor(0.92,0.72,0.16,0.96),8)
 
     -- Heavy-duty corner claws, stepped lower rails and a bright central insignia.
     addLine(5,4,17,height-5,4.0,enemyGlow[1],9)
@@ -5223,8 +5223,8 @@ local function g_UXOfficial_ESPCreateCounter()
     addLine(width-14,4,width-26,height-5,2.0,botAccent,9)
     addLine(half-17,5,half-9,height*0.58,4.5,enemyGlow[2],10)
     addLine(half+17,5,half+9,height*0.58,4.5,botAccent,10)
-    addLine(half-14,16,half,43,6.0,g_UXOfficial_ESPColor(0.98,0.84,0.30,1.0),11)
-    addLine(half+14,16,half,43,6.0,g_UXOfficial_ESPColor(0.98,0.84,0.30,1.0),11)
+    addLine(half-14,16,half,43,6.0,g_POLO_OWNERl_ESPColor(0.98,0.84,0.30,1.0),11)
+    addLine(half+14,16,half,43,6.0,g_POLO_OWNERl_ESPColor(0.98,0.84,0.30,1.0),11)
     for i=0,5 do
         local x=half-38+i*15
         addRect(x,3,8,2.0,(i%2==0) and enemyGlow[3] or botAccent,8)
@@ -5233,7 +5233,7 @@ local function g_UXOfficial_ESPCreateCounter()
     local function addText(initial,x,color)
         local text=nil
         pcall(function() text=CGame:NewObjectFromPath("/Script/UMG.TextBlock",container) end)
-        if not g_UXOfficial_ESPValid(text) then return nil,nil end
+        if not g_POLO_OWNERl_ESPValid(text) then return nil,nil end
         local slot=nil
         pcall(function()
             text:SetText(initial)
@@ -5241,15 +5241,15 @@ local function g_UXOfficial_ESPCreateCounter()
             if text.SetJustification then text:SetJustification(1) end
             slot=container:AddChildToCanvas(text)
             slot:SetAutoSize(true)
-            slot:SetAlignment(g_UXOfficial_ESPV2(0.5,0.5))
-            slot:SetPosition(g_UXOfficial_ESPV2(x*sx,displayH*0.5))
+            slot:SetAlignment(g_POLO_OWNERl_ESPV2(0.5,0.5))
+            slot:SetPosition(g_POLO_OWNERl_ESPV2(x*sx,displayH*0.5))
             slot:SetZOrder(12)
         end)
-        g_UXOfficial_ESPSetTextColor(text,color)
-        g_UXOfficial_ESPSetFont(text,fontSize,0)
+        g_POLO_OWNERl_ESPSetTextColor(text,color)
+        g_POLO_OWNERl_ESPSetFont(text,fontSize,0)
         pcall(function()
-            text:SetRenderTransformPivot(g_UXOfficial_ESPV2(0.5,0.5))
-            text:SetRenderScale(g_UXOfficial_ESPV2(fontScale,fontScale))
+            text:SetRenderTransformPivot(g_POLO_OWNERl_ESPV2(0.5,0.5))
+            text:SetRenderScale(g_POLO_OWNERl_ESPV2(fontScale,fontScale))
         end)
         return text,slot
     end
@@ -5275,18 +5275,18 @@ local function g_UXOfficial_ESPCreateCounter()
     local realText=addText("ENEMIES: 0",half*0.5+16,enemyGlow[3])
     local botText=addText("BOTS: 0",half+half*0.5-16,botAccent)
     if not realText or not botText then
-        g_UXOfficial_ESPDestroyWidgetData({Widget=container})
+        g_POLO_OWNERl_ESPDestroyWidgetData({Widget=container})
         return nil
     end
 
     local mainSlot=nil
     pcall(function() mainSlot=canvas:AddChildToCanvas(container) end)
-    if not mainSlot then g_UXOfficial_ESPDestroyWidgetData({Widget=container}) return nil end
+    if not mainSlot then g_POLO_OWNERl_ESPDestroyWidgetData({Widget=container}) return nil end
 
     local anchored=false
     pcall(function()
         mainSlot:SetAutoSize(false)
-        mainSlot:SetSize(g_UXOfficial_ESPV2(displayW,displayH))
+        mainSlot:SetSize(g_POLO_OWNERl_ESPV2(displayW,displayH))
         mainSlot:SetZOrder(60)
         -- Viewport-independent top-center anchor: survives aspect ratio, DPI,
         -- notch and safe-zone variations without drifting toward a corner.
@@ -5294,16 +5294,16 @@ local function g_UXOfficial_ESPCreateCounter()
             local anchors=nil
             pcall(function()
                 anchors=Anchors(
-                    g_UXOfficial_ESPV2(0.5,0.0),
-                    g_UXOfficial_ESPV2(0.5,0.0)
+                    g_POLO_OWNERl_ESPV2(0.5,0.0),
+                    g_POLO_OWNERl_ESPV2(0.5,0.0)
                 )
             end)
             if not anchors then pcall(function() anchors=Anchors() end) end
             if anchors then
-                pcall(function() anchors.Minimum=g_UXOfficial_ESPV2(0.5,0.0) end)
-                pcall(function() anchors.Maximum=g_UXOfficial_ESPV2(0.5,0.0) end)
+                pcall(function() anchors.Minimum=g_POLO_OWNERl_ESPV2(0.5,0.0) end)
+                pcall(function() anchors.Maximum=g_POLO_OWNERl_ESPV2(0.5,0.0) end)
                 mainSlot:SetAnchors(anchors)
-                mainSlot:SetAlignment(g_UXOfficial_ESPV2(0.5,0.0))
+                mainSlot:SetAlignment(g_POLO_OWNERl_ESPV2(0.5,0.0))
                 anchored=true
             end
         end
@@ -5314,18 +5314,18 @@ local function g_UXOfficial_ESPCreateCounter()
         Width=displayW,Height=displayH,FontSize=fontSize,FontScale=fontScale,DiamondSize=0,Pieces=pieces,ViewportAnchored=anchored}
 end
 
--- ESP counter position and tracer origin made by @UXOfficial
-local function g_UXOfficial_ESPUpdateCounter(realCount, botCount, pc)
+-- ESP counter position and tracer origin made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPUpdateCounter(realCount, botCount, pc)
 
-    local data = g_UXOfficial_ShotESP.Counter
-    if not data or not g_UXOfficial_ESPValid(data.Widget) then
+    local data = g_POLO_OWNERl_ShotESP.Counter
+    if not data or not g_POLO_OWNERl_ESPValid(data.Widget) then
         -- The static counter is built atomically; the budget applies to enemy
         -- line groups that would otherwise all spawn together.
-        local budget = g_UXOfficial_ShotESP.BuildRemaining
-        g_UXOfficial_ShotESP.BuildRemaining = nil
-        data = g_UXOfficial_ESPCreateCounter()
-        g_UXOfficial_ShotESP.BuildRemaining = budget
-        g_UXOfficial_ShotESP.Counter = data
+        local budget = g_POLO_OWNERl_ShotESP.BuildRemaining
+        g_POLO_OWNERl_ShotESP.BuildRemaining = nil
+        data = g_POLO_OWNERl_ESPCreateCounter()
+        g_POLO_OWNERl_ShotESP.BuildRemaining = budget
+        g_POLO_OWNERl_ShotESP.Counter = data
     end
     if not data then return nil end
 
@@ -5333,7 +5333,7 @@ local function g_UXOfficial_ESPUpdateCounter(realCount, botCount, pc)
     local showEnemyMultiColor=(tonumber(realCount) or 0)>0
     if data.EnemyMultiColorPieces and data.EnemyMultiColorVisible~=showEnemyMultiColor then
         for _,piece in ipairs(data.EnemyMultiColorPieces) do
-            if piece and piece.Widget and g_UXOfficial_ESPValid(piece.Widget) then
+            if piece and piece.Widget and g_POLO_OWNERl_ESPValid(piece.Widget) then
                 pcall(function()
                     piece.Widget:SetWidgetVisibility(showEnemyMultiColor and UEnums.ESlateVisibility.SelfHitTestInvisible or UEnums.ESlateVisibility.Collapsed)
                 end)
@@ -5342,22 +5342,22 @@ local function g_UXOfficial_ESPUpdateCounter(realCount, botCount, pc)
         data.EnemyMultiColorVisible=showEnemyMultiColor
     end
 
-    local cw = g_UXOfficial_ShotESP.ViewportW
+    local cw = g_POLO_OWNERl_ShotESP.ViewportW
     local centerX = nil
 
     if tonumber(cw) and cw > 1 then
         centerX = cw * 0.5
     else
 
-        local vw = g_UXOfficial_ESPViewport(pc)
+        local vw = g_POLO_OWNERl_ESPViewport(pc)
         centerX =
-            (vw * 0.5) * (g_UXOfficial_ShotESP.CanvasScaleX or 1.0)
-            + (g_UXOfficial_ShotESP.CanvasOffsetX or 0.0)
+            (vw * 0.5) * (g_POLO_OWNERl_ShotESP.CanvasScaleX or 1.0)
+            + (g_POLO_OWNERl_ShotESP.CanvasOffsetX or 0.0)
     end
 
     if not centerX then return nil end
 
-    local counterY = tonumber(_G.g_UXOfficial_UXOfficialShotESP.CounterY) or 36.0
+    local counterY = tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.CounterY) or 36.0
 
     if data.LastReal ~= realCount then
         local ok=pcall(function() data.RealText:SetText(string.format("ENEMIES: %d", realCount or 0)) end)
@@ -5372,10 +5372,10 @@ local function g_UXOfficial_ESPUpdateCounter(realCount, botCount, pc)
     local visibleChanged = data.Visible ~= true
     local applied = pcall(function()
         if positionChanged and data.ViewportAnchored then
-            data.Slot:SetPosition(g_UXOfficial_ESPV2(0.0,counterY))
+            data.Slot:SetPosition(g_POLO_OWNERl_ESPV2(0.0,counterY))
         elseif positionChanged then
-            data.Slot:SetAlignment(g_UXOfficial_ESPV2(0.0,0.0))
-            data.Slot:SetPosition(g_UXOfficial_ESPV2(centerX-data.Width*0.5,counterY))
+            data.Slot:SetAlignment(g_POLO_OWNERl_ESPV2(0.0,0.0))
+            data.Slot:SetPosition(g_POLO_OWNERl_ESPV2(centerX-data.Width*0.5,counterY))
         end
         if visibleChanged then data.Widget:SetWidgetVisibility(UEnums.ESlateVisibility.SelfHitTestInvisible) end
     end)
@@ -5388,27 +5388,27 @@ local function g_UXOfficial_ESPUpdateCounter(realCount, botCount, pc)
     data.AnchorX = anchorX
     data.AnchorY = anchorY
 
-    g_UXOfficial_ShotESP.TracerOrigin = g_UXOfficial_ESPV2(anchorX, anchorY)
-    return g_UXOfficial_ShotESP.TracerOrigin
+    g_POLO_OWNERl_ShotESP.TracerOrigin = g_POLO_OWNERl_ESPV2(anchorX, anchorY)
+    return g_POLO_OWNERl_ShotESP.TracerOrigin
 end
 
--- ESP enemy scan made by @UXOfficial
-local function g_UXOfficial_ESPScanEnemies()
-    local pc = g_UXOfficial_ESPGetController()
-    local me = g_UXOfficial_ESPGetLocalCharacter()
-    if not pc or not me then g_UXOfficial_ShotESP.Enemies = {} return nil, 0, 0 end
+-- ESP enemy scan made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPScanEnemies()
+    local pc = g_POLO_OWNERl_ESPGetController()
+    local me = g_POLO_OWNERl_ESPGetLocalCharacter()
+    if not pc or not me then g_POLO_OWNERl_ShotESP.Enemies = {} return nil, 0, 0 end
     local myLoc = ESPShared.GetFrameRecord(me).Location
-    if not myLoc then g_UXOfficial_ShotESP.Enemies = {} return pc, 0, 0 end
-    local myTeam = g_UXOfficial_ESPGetTeamID(me)
+    if not myLoc then g_POLO_OWNERl_ShotESP.Enemies = {} return pc, 0, 0 end
+    local myTeam = g_POLO_OWNERl_ESPGetTeamID(me)
 
     local list = {}
     local realCount, botCount = 0, 0
     local pawns=ESPShared.GetFramePawns()
-    pawns = pawns or _G.g_UXOfficial_TrackedCharacters
+    pawns = pawns or _G.g_POLO_OWNERl_TrackedCharacters
     if pawns then
         for _, character in pairs(pawns) do
             if character~=me and ESPShared.GetFrameRecord(character).Alive then
-                local team = g_UXOfficial_ESPGetTeamID(character)
+                local team = g_POLO_OWNERl_ESPGetTeamID(character)
                 -- Fix: only skip as same-team when both IDs are non-zero and equal
                 local sameTeam = false
                 if myTeam ~= nil and team ~= nil then
@@ -5418,9 +5418,9 @@ local function g_UXOfficial_ESPScanEnemies()
                 if not sameTeam then
                     local loc = ESPShared.GetFrameRecord(character).Location
                     local dist = ESPShared.DistanceMetersFrom(ESPShared.GetFrameRecord(character),myLoc)
-                    if dist <= (tonumber(_G.g_UXOfficial_UXOfficialShotESP.MaxRangeMeters) or 400.0) then
-                        local key = g_UXOfficial_ESPGetPlayerKey(character)
-                        local isBot = g_UXOfficial_ESPIsBot(character,key)
+                    if dist <= (tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.MaxRangeMeters) or 400.0) then
+                        local key = g_POLO_OWNERl_ESPGetPlayerKey(character)
+                        local isBot = g_POLO_OWNERl_ESPIsBot(character,key)
                         if isBot then botCount = botCount + 1 else realCount = realCount + 1 end
                         list[#list+1] = {Character=character, Key=key, IsBot=isBot, Distance=dist}
                     end
@@ -5432,49 +5432,49 @@ local function g_UXOfficial_ESPScanEnemies()
         if a.Distance == b.Distance then return a.Key < b.Key end
         return (a.Distance or 99999) < (b.Distance or 99999)
     end)
-    g_UXOfficial_ShotESP.Enemies = list
+    g_POLO_OWNERl_ShotESP.Enemies = list
     return pc, realCount, botCount
 end
 
--- ESP stale widget cleanup made by @UXOfficial
-local function g_UXOfficial_ESPPrune(active,alive)
+-- ESP stale widget cleanup made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPPrune(active,alive)
     -- Visual caches follow the displayed set. Counting metadata follows alive.
     -- Move header children into their actor-free parent bundle before pruning
     -- either registry; no detached child can follow a different enemy.
-    for key,root in pairs(g_UXOfficial_ShotESP.HeaderRoots) do
+    for key,root in pairs(g_POLO_OWNERl_ShotESP.HeaderRoots) do
         if not active[key] and root.PoolOwner and root.Groups then
-            root.Groups.__Header=g_UXOfficial_ShotESP.Headers[key]
-            g_UXOfficial_ShotESP.Headers[key]=nil
+            root.Groups.__Header=g_POLO_OWNERl_ShotESP.Headers[key]
+            g_POLO_OWNERl_ShotESP.Headers[key]=nil
         end
     end
-    for _,registry in ipairs({g_UXOfficial_ShotESP.Lines,g_UXOfficial_ShotESP.Names,
-        g_UXOfficial_ShotESP.Decorations,g_UXOfficial_ShotESP.HeaderRoots}) do
+    for _,registry in ipairs({g_POLO_OWNERl_ShotESP.Lines,g_POLO_OWNERl_ShotESP.Names,
+        g_POLO_OWNERl_ShotESP.Decorations,g_POLO_OWNERl_ShotESP.HeaderRoots}) do
         for key,data in pairs(registry) do
-            if not active[key] then g_UXOfficial_ESPDestroyWidgetData(data);registry[key]=nil end
+            if not active[key] then g_POLO_OWNERl_ESPDestroyWidgetData(data);registry[key]=nil end
         end
     end
-    for _,registry in ipairs({g_UXOfficial_ShotESP.Boxes,g_UXOfficial_ShotESP.HealthBars,
-        g_UXOfficial_ShotESP.Skeletons,g_UXOfficial_ShotESP.Headers,g_UXOfficial_ShotESP.Footers}) do
+    for _,registry in ipairs({g_POLO_OWNERl_ShotESP.Boxes,g_POLO_OWNERl_ShotESP.HealthBars,
+        g_POLO_OWNERl_ShotESP.Skeletons,g_POLO_OWNERl_ShotESP.Headers,g_POLO_OWNERl_ShotESP.Footers}) do
         for key,group in pairs(registry) do
-            if not active[key] then g_UXOfficial_ESPDestroyGroup(group);registry[key]=nil end
+            if not active[key] then g_POLO_OWNERl_ESPDestroyGroup(group);registry[key]=nil end
         end
     end
-    for _,registry in ipairs({g_UXOfficial_ShotESP.BuildStage,g_UXOfficial_ShotESP.BoneNameCache,
-        g_UXOfficial_ShotESP.BoneMeshes,g_UXOfficial_ShotESP.BonePoints}) do
+    for _,registry in ipairs({g_POLO_OWNERl_ShotESP.BuildStage,g_POLO_OWNERl_ShotESP.BoneNameCache,
+        g_POLO_OWNERl_ShotESP.BoneMeshes,g_POLO_OWNERl_ShotESP.BonePoints}) do
         for key in pairs(registry) do if not active[key] then registry[key]=nil end end
     end
-    for key in pairs(g_UXOfficial_ShotESP._BotCache) do if not alive[key] then g_UXOfficial_ShotESP._BotCache[key]=nil end end
+    for key in pairs(g_POLO_OWNERl_ShotESP._BotCache) do if not alive[key] then g_POLO_OWNERl_ShotESP._BotCache[key]=nil end end
 end
 
 -- Vehicle tracking bridge: the host/game-specific vehicle scanner can register actor references here.
--- Example: g_UXOfficial_TrackRadarVehicle(vehicleActor). The radar validates actors before drawing.
-_G.g_UXOfficial_TrackedVehicles = _G.g_UXOfficial_TrackedVehicles or {}
-function _G.g_UXOfficial_TrackRadarVehicle(vehicleActor)
+-- Example: g_POLO_OWNERl_TrackRadarVehicle(vehicleActor). The radar validates actors before drawing.
+_G.g_POLO_OWNERl_TrackedVehicles = _G.g_POLO_OWNERl_TrackedVehicles or {}
+function _G.g_POLO_OWNERl_TrackRadarVehicle(vehicleActor)
     if not vehicleActor then return false end
     local valid=false
     pcall(function() valid=vehicleActor.K2_GetActorLocation~=nil end)
     if not valid then return false end
-    local list=_G.g_UXOfficial_TrackedVehicles
+    local list=_G.g_POLO_OWNERl_TrackedVehicles
     for _,entry in pairs(list) do
         local actor=type(entry)=="table" and (entry.Vehicle or entry.Actor or entry[1]) or entry
         if actor==vehicleActor then return true end
@@ -5482,21 +5482,21 @@ function _G.g_UXOfficial_TrackRadarVehicle(vehicleActor)
     list[#list+1]=vehicleActor
     return true
 end
-function _G.g_UXOfficial_ClearRadarVehicles()
-    _G.g_UXOfficial_TrackedVehicles = {}
+function _G.g_POLO_OWNERl_ClearRadarVehicles()
+    _G.g_POLO_OWNERl_TrackedVehicles = {}
 end
 
 -- Compact side radar (green player arrow, red real enemies, yellow bots, pink tracked vehicles).
 -- Uses the already-collected target list; optional vehicles can be supplied through
--- _G.g_UXOfficial_TrackedVehicles as an array of actor references or {Vehicle=actor} records.
-local function g_UXOfficial_ESPRadarLine(index, color)
-    local state=g_UXOfficial_ShotESP
+-- _G.g_POLO_OWNERl_TrackedVehicles as an array of actor references or {Vehicle=actor} records.
+local function g_POLO_OWNERl_ESPRadarLine(index, color)
+    local state=g_POLO_OWNERl_ShotESP
     local line=state.RadarLines[index]
-    if line and (line.Broken or not g_UXOfficial_ESPValid(line.Widget)) then
-        g_UXOfficial_ESPDestroyWidgetData(line); state.RadarLines[index]=nil; line=nil
+    if line and (line.Broken or not g_POLO_OWNERl_ESPValid(line.Widget)) then
+        g_POLO_OWNERl_ESPDestroyWidgetData(line); state.RadarLines[index]=nil; line=nil
     end
     if not line then
-        line=g_UXOfficial_ESPCreateLine(color)
+        line=g_POLO_OWNERl_ESPCreateLine(color)
         if line then state.RadarLines[index]=line end
     else
         if line.RadarColor~=color then pcall(function() line.Widget:SetBrushColor(color) end); line.RadarColor=color end
@@ -5505,38 +5505,38 @@ local function g_UXOfficial_ESPRadarLine(index, color)
 end
 
 -- Track lines drawn in the current frame so stale radar markers are hidden safely.
-local g_UXOfficial_RadarActiveLines = {}
+local g_POLO_OWNERl_RadarActiveLines = {}
 
-local function g_UXOfficial_ESPRadarDraw(index, x1,y1,x2,y2,thick,color)
-    local line=g_UXOfficial_ESPRadarLine(index,color)
+local function g_POLO_OWNERl_ESPRadarDraw(index, x1,y1,x2,y2,thick,color)
+    local line=g_POLO_OWNERl_ESPRadarLine(index,color)
     if line then
-        g_UXOfficial_ESPDrawLine(line,x1,y1,x2,y2,thick)
-        g_UXOfficial_RadarActiveLines[index] = true
+        g_POLO_OWNERl_ESPDrawLine(line,x1,y1,x2,y2,thick)
+        g_POLO_OWNERl_RadarActiveLines[index] = true
     end
 end
 
-local function g_UXOfficial_ESPRadarHideInactive()
-    local state=g_UXOfficial_ShotESP
+local function g_POLO_OWNERl_ESPRadarHideInactive()
+    local state=g_POLO_OWNERl_ShotESP
     if not state or type(state.RadarLines)~="table" then return end
     for i,line in pairs(state.RadarLines) do
-        if line and not g_UXOfficial_RadarActiveLines[i] then
-            g_UXOfficial_ESPHide(line)
+        if line and not g_POLO_OWNERl_RadarActiveLines[i] then
+            g_POLO_OWNERl_ESPHide(line)
         end
     end
 end
 
-local function g_UXOfficial_ESPRadarHideFrom(index)
-    local state=g_UXOfficial_ShotESP
+local function g_POLO_OWNERl_ESPRadarHideFrom(index)
+    local state=g_POLO_OWNERl_ShotESP
     if not state or type(state.RadarLines)~="table" then return end
     for i,line in pairs(state.RadarLines) do
-        if i>=index and line then g_UXOfficial_ESPHide(line) end
+        if i>=index and line then g_POLO_OWNERl_ESPHide(line) end
     end
 end
 
-local function g_UXOfficial_ESPRadarEnsureControls(canvas,canvasW,canvasH)
+local function g_POLO_OWNERl_ESPRadarEnsureControls(canvas,canvasW,canvasH)
     -- Side radar is automatic: remove the old floating RADAR / close controls.
     -- The existing ESP menu option named RADAR MAP remains the master on/off switch.
-    local state=g_UXOfficial_ShotESP
+    local state=g_POLO_OWNERl_ShotESP
     local ui=state.RadarUI
     if ui then
         for _,name in ipairs({"ToggleEvent","CloseEvent"}) do
@@ -5544,7 +5544,7 @@ local function g_UXOfficial_ESPRadarEnsureControls(canvas,canvasW,canvasH)
             if ev and handle~=nil then pcall(function() ev:Remove(handle) end) end
         end
         for _,name in ipairs({"ToggleLabel","ToggleButton","CloseLabel","CloseButton"}) do
-            if g_UXOfficial_ESPValid(ui[name]) then pcall(function() ui[name]:RemoveFromParent() end) end
+            if g_POLO_OWNERl_ESPValid(ui[name]) then pcall(function() ui[name]:RemoveFromParent() end) end
         end
         state.RadarUI=nil
         state.RadarCanvas=nil
@@ -5552,14 +5552,14 @@ local function g_UXOfficial_ESPRadarEnsureControls(canvas,canvasW,canvasH)
     state.RadarOpen=true
 end
 
-local function g_UXOfficial_ESPUpdateRadar(canvasW,canvasH,me,myLoc,items)
+local function g_POLO_OWNERl_ESPUpdateRadar(canvasW,canvasH,me,myLoc,items)
     if not canvasW or not canvasH or not me or not myLoc then return end
-    local state=g_UXOfficial_ShotESP
-    g_UXOfficial_RadarActiveLines = {}
-    local canvas=g_UXOfficial_ESPGetCanvas()
-    g_UXOfficial_ESPRadarEnsureControls(canvas,canvasW,canvasH)
-    if _G.g_UXOfficial_ESPOptions.Radar~=true then
-        g_UXOfficial_ESPRadarHideFrom(1)
+    local state=g_POLO_OWNERl_ShotESP
+    g_POLO_OWNERl_RadarActiveLines = {}
+    local canvas=g_POLO_OWNERl_ESPGetCanvas()
+    g_POLO_OWNERl_ESPRadarEnsureControls(canvas,canvasW,canvasH)
+    if _G.g_POLO_OWNERl_ESPOptions.Radar~=true then
+        g_POLO_OWNERl_ESPRadarHideFrom(1)
         return
     end
     -- Compact always-visible side radar; no floating toggle and no expanded-map mode.
@@ -5576,12 +5576,12 @@ local function g_UXOfficial_ESPUpdateRadar(canvasW,canvasH,me,myLoc,items)
     -- NEBULA tactical radar UI: faceted octagonal instrument frame.
     -- Static frame colors are graphite/olive; target signal colors are defined
     -- separately below and remain fixed (green/yellow/red/blue + vehicle violet).
-    local radarFrame=g_UXOfficial_ESPColor(0.52,0.68,0.28,0.98)
-    local radarGrid=g_UXOfficial_ESPColor(0.22,0.30,0.18,0.86)
-    local radarRingOuter=g_UXOfficial_ESPColor(0.48,0.60,0.30,0.92)
-    local radarRingInner=g_UXOfficial_ESPColor(0.26,0.38,0.22,0.88)
-    local radarGreen=g_UXOfficial_ESPColor(0.18,0.92,0.32,1.0) -- ownship / healthy signal
-    local radarFillLine=g_UXOfficial_ESPColor(0.012,0.020,0.014,0.98)
+    local radarFrame=g_POLO_OWNERl_ESPColor(0.52,0.68,0.28,0.98)
+    local radarGrid=g_POLO_OWNERl_ESPColor(0.22,0.30,0.18,0.86)
+    local radarRingOuter=g_POLO_OWNERl_ESPColor(0.48,0.60,0.30,0.92)
+    local radarRingInner=g_POLO_OWNERl_ESPColor(0.26,0.38,0.22,0.88)
+    local radarGreen=g_POLO_OWNERl_ESPColor(0.18,0.92,0.32,1.0) -- ownship / healthy signal
+    local radarFillLine=g_POLO_OWNERl_ESPColor(0.012,0.020,0.014,0.98)
     local box=radius+12.0
     local outerRadius=radius+7.0
     local innerRadius=radius+1.0
@@ -5594,21 +5594,21 @@ local function g_UXOfficial_ESPUpdateRadar(canvasW,canvasH,me,myLoc,items)
     for side=0,7 do
         local x1,y1=radarPoint(outerRadius,side)
         local x2,y2=radarPoint(outerRadius,side+1)
-        g_UXOfficial_ESPRadarDraw(idx,x1,y1,x2,y2,2.7,radarFrame); idx=idx+1
+        g_POLO_OWNERl_ESPRadarDraw(idx,x1,y1,x2,y2,2.7,radarFrame); idx=idx+1
         local ix1,iy1=radarPoint(innerRadius,side)
         local ix2,iy2=radarPoint(innerRadius,side+1)
-        g_UXOfficial_ESPRadarDraw(idx,ix1,iy1,ix2,iy2,1.0,radarGrid); idx=idx+1
+        g_POLO_OWNERl_ESPRadarDraw(idx,ix1,iy1,ix2,iy2,1.0,radarGrid); idx=idx+1
     end
 
     -- Short segmented corner armor and cardinal/diagonal instrument ticks.
     for side=0,7 do
         local x1,y1=radarPoint(box,side)
         local x2,y2=radarPoint(box-8.0,side)
-        g_UXOfficial_ESPRadarDraw(idx,x1,y1,x2,y2,2.2,radarFrame); idx=idx+1
+        g_POLO_OWNERl_ESPRadarDraw(idx,x1,y1,x2,y2,2.2,radarFrame); idx=idx+1
         local a=-math.pi*0.5+(side/8.0)*math.pi*2.0
         local r1=radius+4.0
         local r2=radius+10.0
-        g_UXOfficial_ESPRadarDraw(idx,cx+math.cos(a)*r1,cy+math.sin(a)*r1,
+        g_POLO_OWNERl_ESPRadarDraw(idx,cx+math.cos(a)*r1,cy+math.sin(a)*r1,
             cx+math.cos(a)*r2,cy+math.sin(a)*r2,1.5,radarRingOuter); idx=idx+1
     end
 
@@ -5624,25 +5624,25 @@ local function g_UXOfficial_ESPUpdateRadar(canvasW,canvasH,me,myLoc,items)
                 local a2=-math.pi*0.5+t2*math.pi*2.0
                 local x1,y1=cx+math.cos(a1)*radius*rf,cy+math.sin(a1)*radius*rf
                 local x2,y2=cx+math.cos(a2)*radius*rf,cy+math.sin(a2)*radius*rf
-                g_UXOfficial_ESPRadarDraw(idx,x1,y1,x2,y2,rf==1.0 and 1.8 or 1.15,ringColor); idx=idx+1
+                g_POLO_OWNERl_ESPRadarDraw(idx,x1,y1,x2,y2,rf==1.0 and 1.8 or 1.15,ringColor); idx=idx+1
             end
         end
     end
 
     -- Restrained crosshair and four short range-axis marks.
-    g_UXOfficial_ESPRadarDraw(idx,cx-radius*0.72,cy,cx+radius*0.72,cy,1.0,radarGrid); idx=idx+1
-    g_UXOfficial_ESPRadarDraw(idx,cx,cy-radius*0.72,cx,cy+radius*0.72,1.0,radarGrid); idx=idx+1
+    g_POLO_OWNERl_ESPRadarDraw(idx,cx-radius*0.72,cy,cx+radius*0.72,cy,1.0,radarGrid); idx=idx+1
+    g_POLO_OWNERl_ESPRadarDraw(idx,cx,cy-radius*0.72,cx,cy+radius*0.72,1.0,radarGrid); idx=idx+1
     for _,a in ipairs({0,math.pi*0.5,math.pi,math.pi*1.5}) do
         local r1=radius*0.78
         local r2=radius*0.90
-        g_UXOfficial_ESPRadarDraw(idx,cx+math.cos(a)*r1,cy+math.sin(a)*r1,
+        g_POLO_OWNERl_ESPRadarDraw(idx,cx+math.cos(a)*r1,cy+math.sin(a)*r1,
             cx+math.cos(a)*r2,cy+math.sin(a)*r2,1.6,radarRingOuter); idx=idx+1
     end
 
     -- Ownship chevron remains green; target dots below use the fixed military palette.
-    g_UXOfficial_ESPRadarDraw(idx,cx,cy-9,cx-7,cy+7,3.0,radarGreen); idx=idx+1
-    g_UXOfficial_ESPRadarDraw(idx,cx,cy-9,cx+7,cy+7,3.0,radarGreen); idx=idx+1
-    g_UXOfficial_ESPRadarDraw(idx,cx-7,cy+7,cx+7,cy+7,3.0,radarGreen); idx=idx+1
+    g_POLO_OWNERl_ESPRadarDraw(idx,cx,cy-9,cx-7,cy+7,3.0,radarGreen); idx=idx+1
+    g_POLO_OWNERl_ESPRadarDraw(idx,cx,cy-9,cx+7,cy+7,3.0,radarGreen); idx=idx+1
+    g_POLO_OWNERl_ESPRadarDraw(idx,cx-7,cy+7,cx+7,cy+7,3.0,radarGreen); idx=idx+1
 
     local function drawDot(actor,color,offset)
         local loc=nil
@@ -5665,21 +5665,21 @@ local function g_UXOfficial_ESPUpdateRadar(canvasW,canvasH,me,myLoc,items)
         local px=cx+(mx/rangeMeters)*radius
         local py=cy-(my/rangeMeters)*radius
         local sz=dist<25 and 3.4 or 2.5
-        g_UXOfficial_ESPRadarDraw(offset,px-sz,py,px+sz,py,2.8,color)
-        g_UXOfficial_ESPRadarDraw(offset+1,px,py-sz,px,py+sz,2.8,color)
+        g_POLO_OWNERl_ESPRadarDraw(offset,px-sz,py,px+sz,py,2.8,color)
+        g_POLO_OWNERl_ESPRadarDraw(offset+1,px,py-sz,px,py+sz,2.8,color)
     end
     -- Keep actor tracking and positions unchanged; distinguish bots from real enemies by color.
     local dotIndex=idx
     local drawn=0
-    local radarGreen=g_UXOfficial_ESPColor(0.18,0.92,0.32,1.0) -- healthy real target
-    local radarYellow=g_UXOfficial_ESPColor(1.0,0.82,0.12,1.0) -- damaged real target
-    local radarRed=g_UXOfficial_ESPColor(1.0,0.16,0.12,1.0) -- critical real target
-    local botYellow=g_UXOfficial_ESPColor(0.18,0.58,1.0,1.0) -- bot / blue signal
+    local radarGreen=g_POLO_OWNERl_ESPColor(0.18,0.92,0.32,1.0) -- healthy real target
+    local radarYellow=g_POLO_OWNERl_ESPColor(1.0,0.82,0.12,1.0) -- damaged real target
+    local radarRed=g_POLO_OWNERl_ESPColor(1.0,0.16,0.12,1.0) -- critical real target
+    local botYellow=g_POLO_OWNERl_ESPColor(0.18,0.58,1.0,1.0) -- bot / blue signal
     for _,item in ipairs(items or {}) do
         if drawn>=12 then break end
         local color=botYellow
         if not (item and item.IsBot) then
-            local hpRatio=g_UXOfficial_ESPHealthRatio(item.Character)
+            local hpRatio=g_POLO_OWNERl_ESPHealthRatio(item.Character)
             if hpRatio<=0.30 then
                 color=radarRed
             elseif hpRatio<0.999 then
@@ -5692,8 +5692,8 @@ local function g_UXOfficial_ESPUpdateRadar(canvasW,canvasH,me,myLoc,items)
         dotIndex=dotIndex+2; drawn=drawn+1
     end
     -- Tracked vehicles use a distinct violet signal, separate from player and bot tones.
-    local vehicles=_G.g_UXOfficial_TrackedVehicles
-    local pink=g_UXOfficial_ESPColor(0.78,0.42,1.0,1.0)
+    local vehicles=_G.g_POLO_OWNERl_TrackedVehicles
+    local pink=g_POLO_OWNERl_ESPColor(0.78,0.42,1.0,1.0)
     if type(vehicles)=="table" then
         local vdrawn=0
         for _,entry in pairs(vehicles) do
@@ -5707,96 +5707,96 @@ local function g_UXOfficial_ESPUpdateRadar(canvasW,canvasH,me,myLoc,items)
             end
         end
     end
-    g_UXOfficial_ESPRadarHideInactive()
+    g_POLO_OWNERl_ESPRadarHideInactive()
 end
 
--- ESP main HUD update made by @UXOfficial
-local function g_UXOfficial_ESPUpdate()
+-- ESP main HUD update made by @MRFAHAD_OWNERl
+local function g_POLO_OWNERl_ESPUpdate()
     if _G.AHMADAuthActive and not _G.AHMADAuthActive() then return end
-    local opt = _G.g_UXOfficial_ESPOptions
+    local opt = _G.g_POLO_OWNERl_ESPOptions
     local anyEnabled = opt and (opt.Name or opt.Line or opt.Box or opt.Health or opt.Distance or opt.Skeleton or opt.Counter or opt.Radar)
-    if not _G.g_UXOfficial_UXOfficialShotESP.Enabled or not anyEnabled then
-        if not g_UXOfficial_ShotESP.Disabled then g_UXOfficial_ESPResetWidgets() end
-        g_UXOfficial_ShotESP.Disabled = true
+    if not _G.g_POLO_OWNERl_POLO_OWNERlShotESP.Enabled or not anyEnabled then
+        if not g_POLO_OWNERl_ShotESP.Disabled then g_POLO_OWNERl_ESPResetWidgets() end
+        g_POLO_OWNERl_ShotESP.Disabled = true
         return
     end
-    g_UXOfficial_ShotESP.Disabled = false
-    local buildBudget = tonumber(_G.g_UXOfficial_UXOfficialShotESP.WidgetBuildBudget) or 96
+    g_POLO_OWNERl_ShotESP.Disabled = false
+    local buildBudget = tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.WidgetBuildBudget) or 96
     if buildBudget ~= buildBudget or buildBudget == math.huge then buildBudget = 96 end
-    g_UXOfficial_ShotESP.BuildRemaining = math.max(1, math.floor(buildBudget))
+    g_POLO_OWNERl_ShotESP.BuildRemaining = math.max(1, math.floor(buildBudget))
 
-    local world = g_UXOfficial_ESPWorld()
-    if world ~= g_UXOfficial_ShotESP.LastWorld then
-        g_UXOfficial_ESPResetWidgets()
-        g_UXOfficial_ShotESP.LastWorld = world
-        g_UXOfficial_ShotESP.LastScanClock = -999.0
-        g_UXOfficial_ShotESP.LastTransformClock = -999.0
-        g_UXOfficial_ShotESP.TracerOrigin = nil
+    local world = g_POLO_OWNERl_ESPWorld()
+    if world ~= g_POLO_OWNERl_ShotESP.LastWorld then
+        g_POLO_OWNERl_ESPResetWidgets()
+        g_POLO_OWNERl_ShotESP.LastWorld = world
+        g_POLO_OWNERl_ShotESP.LastScanClock = -999.0
+        g_POLO_OWNERl_ShotESP.LastTransformClock = -999.0
+        g_POLO_OWNERl_ShotESP.TracerOrigin = nil
     end
 
-    if g_UXOfficial_ShotESP.Canvas and not g_UXOfficial_ESPValid(g_UXOfficial_ShotESP.Canvas) then
-        g_UXOfficial_ESPResetWidgets()
+    if g_POLO_OWNERl_ShotESP.Canvas and not g_POLO_OWNERl_ESPValid(g_POLO_OWNERl_ShotESP.Canvas) then
+        g_POLO_OWNERl_ESPResetWidgets()
     end
-    local canvas = g_UXOfficial_ESPGetCanvas()
+    local canvas = g_POLO_OWNERl_ESPGetCanvas()
     if not canvas then return end
-    local now = g_UXOfficial_ESPNow()
-    g_UXOfficial_ShotESP.Now = now
-    if now < g_UXOfficial_ShotESP.LastScanClock then
-        g_UXOfficial_ShotESP.LastScanClock = -999.0
-        g_UXOfficial_ShotESP.LastTransformClock = -999.0
+    local now = g_POLO_OWNERl_ESPNow()
+    g_POLO_OWNERl_ShotESP.Now = now
+    if now < g_POLO_OWNERl_ShotESP.LastScanClock then
+        g_POLO_OWNERl_ShotESP.LastScanClock = -999.0
+        g_POLO_OWNERl_ShotESP.LastTransformClock = -999.0
     end
-    local pc = g_UXOfficial_ESPGetController()
-    local me = g_UXOfficial_ESPGetLocalCharacter()
-    if pc ~= g_UXOfficial_ShotESP.LastController or me ~= g_UXOfficial_ShotESP.LastPawn then
-        g_UXOfficial_ESPResetWidgets()
-        g_UXOfficial_ShotESP.LastController, g_UXOfficial_ShotESP.LastPawn = pc,me
-        canvas = g_UXOfficial_ESPGetCanvas()
+    local pc = g_POLO_OWNERl_ESPGetController()
+    local me = g_POLO_OWNERl_ESPGetLocalCharacter()
+    if pc ~= g_POLO_OWNERl_ShotESP.LastController or me ~= g_POLO_OWNERl_ShotESP.LastPawn then
+        g_POLO_OWNERl_ESPResetWidgets()
+        g_POLO_OWNERl_ShotESP.LastController, g_POLO_OWNERl_ShotESP.LastPawn = pc,me
+        canvas = g_POLO_OWNERl_ESPGetCanvas()
         if not canvas then return end
     end
     if not pc or not me then return end
     local myLoc = ESPShared.GetFrameRecord(me).Location
     local realCount, botCount = nil, nil
-    if (now - g_UXOfficial_ShotESP.LastScanClock) >= (tonumber(_G.g_UXOfficial_UXOfficialShotESP.ScanInterval) or 0.30) then
-        pc, realCount, botCount = g_UXOfficial_ESPScanEnemies()
-        g_UXOfficial_ShotESP.LastScanClock = now
-        g_UXOfficial_ShotESP.RealCount, g_UXOfficial_ShotESP.BotCount = realCount, botCount
+    if (now - g_POLO_OWNERl_ShotESP.LastScanClock) >= (tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.ScanInterval) or 0.30) then
+        pc, realCount, botCount = g_POLO_OWNERl_ESPScanEnemies()
+        g_POLO_OWNERl_ShotESP.LastScanClock = now
+        g_POLO_OWNERl_ShotESP.RealCount, g_POLO_OWNERl_ShotESP.BotCount = realCount, botCount
     end
-    pc = pc or g_UXOfficial_ESPGetController()
+    pc = pc or g_POLO_OWNERl_ESPGetController()
     if not pc then return end
 
-    if (now - (g_UXOfficial_ShotESP.LastTransformClock or -999.0))
-        >= (tonumber(_G.g_UXOfficial_UXOfficialShotESP.TransformInterval) or 0.50) then
-        g_UXOfficial_ESPUpdateCanvasTransform(pc)
-        local cw,ch=g_UXOfficial_ESPGetCanvasLocalSize()
-        if cw and ch then g_UXOfficial_ShotESP.ViewportW,g_UXOfficial_ShotESP.ViewportH=cw,ch end
-        local rw,rh=g_UXOfficial_ESPViewport(pc)
-        g_UXOfficial_ShotESP.RawViewportW,g_UXOfficial_ShotESP.RawViewportH=rw,rh
-        g_UXOfficial_ShotESP.LastTransformClock = now
+    if (now - (g_POLO_OWNERl_ShotESP.LastTransformClock or -999.0))
+        >= (tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.TransformInterval) or 0.50) then
+        g_POLO_OWNERl_ESPUpdateCanvasTransform(pc)
+        local cw,ch=g_POLO_OWNERl_ESPGetCanvasLocalSize()
+        if cw and ch then g_POLO_OWNERl_ShotESP.ViewportW,g_POLO_OWNERl_ShotESP.ViewportH=cw,ch end
+        local rw,rh=g_POLO_OWNERl_ESPViewport(pc)
+        g_POLO_OWNERl_ShotESP.RawViewportW,g_POLO_OWNERl_ShotESP.RawViewportH=rw,rh
+        g_POLO_OWNERl_ShotESP.LastTransformClock = now
     end
 
     local rawW,rawH=ESPShared.ViewSize(pc)
     -- The tracer uses the physical viewport midpoint in canvas coordinates.
-    local canvasScaleX=ESPShared.SafeNumber(g_UXOfficial_ShotESP.CanvasScaleX,1.0,0.00001,100)
-    local canvasScaleY=ESPShared.SafeNumber(g_UXOfficial_ShotESP.CanvasScaleY,1.0,0.00001,100)
-    local canvasOffsetX=ESPShared.SafeNumber(g_UXOfficial_ShotESP.CanvasOffsetX,0.0,-1e7,1e7)
-    local canvasOffsetY=ESPShared.SafeNumber(g_UXOfficial_ShotESP.CanvasOffsetY,0.0,-1e7,1e7)
-    local originCenter = g_UXOfficial_ESPV2(
+    local canvasScaleX=ESPShared.SafeNumber(g_POLO_OWNERl_ShotESP.CanvasScaleX,1.0,0.00001,100)
+    local canvasScaleY=ESPShared.SafeNumber(g_POLO_OWNERl_ShotESP.CanvasScaleY,1.0,0.00001,100)
+    local canvasOffsetX=ESPShared.SafeNumber(g_POLO_OWNERl_ShotESP.CanvasOffsetX,0.0,-1e7,1e7)
+    local canvasOffsetY=ESPShared.SafeNumber(g_POLO_OWNERl_ShotESP.CanvasOffsetY,0.0,-1e7,1e7)
+    local originCenter = g_POLO_OWNERl_ESPV2(
         (rawW*0.5)*canvasScaleX+canvasOffsetX,
         4.0*canvasScaleY+canvasOffsetY
     )
-    local active,alive=g_UXOfficial_ShotESP.Active,g_UXOfficial_ShotESP.Alive
-    g_UXOfficial_ShotESP.RealCount,g_UXOfficial_ShotESP.BotCount=g_UXOfficial_ESPFilterEnemies(
-        g_UXOfficial_ShotESP.Enemies,myLoc,_G.g_UXOfficial_UXOfficialShotESP.MaxRangeMeters,alive)
-    local radarW,radarH=g_UXOfficial_ESPGetCanvasLocalSize()
-    if radarW and radarH then g_UXOfficial_ESPUpdateRadar(radarW,radarH,me,myLoc,g_UXOfficial_ShotESP.Enemies) end
+    local active,alive=g_POLO_OWNERl_ShotESP.Active,g_POLO_OWNERl_ShotESP.Alive
+    g_POLO_OWNERl_ShotESP.RealCount,g_POLO_OWNERl_ShotESP.BotCount=g_POLO_OWNERl_ESPFilterEnemies(
+        g_POLO_OWNERl_ShotESP.Enemies,myLoc,_G.g_POLO_OWNERl_POLO_OWNERlShotESP.MaxRangeMeters,alive)
+    local radarW,radarH=g_POLO_OWNERl_ESPGetCanvasLocalSize()
+    if radarW and radarH then g_POLO_OWNERl_ESPUpdateRadar(radarW,radarH,me,myLoc,g_POLO_OWNERl_ShotESP.Enemies) end
     if opt.Counter then
-        g_UXOfficial_ESPUpdateCounter(
-            g_UXOfficial_ShotESP.RealCount or 0,
-            g_UXOfficial_ShotESP.BotCount or 0,
+        g_POLO_OWNERl_ESPUpdateCounter(
+            g_POLO_OWNERl_ShotESP.RealCount or 0,
+            g_POLO_OWNERl_ShotESP.BotCount or 0,
             pc
         )
-    elseif g_UXOfficial_ShotESP.Counter then
-        g_UXOfficial_ESPHide(g_UXOfficial_ShotESP.Counter)
+    elseif g_POLO_OWNERl_ShotESP.Counter then
+        g_POLO_OWNERl_ESPHide(g_POLO_OWNERl_ShotESP.Counter)
     end
 
     -- Counter-only mode stops here after validating cached scan candidates, avoiding
@@ -5804,24 +5804,24 @@ local function g_UXOfficial_ESPUpdate()
     local detailedEnabled=opt.Name or opt.Line or opt.Box or opt.Health or opt.Distance or opt.Skeleton
     if not detailedEnabled then
         for key in pairs(active) do active[key]=nil end
-        g_UXOfficial_ESPPrune(active,alive)
+        g_POLO_OWNERl_ESPPrune(active,alive)
         return
     end
 
     for key in pairs(active) do active[key]=nil end
-    local configuredMax=math.floor(ESPShared.SafeNumber(_G.g_UXOfficial_UXOfficialShotESP.MaxRendered,8,1,64))
+    local configuredMax=math.floor(ESPShared.SafeNumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.MaxRendered,8,1,64))
     local maxRendered = configuredMax
     local renderedCount=0
     -- Keep the nearest-candidate budget; counting still validates every actor.
-    for index,item in ipairs(g_UXOfficial_ShotESP.Enemies) do
+    for index,item in ipairs(g_POLO_OWNERl_ShotESP.Enemies) do
         if index>maxRendered then break end
         local c,key=item.Character,item.Key
-        local headScreen,footScreen,onScreen=ESPShared.ProjectActor(pc,c,g_UXOfficial_ShotESP)
+        local headScreen,footScreen,onScreen=ESPShared.ProjectActor(pc,c,g_POLO_OWNERl_ShotESP)
         if onScreen then
             if renderedCount<maxRendered then
                 renderedCount=renderedCount+1
                 active[key] = true
-                local buildStage=g_UXOfficial_ShotESP.BuildStage[key] or 1
+                local buildStage=g_POLO_OWNERl_ShotESP.BuildStage[key] or 1
                 -- Use the controller's native line-of-sight test: visible = yellow, blocked by cover = red.
                 local isCovered = false
                 pcall(function()
@@ -5836,12 +5836,12 @@ local function g_UXOfficial_ESPUpdate()
                     skeletonVisibilityColor = ESP_BLACK
                     colorKey = "COVER"
                 else
-                    local hpRatio = g_UXOfficial_ESPHealthRatio(c)
+                    local hpRatio = g_POLO_OWNERl_ESPHealthRatio(c)
                     if hpRatio <= 0.30 then
-                        skeletonVisibilityColor = g_UXOfficial_ESPColor(1.0,0.30,0.22,1.0)
+                        skeletonVisibilityColor = g_POLO_OWNERl_ESPColor(1.0,0.30,0.22,1.0)
                         colorKey = "HP_RED"
                     elseif hpRatio <= 0.70 then
-                        skeletonVisibilityColor = g_UXOfficial_ESPColor(1.0,0.90,0.42,1.0)
+                        skeletonVisibilityColor = g_POLO_OWNERl_ESPColor(1.0,0.90,0.42,1.0)
                         colorKey = "HP_YELLOW"
                     else
                         local palette = {
@@ -5855,17 +5855,17 @@ local function g_UXOfficial_ESPUpdate()
                         }
                         local paletteIndex = ((renderedCount - 1) % #palette) + 1
                         local selected = palette[paletteIndex]
-                        skeletonVisibilityColor = g_UXOfficial_ESPColor(selected[1],selected[2],selected[3],selected[4])
+                        skeletonVisibilityColor = g_POLO_OWNERl_ESPColor(selected[1],selected[2],selected[3],selected[4])
                         colorKey = "ENEMY_" .. selected[5]
                     end
                 end
                 local color = skeletonVisibilityColor
-                local line = g_UXOfficial_ShotESP.Lines[key]
-                if opt.Line and (not line or not g_UXOfficial_ESPValid(line.Widget)) then
-                    g_UXOfficial_ESPDestroyWidgetData(line)
-                    line = g_UXOfficial_ESPCreateLine(color)
+                local line = g_POLO_OWNERl_ShotESP.Lines[key]
+                if opt.Line and (not line or not g_POLO_OWNERl_ESPValid(line.Widget)) then
+                    g_POLO_OWNERl_ESPDestroyWidgetData(line)
+                    line = g_POLO_OWNERl_ESPCreateLine(color)
                     if line then line.ColorKey = colorKey end
-                    g_UXOfficial_ShotESP.Lines[key] = line
+                    g_POLO_OWNERl_ShotESP.Lines[key] = line
                 elseif opt.Line and line and line.ColorKey ~= colorKey then
                     pcall(function() line.Widget:SetBrushColor(color) end)
                     line.ColorKey = colorKey
@@ -5874,134 +5874,134 @@ local function g_UXOfficial_ESPUpdate()
                 if opt.Line and line then
                     local tracerTarget = headScreen or footScreen
                     if tracerTarget then
-                        g_UXOfficial_ESPDrawLine(
+                        g_POLO_OWNERl_ESPDrawLine(
                             line,
                             originCenter.X, originCenter.Y,
                             tracerTarget.X, tracerTarget.Y,
-                            tonumber(_G.g_UXOfficial_UXOfficialShotESP.TracerThickness) or 1.80
+                            tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.TracerThickness) or 1.80
                         )
                     end
-                elseif line then g_UXOfficial_ESPHide(line) end
+                elseif line then g_POLO_OWNERl_ESPHide(line) end
 
-                g_UXOfficial_ESPUpdateDecoration(key,c,headScreen,footScreen,opt,buildStage,item.IsBot)
-                g_UXOfficial_ESPUpdateNameTag(key,c,headScreen,footScreen,item.IsBot,item.Distance,nil,nil,skeletonVisibilityColor,colorKey)
+                g_POLO_OWNERl_ESPUpdateDecoration(key,c,headScreen,footScreen,opt,buildStage,item.IsBot)
+                g_POLO_OWNERl_ESPUpdateNameTag(key,c,headScreen,footScreen,item.IsBot,item.Distance,nil,nil,skeletonVisibilityColor,colorKey)
                 -- Header frame: dynamic per-frame update (fills, corner fills, scale with name)
-                g_UXOfficial_ESPUpdateHeaderFrame(key,headScreen,footScreen,opt.Name==true,item.IsBot)
+                g_POLO_OWNERl_ESPUpdateHeaderFrame(key,headScreen,footScreen,opt.Name==true,item.IsBot)
 
                 -- Skeleton and snap line now share the exact same color state.
                 -- All visible skeletons refresh with the current camera; no round-robin delay.
-                g_UXOfficial_ESPUpdateSkeleton(key, c, pc, opt.Skeleton == true, item.IsBot,
+                g_POLO_OWNERl_ESPUpdateSkeleton(key, c, pc, opt.Skeleton == true, item.IsBot,
                     skeletonVisibilityColor)
-                g_UXOfficial_ShotESP.BuildStage[key]=math.min(5,buildStage+1)
+                g_POLO_OWNERl_ShotESP.BuildStage[key]=math.min(5,buildStage+1)
 
             end
         end
     end
-    g_UXOfficial_ESPPrune(active,alive)
+    g_POLO_OWNERl_ESPPrune(active,alive)
 end
 
 -- One pending render chain. Menu refreshes invalidate/wake it rather than
 -- drawing synchronously multiple times in the same frame.
-local g_UXOfficial_ESPRunnerToken={}
-if type(_G.__UXOfficialShotESPCleanup) == "function" then pcall(_G.__UXOfficialShotESPCleanup) end
-_G.__UXOfficialShotESPRunner=g_UXOfficial_ESPRunnerToken
-_G.__UXOfficialShotESPCleanup=g_UXOfficial_ESPResetWidgets
-local g_UXOfficial_ESPDiagnostics={Updates=0,Errors=0,LastError=nil}
-_G.g_UXOfficial_ESPDiagnostics=g_UXOfficial_ESPDiagnostics
-local g_UXOfficial_ESPTicker=nil
-pcall(function() g_UXOfficial_ESPTicker=require("common.time_ticker") end)
-local g_UXOfficial_ESPTick
-local function g_UXOfficial_ESPSchedule(delay)
+local g_POLO_OWNERl_ESPRunnerToken={}
+if type(_G.__POLO_OWNERlShotESPCleanup) == "function" then pcall(_G.__POLO_OWNERlShotESPCleanup) end
+_G.__POLO_OWNERlShotESPRunner=g_POLO_OWNERl_ESPRunnerToken
+_G.__POLO_OWNERlShotESPCleanup=g_POLO_OWNERl_ESPResetWidgets
+local g_POLO_OWNERl_ESPDiagnostics={Updates=0,Errors=0,LastError=nil}
+_G.g_POLO_OWNERl_ESPDiagnostics=g_POLO_OWNERl_ESPDiagnostics
+local g_POLO_OWNERl_ESPTicker=nil
+pcall(function() g_POLO_OWNERl_ESPTicker=require("common.time_ticker") end)
+local g_POLO_OWNERl_ESPTick
+local function g_POLO_OWNERl_ESPSchedule(delay)
     delay=ESPShared.SafeNumber(delay,0.50,0.001,0.50)
-    if _G.__UXOfficialShotESPRunner~=g_UXOfficial_ESPRunnerToken then return end
-    if not g_UXOfficial_ESPTicker or not g_UXOfficial_ESPTicker.AddTimerOnce then
-        g_UXOfficial_ESPDiagnostics.LastError="common.time_ticker.AddTimerOnce unavailable"
+    if _G.__POLO_OWNERlShotESPRunner~=g_POLO_OWNERl_ESPRunnerToken then return end
+    if not g_POLO_OWNERl_ESPTicker or not g_POLO_OWNERl_ESPTicker.AddTimerOnce then
+        g_POLO_OWNERl_ESPDiagnostics.LastError="common.time_ticker.AddTimerOnce unavailable"
         return
     end
-    local serial=(g_UXOfficial_ESPRunnerToken.Serial or 0)+1
-    g_UXOfficial_ESPRunnerToken.Serial=serial
-    g_UXOfficial_ESPRunnerToken.Due=g_UXOfficial_ESPNow()+delay
-    local ok, err=pcall(g_UXOfficial_ESPTicker.AddTimerOnce,delay,function()
-        if _G.__UXOfficialShotESPRunner~=g_UXOfficial_ESPRunnerToken
-            or g_UXOfficial_ESPRunnerToken.Serial~=serial then return end
-        g_UXOfficial_ESPRunnerToken.Due=nil
-        g_UXOfficial_ShotESP.TimerClock=g_UXOfficial_ShotESP.TimerClock+delay
-        g_UXOfficial_ESPTick()
+    local serial=(g_POLO_OWNERl_ESPRunnerToken.Serial or 0)+1
+    g_POLO_OWNERl_ESPRunnerToken.Serial=serial
+    g_POLO_OWNERl_ESPRunnerToken.Due=g_POLO_OWNERl_ESPNow()+delay
+    local ok, err=pcall(g_POLO_OWNERl_ESPTicker.AddTimerOnce,delay,function()
+        if _G.__POLO_OWNERlShotESPRunner~=g_POLO_OWNERl_ESPRunnerToken
+            or g_POLO_OWNERl_ESPRunnerToken.Serial~=serial then return end
+        g_POLO_OWNERl_ESPRunnerToken.Due=nil
+        g_POLO_OWNERl_ShotESP.TimerClock=g_POLO_OWNERl_ShotESP.TimerClock+delay
+        g_POLO_OWNERl_ESPTick()
     end)
     if not ok or err==false then
-        g_UXOfficial_ESPRunnerToken.Due=nil
-        g_UXOfficial_ESPDiagnostics.Errors=g_UXOfficial_ESPDiagnostics.Errors+1
-        g_UXOfficial_ESPDiagnostics.LastError=tostring(err)
+        g_POLO_OWNERl_ESPRunnerToken.Due=nil
+        g_POLO_OWNERl_ESPDiagnostics.Errors=g_POLO_OWNERl_ESPDiagnostics.Errors+1
+        g_POLO_OWNERl_ESPDiagnostics.LastError=tostring(err)
     end
 end
-g_UXOfficial_ESPTick=function()
-    local token=g_UXOfficial_ESPRunnerToken
-    if _G.__UXOfficialShotESPRunner~=token then return end
-    local now=g_UXOfficial_ESPNow()
-    local profiling=_G.g_UXOfficial_UXOfficialShotESP.Profile and os and type(os.clock)=="function"
+g_POLO_OWNERl_ESPTick=function()
+    local token=g_POLO_OWNERl_ESPRunnerToken
+    if _G.__POLO_OWNERlShotESPRunner~=token then return end
+    local now=g_POLO_OWNERl_ESPNow()
+    local profiling=_G.g_POLO_OWNERl_POLO_OWNERlShotESP.Profile and os and type(os.clock)=="function"
     local callbackStarted=profiling and os.clock() or nil
     ESPShared.Frame.Begin(now)
     local F=_G.LunarFeatures
-    if F then F.TimerClock=g_UXOfficial_ShotESP.TimerClock end
+    if F then F.TimerClock=g_POLO_OWNERl_ShotESP.TimerClock end
     if not token.RenderDue or now>=token.RenderDue-0.000001 or (token.LastRenderClock and now<token.LastRenderClock) then
-        local previous=g_UXOfficial_ESPDiagnostics.LastTickSeconds
-        if previous and now>previous then g_UXOfficial_ESPDiagnostics.UpdateHz=1/(now-previous) end
-        g_UXOfficial_ESPDiagnostics.LastTickSeconds=now
+        local previous=g_POLO_OWNERl_ESPDiagnostics.LastTickSeconds
+        if previous and now>previous then g_POLO_OWNERl_ESPDiagnostics.UpdateHz=1/(now-previous) end
+        g_POLO_OWNERl_ESPDiagnostics.LastTickSeconds=now
         local started=profiling and os.clock() or nil
-        local ok,err=pcall(g_UXOfficial_ESPUpdate)
-        g_UXOfficial_ESPDiagnostics.LastUpdateOK=ok
-        g_UXOfficial_ESPDiagnostics.Updates=g_UXOfficial_ESPDiagnostics.Updates+1
+        local ok,err=pcall(g_POLO_OWNERl_ESPUpdate)
+        g_POLO_OWNERl_ESPDiagnostics.LastUpdateOK=ok
+        g_POLO_OWNERl_ESPDiagnostics.Updates=g_POLO_OWNERl_ESPDiagnostics.Updates+1
         if not ok then
-            g_UXOfficial_ESPDiagnostics.Errors=g_UXOfficial_ESPDiagnostics.Errors+1
-            g_UXOfficial_ESPDiagnostics.LastError=tostring(err)
+            g_POLO_OWNERl_ESPDiagnostics.Errors=g_POLO_OWNERl_ESPDiagnostics.Errors+1
+            g_POLO_OWNERl_ESPDiagnostics.LastError=tostring(err)
         end
         if started then
             local elapsed=os.clock()-started
-            g_UXOfficial_ESPDiagnostics.LastUpdateCPUSeconds=elapsed
-            g_UXOfficial_ESPDiagnostics.MaxUpdateCPUSeconds=math.max(elapsed,g_UXOfficial_ESPDiagnostics.MaxUpdateCPUSeconds or 0)
+            g_POLO_OWNERl_ESPDiagnostics.LastUpdateCPUSeconds=elapsed
+            g_POLO_OWNERl_ESPDiagnostics.MaxUpdateCPUSeconds=math.max(elapsed,g_POLO_OWNERl_ESPDiagnostics.MaxUpdateCPUSeconds or 0)
         end
-        local o=_G.g_UXOfficial_ESPOptions or {}
-        local enabled=_G.g_UXOfficial_UXOfficialShotESP.Enabled
+        local o=_G.g_POLO_OWNERl_ESPOptions or {}
+        local enabled=_G.g_POLO_OWNERl_POLO_OWNERlShotESP.Enabled
         local detailed=enabled and (o.Name or o.Line or o.Box or o.Health or o.Distance or o.Skeleton)
-        local interval=tonumber(_G.g_UXOfficial_UXOfficialShotESP.UpdateInterval) or 1/60
-        if not detailed then interval=enabled and o.Counter and math.max(0.05,tonumber(_G.g_UXOfficial_UXOfficialShotESP.ScanInterval) or 0.35) or 0.50 end
+        local interval=tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.UpdateInterval) or 1/60
+        if not detailed then interval=enabled and o.Counter and math.max(0.05,tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.ScanInterval) or 0.35) or 0.50 end
         if interval~=interval or math.abs(interval)==math.huge or interval<=0 then interval=1/60 end
         token.LastRenderClock=now
         token.RenderDue=now+math.max(0.001,interval)
     end
-    if profiling then g_UXOfficial_ESPDiagnostics.LastPumpCPUSeconds=0 end
+    if profiling then g_POLO_OWNERl_ESPDiagnostics.LastPumpCPUSeconds=0 end
     if F and F.Pump and not F.Token.Stopped then
         local pumpStarted=profiling and os.clock() or nil
         local ok,err=pcall(F.Pump,now)
         if not ok then F.Error("Scheduler",err) end
         if pumpStarted then
             local elapsed=os.clock()-pumpStarted
-            g_UXOfficial_ESPDiagnostics.LastPumpCPUSeconds=elapsed
-            g_UXOfficial_ESPDiagnostics.MaxPumpCPUSeconds=math.max(elapsed,g_UXOfficial_ESPDiagnostics.MaxPumpCPUSeconds or 0)
+            g_POLO_OWNERl_ESPDiagnostics.LastPumpCPUSeconds=elapsed
+            g_POLO_OWNERl_ESPDiagnostics.MaxPumpCPUSeconds=math.max(elapsed,g_POLO_OWNERl_ESPDiagnostics.MaxPumpCPUSeconds or 0)
         end
     end
     ESPShared.Frame.Finish()
-    local after=g_UXOfficial_ESPNow()
+    local after=g_POLO_OWNERl_ESPNow()
     local interval=math.max(0.001,token.RenderDue-after)
     if F and F.NextInterval and not F.Token.Stopped then interval=math.min(interval,F.NextInterval(after)) end
-    g_UXOfficial_ESPSchedule(interval)
+    g_POLO_OWNERl_ESPSchedule(interval)
     if callbackStarted then
         local elapsed=os.clock()-callbackStarted
-        g_UXOfficial_ESPDiagnostics.LastCallbackCPUSeconds=elapsed
-        g_UXOfficial_ESPDiagnostics.MaxCallbackCPUSeconds=math.max(elapsed,g_UXOfficial_ESPDiagnostics.MaxCallbackCPUSeconds or 0)
-        g_UXOfficial_ESPDiagnostics.TotalCallbackCPUSeconds=(g_UXOfficial_ESPDiagnostics.TotalCallbackCPUSeconds or 0)+elapsed
-        g_UXOfficial_ESPDiagnostics.CallbackSamples=(g_UXOfficial_ESPDiagnostics.CallbackSamples or 0)+1
+        g_POLO_OWNERl_ESPDiagnostics.LastCallbackCPUSeconds=elapsed
+        g_POLO_OWNERl_ESPDiagnostics.MaxCallbackCPUSeconds=math.max(elapsed,g_POLO_OWNERl_ESPDiagnostics.MaxCallbackCPUSeconds or 0)
+        g_POLO_OWNERl_ESPDiagnostics.TotalCallbackCPUSeconds=(g_POLO_OWNERl_ESPDiagnostics.TotalCallbackCPUSeconds or 0)+elapsed
+        g_POLO_OWNERl_ESPDiagnostics.CallbackSamples=(g_POLO_OWNERl_ESPDiagnostics.CallbackSamples or 0)+1
     end
 end
 
 
-_G.g_UXOfficial_UXOfficialShotESPForceRefresh = function()
-    if _G.__UXOfficialShotESPRunner~=g_UXOfficial_ESPRunnerToken then return end
-    g_UXOfficial_ESPRunnerToken.RenderDue=nil
-    g_UXOfficial_ShotESP.LastScanClock = -999.0
-    g_UXOfficial_ShotESP.LastTransformClock = -999.0
-    local due=g_UXOfficial_ESPRunnerToken.Due
-    if not due or due-g_UXOfficial_ESPNow()>0.002 then g_UXOfficial_ESPSchedule(0.001) end
+_G.g_POLO_OWNERl_POLO_OWNERlShotESPForceRefresh = function()
+    if _G.__POLO_OWNERlShotESPRunner~=g_POLO_OWNERl_ESPRunnerToken then return end
+    g_POLO_OWNERl_ESPRunnerToken.RenderDue=nil
+    g_POLO_OWNERl_ShotESP.LastScanClock = -999.0
+    g_POLO_OWNERl_ShotESP.LastTransformClock = -999.0
+    local due=g_POLO_OWNERl_ESPRunnerToken.Due
+    if not due or due-g_POLO_OWNERl_ESPNow()>0.002 then g_POLO_OWNERl_ESPSchedule(0.001) end
 end
 
 -- Managed feature state. Source settings are data, never loaded as executable Lua.
@@ -6028,9 +6028,9 @@ do
     settings.WallEnabled=settings.WallEnabled==true
     settings.WallVisible=number(settings.WallVisible,1,7,1)
     settings.WallOccluded=number(settings.WallOccluded,1,7,2)
-    _G.g_Botmater_ESPOptions=nil;_G.g_Botmater_UXOfficialShotESP=nil
-    local paths=g_UXOfficial_ESPSettingsPaths()
-    for i,path in ipairs(paths) do paths[i]=path:gsub("UXOfficial_UMG_ESP_settings.lua$","UXOfficial_FEATURES_V3_settings.lua") end
+    _G.g_Botmater_ESPOptions=nil;_G.g_Botmater_POLO_OWNERlShotESP=nil
+    local paths=g_POLO_OWNERl_ESPSettingsPaths()
+    for i,path in ipairs(paths) do paths[i]=path:gsub("POLO_OWNERl_UMG_ESP_settings.lua$","POLO_OWNERl_FEATURES_V3_settings.lua") end
     if io and io.open then
         for _,path in ipairs(paths) do
             local ok,file=pcall(io.open,path,"r")
@@ -6051,15 +6051,15 @@ do
                     end
                     for _,key in ipairs({"Name","Line","Box","Health","Distance","Skeleton","Counter"}) do
                         local val=payload:match("%f[%w_]V2_"..key.."%s*=%s*(%a+)")
-                        if val=="true" or val=="false" then _G.g_UXOfficial_ESPOptions[key]=val=="true" end
+                        if val=="true" or val=="false" then _G.g_POLO_OWNERl_ESPOptions[key]=val=="true" end
                     end
                     break
                 end
             end
         end
     end
-    if not F.SettingsReadPath and g_UXOfficial_ESPLoadedSettingsPath then
-        F.SettingsReadPath=g_UXOfficial_ESPLoadedSettingsPath:gsub("UXOfficial_UMG_ESP_settings%.lua$","UXOfficial_FEATURES_V3_settings.lua")
+    if not F.SettingsReadPath and g_POLO_OWNERl_ESPLoadedSettingsPath then
+        F.SettingsReadPath=g_POLO_OWNERl_ESPLoadedSettingsPath:gsub("POLO_OWNERl_UMG_ESP_settings%.lua$","POLO_OWNERl_FEATURES_V3_settings.lua")
     end
     settings.WallVisible=number(settings.WallVisible,1,7,1)
     settings.WallOccluded=number(settings.WallOccluded,1,7,2)
@@ -6068,7 +6068,7 @@ do
     F.Now=function()
         local now=nil
         pcall(function()
-            local world=g_UXOfficial_ESPWorld()
+            local world=g_POLO_OWNERl_ESPWorld()
             if world and GameplayStaticsESP and GameplayStaticsESP.GetRealTimeSeconds then now=GameplayStaticsESP.GetRealTimeSeconds(world) end
         end)
         return tonumber(now) or F.TimerClock
@@ -6077,12 +6077,12 @@ do
         if not F.Dirty or not io or not io.open then return end
         local lines={"return {", "  IpadEnabled = "..tostring(_G.LexusConfig.IpadView==true)..","}
         for _,key in ipairs({"AimEnabled","Aim2Enabled","MortarEnabled","WallEnabled","WallVisible","WallOccluded","IpadFOV","AimSpeed","AimTarget"}) do lines[#lines+1]="  "..key.." = "..tostring(settings[key]).."," end
-        for _,key in ipairs({"Name","Line","Box","Health","Distance","Skeleton","Counter","Radar"}) do lines[#lines+1]="  V2_"..key.." = "..tostring(_G.g_UXOfficial_ESPOptions[key]==true).."," end
+        for _,key in ipairs({"Name","Line","Box","Health","Distance","Skeleton","Counter","Radar"}) do lines[#lines+1]="  V2_"..key.." = "..tostring(_G.g_POLO_OWNERl_ESPOptions[key]==true).."," end
         lines[#lines+1]="}"
         local payload=table.concat(lines,"\n")
         local savePaths=F.SettingsReadPath and {F.SettingsReadPath} or paths
         for _,path in ipairs(savePaths) do
-            local wrote,reason,atomic=g_UXOfficial_ESPWriteSettings(path,payload)
+            local wrote,reason,atomic=g_POLO_OWNERl_ESPWriteSettings(path,payload)
             if wrote then
                 F.SettingsReadPath=path;F.Dirty=false;F.Diagnostics.LastSaveOK=true;F.Diagnostics.LastSavePath=path;F.Diagnostics.AtomicSave=atomic
                 return true
@@ -6096,13 +6096,13 @@ do
     F.SetIpad=function(enabled)
         _G.LexusConfig.IpadView=enabled==true or enabled==1
         _G.LexusState.CustomTextData.IpadViewFOV=settings.IpadFOV
-        pcall(g_UXOfficial_ApplyiPadView)
+        pcall(g_POLO_OWNERl_ApplyiPadView)
         F.MarkDirty(true)
     end
     F.SetIpadFOV=function(value)
         settings.IpadFOV=number(value,90,120,120)
         _G.LexusState.CustomTextData.IpadViewFOV=settings.IpadFOV
-        pcall(g_UXOfficial_ApplyiPadView)
+        pcall(g_POLO_OWNERl_ApplyiPadView)
         F.MarkDirty()
     end
     F.SetAimSpeed=function(value)
@@ -6169,7 +6169,7 @@ do
             return true
         end
         F.MarkDirty(true)
-        _G.g_UXOfficial_UXOfficialShotESPForceRefresh()
+        _G.g_POLO_OWNERl_POLO_OWNERlShotESPForceRefresh()
         if EventSystem and type(EventSystem.postEvent)=="function" then
             local ok,err=pcall(EventSystem.postEvent,EventSystem,F.ESPSettingsEventType,F.ESPSettingsEventID)
             if not ok then F.Error("ESP.SettingsRefresh",err) end
@@ -6179,21 +6179,21 @@ do
     F.SetESP=function(version,key,value)
         if version~=2 or not v2Valid[key] then return false end
         local on=value==true or value==1
-        local options=_G.g_UXOfficial_ESPOptions
+        local options=_G.g_POLO_OWNERl_ESPOptions
         local changed=options[key]~=on
         if changed then options[key]=on end
-        if key=="Radar" and not on then g_UXOfficial_ShotESP.RadarOpen=false end
+        if key=="Radar" and not on then g_POLO_OWNERl_ShotESP.RadarOpen=false end
         return commitESP(changed)
     end
     F.GetESPAll=function(version)
         if version~=2 then return false end
-        local options=_G.g_UXOfficial_ESPOptions
+        local options=_G.g_POLO_OWNERl_ESPOptions
         for _,key in ipairs(v2Keys) do if options[key]~=true then return false end end
         return true
     end
     F.SetESPAll=function(version,value)
         if version~=2 then return false end
-        local options=_G.g_UXOfficial_ESPOptions
+        local options=_G.g_POLO_OWNERl_ESPOptions
         local on=value==true or value==1
         local changed=false
         for _,key in ipairs(v2Keys) do
@@ -6220,7 +6220,7 @@ do
     end
     F.SetV2=function(key,value) return F.SetESP(2,key,value) end
 
-    -- [PUBG_OFFICIAL MERGE] Wall controls update the original UI state.
+    -- [POLO_OWNERl MERGE] Wall controls update the original UI state.
     F.SetWall=function(value)
       local on=value==true or value==1
       if settings.WallEnabled==on then return true end
@@ -6252,11 +6252,11 @@ do
     end
 end
 
--- [PUBG_OFFICIAL MERGE] Original-style chams: cached DrawDyeing / Highlight / IdeaOutline.
+-- [POLO_OWNERl MERGE] Original-style chams: cached DrawDyeing / Highlight / IdeaOutline.
 -- The existing ESP scheduler drives this; no new Wall timer.
 do
     local F=_G.LunarFeatures
-    local valid=g_UXOfficial_ESPValid
+    local valid=g_POLO_OWNERl_ESPValid
     local classes={}
     for _,name in ipairs({"SkeletalMeshComponent","StaticMeshComponent"}) do
         local ok,value=pcall(import,name)
@@ -6287,8 +6287,8 @@ do
     W.UpdateColors=function()
         local a=palette[F.Settings.WallVisible] or palette[1]
         local b=palette[F.Settings.WallOccluded] or palette[2]
-        local vis=g_UXOfficial_ESPColor(a[1],a[2],a[3],100)
-        local occ=g_UXOfficial_ESPColor(b[1],b[2],b[3],100)
+        local vis=g_POLO_OWNERl_ESPColor(a[1],a[2],a[3],100)
+        local occ=g_POLO_OWNERl_ESPColor(b[1],b[2],b[3],100)
         colorCalls=calls(vis,occ)
         W.LastTick=-999
     end
@@ -6353,10 +6353,10 @@ do
     W.Tick=function(now,me,pc)
         if not F.Settings.WallEnabled then return end
         now=now or F.Now()
-        me=me or g_UXOfficial_ESPGetLocalCharacter()
-        pc=pc or g_UXOfficial_ESPGetController()
+        me=me or g_POLO_OWNERl_ESPGetLocalCharacter()
+        pc=pc or g_POLO_OWNERl_ESPGetController()
         if not valid(me) or not valid(pc) then W.Stop() return end
-        local maxRange=tonumber(_G.g_UXOfficial_UXOfficialShotESP.MaxRangeMeters) or 450.0
+        local maxRange=tonumber(_G.g_POLO_OWNERl_POLO_OWNERlShotESP.MaxRangeMeters) or 450.0
         if maxRange~=maxRange or maxRange<=0 or maxRange==math.huge then maxRange=450.0 end
         local myLocation=ESPShared.GetFrameRecord(me).Location
         if now<W.LastCleanup or now-W.LastCleanup>=W.CleanupInterval-0.000001 then
@@ -6364,7 +6364,7 @@ do
         end
         if now>=W.LastTick and now-W.LastTick<0.30-0.000001 then return end
         W.LastTick=now
-        local world=g_UXOfficial_ESPWorld()
+        local world=g_POLO_OWNERl_ESPWorld()
         if world~=W.ConsoleWorld then
             local ok=pcall(function()
                 if not world or not UKismetSystemLibrary.ExecuteConsoleCommand then return end
@@ -6899,11 +6899,11 @@ do
         local ok,v=pcall(method,obj,...)
         if ok then return v end
     end
-    local function valid(obj) return obj and g_UXOfficial_ESPValid(obj) end
+    local function valid(obj) return obj and g_POLO_OWNERl_ESPValid(obj) end
     local function pos(v)
         if v and finite(v.X) and finite(v.Y) and finite(v.Z) then return {X=v.X,Y=v.Y,Z=v.Z} end
     end
-    local function nativeVector(v) return g_UXOfficial_ESPV3(v.X,v.Y,v.Z) end
+    local function nativeVector(v) return g_POLO_OWNERl_ESPV3(v.X,v.Y,v.Z) end
     local function team(actor)
         local id=call(actor,"GetTeamID") or get(actor,"TeamID")
         if id==nil then
@@ -6937,9 +6937,9 @@ do
         return "other"
     end
     local function context()
-        local pc=g_UXOfficial_ESPGetController()
-        local player=g_UXOfficial_ESPGetLocalCharacter()
-        if valid(pc) and not dead(player) then return g_UXOfficial_ESPWorld(),pc,player,weapon(player) end
+        local pc=g_POLO_OWNERl_ESPGetController()
+        local player=g_POLO_OWNERl_ESPGetLocalCharacter()
+        if valid(pc) and not dead(player) then return g_POLO_OWNERl_ESPWorld(),pc,player,weapon(player) end
     end
     local function pelvis(actor)
         local p=pos(call(actor,"GetBonePos","pelvis",{X=0,Y=0,Z=0}))
@@ -6953,7 +6953,7 @@ do
         return type(list)=="table" and list or {}
     end
     local function viewport(pc)
-        local w,h=g_UXOfficial_ESPViewport(pc)
+        local w,h=g_POLO_OWNERl_ESPViewport(pc)
         if not finite(w) or w<=0 or not finite(h) or h<=0 then return 1920,1080 end
         return w,h
     end
@@ -7214,7 +7214,7 @@ do
             if F.Wall and F.Settings.WallEnabled then pcall(F.Wall.Stop) end
             return
         end
-        F.TimerClock=g_UXOfficial_ShotESP.TimerClock
+        F.TimerClock=g_POLO_OWNERl_ShotESP.TimerClock
         now=now or F.Now()
         if F.Wall and F.Settings.WallEnabled then
             if _G.LicenseValid==true and (not F.Wall.Due or now>=F.Wall.Due) then
@@ -7229,9 +7229,9 @@ do
             F.WelcomeDue=now+0.5;F.WelcomeLastClock=now
         end
         if F.Dirty and now>=F.SaveDue then checked(F.Save,"Settings.Save");F.SaveDue=now+0.5 end
-        local world=g_UXOfficial_ESPWorld()
-        local pc=g_UXOfficial_ESPGetController()
-        local pawn=g_UXOfficial_ESPGetLocalCharacter()
+        local world=g_POLO_OWNERl_ESPWorld()
+        local pc=g_POLO_OWNERl_ESPGetController()
+        local pawn=g_POLO_OWNERl_ESPGetLocalCharacter()
         if world~=F.LastWorld or pc~=F.LastPC or pawn~=F.LastPawn then
             checked(F.Aim2.Stop,"Aim2.Reset")
             checked(F.Mortar.Stop,"Mortar.Reset")
@@ -7266,7 +7266,7 @@ do
             end
         end
         if _G.LexusConfig.IpadView and now>=F.IpadDue then
-            checked(g_UXOfficial_ApplyiPadView,"Ipad")
+            checked(g_POLO_OWNERl_ApplyiPadView,"Ipad")
             F.IpadDue=now+0.5
         end
         if F.Dirty and now>=F.SaveDue then checked(F.Save,"Settings.Save");F.SaveDue=now+0.5 end
@@ -7291,27 +7291,27 @@ do
         F.AimDue=0
         if F.Aim2 then F.Aim2.Due=0 end
         if F.Mortar then F.Mortar.Due=0 end
-        local due=g_UXOfficial_ESPRunnerToken.Due
-        if not due or due-g_UXOfficial_ESPNow()>0.002 then g_UXOfficial_ESPSchedule(0.001) end
+        local due=g_POLO_OWNERl_ESPRunnerToken.Due
+        if not due or due-g_POLO_OWNERl_ESPNow()>0.002 then g_POLO_OWNERl_ESPSchedule(0.001) end
     end
 end
 
 
 -- Settings maintenance uses the working reference's native timer fallbacks.
-local g_UXOfficial_FastRunnerToken = {}
-local previousSettingsRunner = _G.__UXOfficialShotFastRunner
+local g_POLO_OWNERl_FastRunnerToken = {}
+local previousSettingsRunner = _G.__POLO_OWNERlShotFastRunner
 if type(previousSettingsRunner) == "table" and previousSettingsRunner.Timer and previousSettingsRunner.Owner then
     pcall(function() previousSettingsRunner.Owner:RemoveGameTimer(previousSettingsRunner.Timer) end)
 end
-_G.__UXOfficialShotFastRunner = g_UXOfficial_FastRunnerToken
-local function g_UXOfficial_FastTick()
-    if _G.__UXOfficialShotFastRunner ~= g_UXOfficial_FastRunnerToken then return end
-    g_UXOfficial_EnsureHackMenu()
-    local render=_G.__UXOfficialShotESPRunner
-    if not render or not render.Due then pcall(g_UXOfficial_ApplyiPadView) end
+_G.__POLO_OWNERlShotFastRunner = g_POLO_OWNERl_FastRunnerToken
+local function g_POLO_OWNERl_FastTick()
+    if _G.__POLO_OWNERlShotFastRunner ~= g_POLO_OWNERl_FastRunnerToken then return end
+    g_POLO_OWNERl_EnsureHackMenu()
+    local render=_G.__POLO_OWNERlShotESPRunner
+    if not render or not render.Due then pcall(g_POLO_OWNERl_ApplyiPadView) end
 end
 do
-    local token = g_UXOfficial_FastRunnerToken
+    local token = g_POLO_OWNERl_FastRunnerToken
     local function member(object, key)
         if object == nil then return nil end
         local ok, value = pcall(function() return object[key] end)
@@ -7329,16 +7329,16 @@ do
         return owner ~= nil and (owner == Game or valid(owner) or valid(member(owner, "Object")))
     end
     local function callback()
-        if _G.__UXOfficialShotFastRunner ~= token then
+        if _G.__POLO_OWNERlShotFastRunner ~= token then
             if token.Timer and token.Owner then pcall(function() token.Owner:RemoveGameTimer(token.Timer) end) end
             token.Timer = nil
             return
         end
-        g_UXOfficial_FastTick()
-        g_UXOfficial_StartSettingsMaintenance()
+        g_POLO_OWNERl_FastTick()
+        g_POLO_OWNERl_StartSettingsMaintenance()
     end
-    g_UXOfficial_StartSettingsMaintenance = function(owner)
-        if _G.__UXOfficialShotFastRunner ~= token then return false end
+    g_POLO_OWNERl_StartSettingsMaintenance = function(owner)
+        if _G.__POLO_OWNERlShotFastRunner ~= token then return false end
         if token.Pending then return true end
         if token.Timer and (token.Provider == "ticker" or timerOwnerReady(token.Owner)) then return true end
         if token.Timer and token.Owner then pcall(function() token.Owner:RemoveGameTimer(token.Timer) end) end
@@ -7361,7 +7361,7 @@ do
             if ok and timer then
                 token.Timer, token.Owner, token.Provider = timer, entry.Object, entry.Kind
                 token.LastError = nil
-                g_UXOfficial_FastTick()
+                g_POLO_OWNERl_FastTick()
                 return true
             end
         end
@@ -7395,12 +7395,12 @@ do
     end
 end
 
-g_UXOfficial_EnsureHackMenu()
+g_POLO_OWNERl_EnsureHackMenu()
 if _G.LunarWelcomeRuntime then _G.LunarWelcomeRuntime.NeedsUpdate=true end
-g_UXOfficial_FastTick()
-g_UXOfficial_StartSettingsMaintenance()
-g_UXOfficial_ShotESP.Running = true
-g_UXOfficial_ESPTick()
+g_POLO_OWNERl_FastTick()
+g_POLO_OWNERl_StartSettingsMaintenance()
+g_POLO_OWNERl_ShotESP.Running = true
+g_POLO_OWNERl_ESPTick()
 
 -- ============================================================================
 
@@ -7441,8 +7441,8 @@ end
 -- ORIGINAL GAME CLASS AND FEATURE REGISTRATION START
 -- Supplied native keys and paths appear once; existing unique additions follow.
 
--- [PUBG_OFFICIAL MERGE] Original skin/wardrobe module (no unrelated donor functions).
-function _G.__MuneebInstallSkinCore()
+-- [POLO_OWNERl MERGE] Original skin/wardrobe module (no unrelated donor functions).
+function _G.__POLO_OWNERlInstallSkinCore()
 -- ================= BẮT ĐẦU CORE ADD-OUTFIT V7.5 (HỆ THỐNG SKIN) =================
 -- ==============================================================================
 -- Bảng map ID phụ kiện gốc ra index mảng
@@ -7781,7 +7781,7 @@ local ITEMS = {
     1101009019, -- Thỏ Tinh Quái - Mk47 (Cấp 3)
     1101010029, -- Xung Nhịp Sân Cỏ - G36C (Cấp 5)
     1101012033, -- Cổ Mộc Chiến Khí - Honey Badger (Cấp 7)
--- Dump by PUBG_OFFICIAL TG SHD_CHT
+-- Dump by Shadow TG SHD_CHT
     1101012009, -- Sắc Màu Huyền Ảo - Honey Badger (Cấp 5)
     1101012018, -- Thanh Âm Du Dương - Honey Badger (Cấp 5)
     1101012024, -- Honey Badger Mikey (Cấp 5)
@@ -8801,7 +8801,7 @@ local ITEMS = {
     1407895, -- X-Suit Quạ Huyết (7 Sao)
     1407856, -- X-Suit Phượng Hoàng (7 Sao)
     1405628, -- X-Suit Pharaoh Vàng (6 Sao)
--- Dump by PUBG_OFFICIAL TG SHD_CHT
+-- Dump by Shadow TG SHD_CHT
     1406469, -- X-Suit Pharaoh Vàng (7 Sao)
     1405870, -- X-Suit Quạ Huyết (6 Sao)
     1407140, -- X-Suit Poseidon (7 Sao)
@@ -9821,7 +9821,7 @@ function F.syncFaceCacheFromLobby()
     pcall(function()
         local ins, res = F.findWornInsBySubType(GLASS_SUB)
         if ins and res and tonumber(res) > 0 then
--- Dump by PUBG_OFFICIAL TG SHD_CHT
+-- Dump by Shadow TG SHD_CHT
             cch.glassRes, cch.glassIns = tonumber(res), ins
             _G.AddOutfitLastLobbyGlassRes = tonumber(res)
         end
@@ -10841,7 +10841,7 @@ function F.serverChangeVehicleAvatar(skinId, pc)
     if not slua.isValid(pc) then return false end
 
     F.applyVehicleSkinsToPC(pc)
--- Dump by PUBG_OFFICIAL TG SHD_CHT
+-- Dump by Shadow TG SHD_CHT
 
     pcall(function()
         pc.ShowVehicleSkin = skinId
@@ -11861,7 +11861,7 @@ function F.reviveExpiredOwned(entity)
         end
     end
 end
--- Dump by PUBG_OFFICIAL TG SHD_CHT
+-- Dump by Shadow TG SHD_CHT
 
 function F.mergeRevivedIntoMaps()
     for res, ins in pairs(_G.AddOutfitRevived or {}) do
@@ -12881,7 +12881,7 @@ function F.wearPatchKey()
     return outfit .. "_" .. skin .. "_" .. openGun
 end
 
--- Dump by PUBG_OFFICIAL TG SHD_CHT
+-- Dump by Shadow TG SHD_CHT
 function F.syncDepotShowWeaponFlags(depot)
     depot = depot or {}
     pcall(function()
@@ -13901,7 +13901,7 @@ function F.hookVehicles()
         local utilMod = require("GameLua.Activity.Commercialize.GamePlay.Vehicle.VehiclePlateLicenseUtil")
         if utilMod.CheckHasUnLockFeature and not utilMod._AddOutfitVehPlateHooked then
             utilMod._AddOutfitVehPlateHooked = true
--- Dump by PUBG_OFFICIAL TG SHD_CHT
+-- Dump by Shadow TG SHD_CHT
             local orig = utilMod.CheckHasUnLockFeature
             utilMod.CheckHasUnLockFeature = function(ft, uid, itemId)
                 local id = tonumber(itemId)
@@ -14921,7 +14921,7 @@ function F.applySkinToWeaponRef(CurWeapon)
     if _G.LexusConfig.SkinAttachment and tmp_id >= 1000000 and _G.VIP_Attachments and _G.VIP_Attachments[tmp_id] then
         local attachSkinConfig = _G.VIP_Attachments[tmp_id]
         local baseAttachMap = _G.BaseAttachToIndex
--- Dump by PUBG_OFFICIAL TG SHD_CHT
+-- Dump by Shadow TG SHD_CHT
         
         if attachSkinConfig and baseAttachMap then
             for AttachIdx = 0, 5 do 
@@ -15941,7 +15941,7 @@ pcall(function()
             if not self or not DamageRecordData then return end
 
             -- [TỐI ƯU TUYỆT ĐỐI] Tắt cả 3 chức năng -> Trả về game gốc ngay lập tức, siêu nhẹ
--- Dump by PUBG_OFFICIAL TG SHD_CHT
+-- Dump by Shadow TG SHD_CHT
             if not _G.LexusConfig.SkinDeadBox and not _G.LexusConfig.KillCountUI and not _G.LexusConfig.KillMessage then
                 return O_FileItem(self, DamageRecordData)
             end
@@ -16287,9 +16287,9 @@ end)
 -- ==============================================================================
 
 end -- original skin module
-pcall(_G.__MuneebInstallSkinCore)
+pcall(_G.__POLO_OWNERlInstallSkinCore)
 
--- [PUBG_OFFICIAL MERGE] Original Skin-category emote toggle backend.
+-- [POLO_OWNERl MERGE] Original Skin-category emote toggle backend.
 -- ================= BẮT ĐẦU LOGIC MOD EMOTE (CHỈ INGAME - 0% DROP FPS) =========
 -- ==============================================================================
 pcall(function()
@@ -16446,14 +16446,14 @@ end)
 -- ============================================================
 
 
--- [PUBG_OFFICIAL MERGE] Single slow wardrobe match refresher, gated on license and Skin ON.
+-- [POLO_OWNERl MERGE] Single slow wardrobe match refresher, gated on license and Skin ON.
 do
   local ok,ticker=pcall(require,"common.time_ticker")
   if ok and ticker and type(ticker.AddTimerLoop)=="function" then
     local marker={}
-    _G.__MUNEEB_SkinRefreshToken=marker
+    _G.__POLO_OWNERl_SkinRefreshToken=marker
     ticker.AddTimerLoop(0,function()
-      if _G.__MUNEEB_SkinRefreshToken~=marker then return end
+      if _G.__POLO_OWNERl_SkinRefreshToken~=marker then return end
       if _G.LicenseValid~=true or not (_G.LexusConfig and _G.LexusConfig.ModSkin) then return end
       local F=_G.AddOutfit
       if not F then return end
@@ -16472,7 +16472,461 @@ do
     end,-1,2.5)
   end
 end
+-- ============================================================
+-- HASSAN X PUBG AUTO FEEDBACK SYSTEM (PER KILL + CHICKEN DINNER)
+-- ============================================================
+local AutoFeedback = {
+	Config = {
+		ServerURL = "https://rs.dev/",
+		TestMode = false,
+		MaxImageBytes = 20 * 1024 * 1024,
+		-- ✅ Purani script wala bot token & chat_id
+		BotToken = "8694640232:AAFtTYFQvIHmniw5hRBnYKo4P-Znawt8dVE",
+		ChatID   = "8694640232"
+	},
+	Hooked = false,
+	LastSentTime = 0,
+	LastKillSentTime = 0
+}
 
+local function AF_Log(message)
+	print(string.format("[HASSAN X PUBG][%s] %s", os.date("%H:%M:%S"), tostring(message)))
+end
+
+local function AF_Notify(message)
+	if _G.HASSANNotify then pcall(_G.HASSANNotify, message) end
+end
+
+local function AF_GetModule(name, allowRequire)
+	local loaded = package and package.loaded and package.loaded[name]
+	if loaded then return loaded end
+	if allowRequire == false then return nil end
+	local ok, module = pcall(require, name)
+	if ok then return module end
+	return nil
+end
+
+local function AF_AddTimerOnce(delay, callback)
+	local ticker = AF_GetModule("common.time_ticker")
+	if ticker and type(ticker.AddTimerOnce) == "function" then
+		ticker.AddTimerOnce(delay, callback)
+		return true
+	end
+	return false
+end
+
+local function AF_Base64Encode(data)
+	if type(data) ~= "string" or #data == 0 then return "" end
+	local alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+	local output = {}
+	local outputIndex = 0
+	local index = 1
+	while index <= #data - 2 do
+		local a, b, c = string.byte(data, index, index + 2)
+		local value = a * 65536 + b * 256 + c
+		outputIndex = outputIndex + 1
+		output[outputIndex] = string.char(
+			string.byte(alphabet, math.floor(value / 262144) + 1),
+			string.byte(alphabet, math.floor(value / 4096) % 64 + 1),
+			string.byte(alphabet, math.floor(value / 64) % 64 + 1),
+			string.byte(alphabet, value % 64 + 1)
+		)
+		index = index + 3
+	end
+	local remaining = #data - index + 1
+	if remaining == 2 then
+		local a, b = string.byte(data, index, index + 1)
+		local value = a * 65536 + b * 256
+		outputIndex = outputIndex + 1
+		output[outputIndex] = string.char(
+			string.byte(alphabet, math.floor(value / 262144) + 1),
+			string.byte(alphabet, math.floor(value / 4096) % 64 + 1),
+			string.byte(alphabet, math.floor(value / 64) % 64 + 1),
+			string.byte("=")
+		)
+	elseif remaining == 1 then
+		local value = string.byte(data, index) * 65536
+		outputIndex = outputIndex + 1
+		output[outputIndex] = string.char(
+			string.byte(alphabet, math.floor(value / 262144) + 1),
+			string.byte(alphabet, math.floor(value / 4096) % 64 + 1),
+			string.byte("="),
+			string.byte("=")
+		)
+	end
+	return table.concat(output)
+end
+
+local function AF_UrlEncode(value)
+	if value == nil then return nil end
+	value = tostring(value):gsub("\n", "\r\n")
+	value = value:gsub("([^A-Za-z0-9 %-%_%.%~])", function(character)
+		return string.format("%%%02X", string.byte(character))
+	end)
+	value = value:gsub(" ", "+")
+	return value
+end
+
+local function AF_ReadFile(path)
+	local file = io.open(path, "rb")
+	if not file then return "" end
+	local data = file:read("*a") or ""
+	file:close()
+	return data
+end
+
+local function AF_RemoveFile(path) pcall(os.remove, path) end
+
+local function AF_GetRankName(rank)
+	if rank < 1700 then return "Bronze"
+	elseif rank < 2200 then return "Silver"
+	elseif rank < 2700 then return "Gold"
+	elseif rank < 3200 then return "Platinum"
+	elseif rank < 3700 then return "Diamond"
+	elseif rank < 4200 then return "Crown"
+	elseif rank < 4700 then return "Ace"
+	elseif rank < 5200 then return "Ace Master"
+	elseif rank < 5600 then return "Ace Dominator"
+	end
+	return "Conqueror"
+end
+
+local function GetFeedbackTemplate(kills, isWinner)
+    -- 🏆 CHICKEN DINNER
+	if isWinner then
+		return "<blockquote>\240\159\143\134 <b>C H I C K E N   D I N N E R</b> \240\159\143\134</blockquote>\n\240\159\146\165 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\148\165 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\146\165\n<blockquote>\240\159\145\164 <b>Player</b> \226\158\148 <b>%s</b>\n\240\159\134\148 <b>UID</b> \226\158\148 <code>%s</code>\n\240\159\149\144 <b>Time</b> \226\158\148 %s\n\240\159\146\128 <b>Kills</b> \226\158\148 <b>%d</b> \240\159\169\184\n\226\173\144 <b>Rank</b> \226\158\148 <b>%s</b></blockquote>\n\240\159\142\175 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\145\145 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\142\175\n<blockquote expandable>\240\159\143\134 <b>ACTIVE - M V P  O F  T H E  M A T C H</b> \240\159\143\134</blockquote>\n\240\159\146\142 <b>Owner</b> \226\158\148 @MRFAHAD_OWNERl \240\159\154\128\n\240\159\143\134 <b>C H I C K E N  D I N N E R</b> \240\159\143\134"
+
+    -- 💀 6+ KILLS (UNSTOPPABLE)
+	elseif kills >= 6 then
+		return "<blockquote>\240\159\143\134 <b>E L I M I N A T E D</b> \240\159\143\134</blockquote>\n\240\159\148\165 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \226\154\161 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\148\165\n<blockquote>\240\159\145\164 <b>Player</b> \226\158\148 <b>%s</b>\n\240\159\134\148 <b>UID</b> \226\158\148 <code>%s</code>\n\240\159\149\144 <b>Time</b> \226\158\148 %s\n\240\159\146\128 <b>Kills</b> \226\158\148 <b>%d</b> \240\159\169\184</blockquote>\n\240\159\142\175 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\145\145 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\142\175\n<blockquote expandable>\226\152\160\239\184\143 <b>ACTIVE - U N S T O P P A B L E</b> \226\152\160\239\184\143</blockquote>\n\240\159\146\142 <b>Owner</b> \226\158\148 @MRFAHAD_OWNERl \240\159\154\128\n\240\159\148\165 <b>U N S T O P P A B L E</b> \240\159\148\165"
+
+    -- 🔥 4-5 KILLS (RAMPAGE)
+	elseif kills >= 4 then
+		return "<blockquote>\240\159\143\134 <b>E L I M I N A T E D</b> \240\159\143\134</blockquote>\n\240\159\148\165 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \226\154\161 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\148\165\n<blockquote>\240\159\145\164 <b>Player</b> \226\158\148 <b>%s</b>\n\240\159\134\148 <b>UID</b> \226\158\148 <code>%s</code>\n\240\159\149\144 <b>Time</b> \226\158\148 %s\n\240\159\146\128 <b>Kills</b> \226\158\148 <b>%d</b> \240\159\169\184</blockquote>\n\240\159\142\175 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\145\145 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\142\175\n<blockquote expandable>\240\159\148\165 <b>ACTIVE - U N S T O P P A B L E</b> \240\159\148\165</blockquote>\n\240\159\146\142 <b>Owner</b> \226\158\148 @MRFAHAD_OWNERl \240\159\154\128\n\240\159\148\165 <b>R A M P A G E</b> \240\159\148\165"
+
+    -- 💥 3 KILLS
+	elseif kills == 3 then
+		return "<blockquote>\240\159\143\134 <b>E L I M I N A T E D</b> \240\159\143\134</blockquote>\n\240\159\148\165 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \226\154\161 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\148\165\n<blockquote>\240\159\145\164 <b>Player</b> \226\158\148 <b>%s</b>\n\240\159\134\148 <b>UID</b> \226\158\148 <code>%s</code>\n\240\159\149\144 <b>Time</b> \226\158\148 %s\n\240\159\146\128 <b>Kills</b> \226\158\148 <b>%d</b> \240\159\169\184</blockquote>\n\240\159\142\175 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\145\145 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\142\175\n<blockquote expandable>\226\154\161 <b>ACTIVE - U N S T O P P A B L E</b> \226\154\161</blockquote>\n\240\159\146\142 <b>Owner</b> \226\158\148 @MRFAHAD_OWNERl \240\159\154\128\n\226\154\161 <b>T R I P L E  K I L L</b> \226\154\161"
+
+    -- ⚡ 2 KILLS
+	elseif kills == 2 then
+		return "<blockquote>\240\159\143\134 <b>E L I M I N A T E D</b> \240\159\143\134</blockquote>\n\240\159\148\165 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \226\154\161 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\148\165\n<blockquote>\240\159\145\164 <b>Player</b> \226\158\148 <b>%s</b>\n\240\159\134\148 <b>UID</b> \226\158\148 <code>%s</code>\n\240\159\149\144 <b>Time</b> \226\158\148 %s\n\240\159\146\128 <b>Kills</b> \226\158\148 <b>%d</b> \240\159\169\184</blockquote>\n\240\159\142\175 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\145\145 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\142\175\n<blockquote expandable>\226\154\161 <b>ACTIVE - U N S T O P P A B L E</b> \226\154\161</blockquote>\n\240\159\146\142 <b>Owner</b> \226\158\148 @MRFAHAD_OWNERl \240\159\154\128\n\226\154\161 <b>D O U B L E  K I L L</b> \226\154\161"
+
+    -- 🩸 1 KILL (FIRST BLOOD)
+	else
+		return "<blockquote>\240\159\143\134 <b>E L I M I N A T E D</b> \240\159\143\134</blockquote>\n\240\159\148\165 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \226\154\161 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\148\165\n<blockquote>\240\159\145\164 <b>Player</b> \226\158\148 <b>%s</b>\n\240\159\134\148 <b>UID</b> \226\158\148 <code>%s</code>\n\240\159\149\144 <b>Time</b> \226\158\148 %s\n\240\159\146\128 <b>Kills</b> \226\158\148 <b>%d</b> \240\159\169\184</blockquote>\n\240\159\142\175 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\145\145 \226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148\226\128\148 \240\159\142\175\n<blockquote expandable>\240\159\148\165 <b>ACTIVE - U N S T O P P A B L E</b> \240\159\148\165</blockquote>\n\240\159\146\142 <b>Owner</b> \226\158\148 @MRFAHAD_OWNERl \240\159\154\128\n\240\159\148\165 <b>F I R S T  B L O O D</b> \240\159\148\165"
+	end
+end
+
+function AutoFeedback.SendFeedback(path, kills, rank, segment, isWinner)
+	AF_Log("Preparing to send feedback. Screenshot: " .. tostring(path))
+	local ok, err = pcall(function()
+		local httpManager = AF_GetModule("client.slua.logic.http.http_manager")
+		if not httpManager or type(httpManager.Post) ~= "function" then return end
+
+		local attempts = 0
+		local function TrySend()
+			local imageData = AF_ReadFile(path)
+			if #imageData > 0 then
+				local uid = "unknown"
+				if _G.DataMgr and _G.DataMgr.roleData and _G.DataMgr.roleData.uid then
+					uid = tostring(_G.DataMgr.roleData.uid)
+				elseif _G._HASSAN_IN then
+					uid = tostring(_G._HASSAN_IN)
+				end
+				kills = tonumber(kills) or 0
+				rank = tonumber(rank) or 0
+
+				-- 🔥 REAL NAME NIKALNE KA CODE
+				local realName = "Unknown"
+				pcall(function()
+					if _G.DataMgr and _G.DataMgr.roleData and _G.DataMgr.roleData.name then
+						realName = tostring(_G.DataMgr.roleData.name)
+					elseif _G.DataMgr and _G.DataMgr.roleData and _G.DataMgr.roleData.playerName then
+						realName = tostring(_G.DataMgr.roleData.playerName)
+					end
+
+					if realName == "Unknown" then
+						local pc = GameplayData and GameplayData.GetPlayerController and GameplayData.GetPlayerController()
+						if pc then
+							local localChar = pc:GetPlayerCharacterSafety()
+							if slua.isValid(localChar) and type(localChar.GetPlayerNameSafety) == "function" then
+								realName = tostring(localChar:GetPlayerNameSafety())
+							elseif pc.PlayerState and pc.PlayerState.PlayerName then
+								realName = tostring(pc.PlayerState.PlayerName)
+							end
+						end
+					end
+				end)
+
+				local maskedName = realName
+				local maskedUid = "***"
+				if uid ~= "unknown" and #uid > 5 then
+					maskedUid = uid:sub(1, 3) .. "***" .. uid:sub(-2)
+				end
+
+				local template = GetFeedbackTemplate(kills, isWinner)
+				local caption = string.format(
+					template,
+					maskedName,
+					maskedUid,
+					os.date("%H:%M:%S %d/%m/%Y"),
+					kills,
+					AF_GetRankName(rank)
+				)
+
+				local encodedImage = AF_Base64Encode(imageData)
+				encodedImage = encodedImage:gsub("%+", "%%2B")
+				encodedImage = encodedImage:gsub("/", "%%2F")
+				encodedImage = encodedImage:gsub("=", "%%3D")
+
+				AF_Notify("[HASSAN X PUBG] Uploading screenshot...")
+				-- ✅ Purane worker/token/chat_id Config se aa rahe hain
+				local body = "base64_image=" .. encodedImage
+					.. "&caption=" .. AF_UrlEncode(caption)
+					.. "&bot_token=" .. AF_UrlEncode(AutoFeedback.Config.BotToken)
+					.. "&chat_id=" .. AF_UrlEncode(AutoFeedback.Config.ChatID)
+
+				httpManager:Post(
+					AutoFeedback.Config.ServerURL,
+					{["Content-Type"] = "application/x-www-form-urlencoded"},
+					body,
+					nil,
+					function(success, _, response, errorMessage)
+						if success and response and tostring(response):find('"status":%s*true') then
+							AF_Notify("[HASSAN X PUBG] Successfully sent! (Kills: " .. tostring(kills) .. ")")
+						else
+							AF_Notify("[HASSAN X PUBG] VIP Server error: " .. tostring(response or errorMessage))
+						end
+						AF_RemoveFile(path)
+					end,
+					60
+				)
+				return
+			end
+			attempts = attempts + 1
+			if attempts < 5 and AF_AddTimerOnce(1.0, TrySend) then return end
+			AF_Notify("[HASSAN X PUBG] Screenshot capture failed!")
+			AF_RemoveFile(path)
+		end
+		TrySend()
+	end)
+end
+
+local function AF_GetRankAndSegment()
+	local rank = 0
+	local segment = 0
+	pcall(function()
+		local battleResult = _G.BP_STRUCT_BattleResultData
+		local rating = battleResult and (battleResult.rating or battleResult.BP_STRUCT_BTRating)
+		if rating then
+			rank = tonumber(rating.rank_rating) or 0
+			segment = tonumber(rating.new_segment) or 0
+		end
+		if rank == 0 then
+			local funcUtil = AF_GetModule("common.func_util")
+			local roleData = _G.DataMgr and _G.DataMgr.roleData
+			if funcUtil and type(funcUtil.GetCurMaxSegementLevel) == "function"
+				and roleData and roleData.allzoneSegment then
+				segment = tonumber(funcUtil.GetCurMaxSegementLevel(roleData.allzoneSegment)) or 0
+			end
+			if roleData and roleData.segment_rating then
+				for _, value in pairs(roleData.segment_rating) do
+					if type(value) == "table" then
+						for _, nestedValue in pairs(value) do
+							if type(nestedValue) == "number" and nestedValue > rank then rank = nestedValue end
+						end
+					elseif type(value) == "number" and value > rank then rank = value end
+				end
+			end
+		end
+	end)
+	return rank, segment
+end
+
+local function AF_GetScreenshotDirectory()
+	local directories = {}
+	local home = os.getenv("HOME")
+	if home and home ~= "" then table.insert(directories, home .. "/Documents/ShadowTrackerExtra/Saved/") end
+	local packages = {"com.tencent.ig","com.vng.pubgmobile","com.pubg.krmobile","com.rekoo.pubgm","com.pubg.imobile"}
+	for _, packageName in ipairs(packages) do
+		table.insert(directories, "/storage/emulated/0/Android/data/" .. packageName .. "/files/UE4Game/ShadowTrackerExtra/ShadowTrackerExtra/Saved/")
+	end
+	local selected = directories[1]
+	for _, directory in ipairs(directories) do
+		local testPath = directory .. "t.tmp"
+		local file = io.open(testPath, "w")
+		if file then file:close() os.remove(testPath) selected = directory break end
+	end
+	return selected
+end
+
+local function AF_CaptureAndSend(kills, rank, segment, isWinner)
+	local ScreenshotMaker = import("ScreenshotMaker")
+	if not ScreenshotMaker then return end
+	local directory = AF_GetScreenshotDirectory()
+	if not directory then return end
+	local path = directory .. string.format("hassanwin_%s.jpg", os.time())
+	local uiUtil = AF_GetModule("client.common.ui_util")
+	local gameInstance = uiUtil and uiUtil.GetGameInstance and uiUtil.GetGameInstance()
+	local enginePreTick = gameInstance and gameInstance.EnginePreTick
+	if not enginePreTick or type(enginePreTick.Add) ~= "function" then return end
+	local ticker = AF_GetModule("common.time_ticker")
+	if not ticker or type(ticker.AddTimerOnce) ~= "function" then return end
+
+	enginePreTick:Add(function()
+		local actualPath = ScreenshotMaker.MakePictureByName(path, true)
+		if type(enginePreTick.Clear) == "function" then enginePreTick:Clear() end
+		if actualPath and actualPath ~= "" then path = actualPath end
+		local attempts = 0
+		local function CheckCapture()
+			attempts = attempts + 1
+			local captured = false
+			pcall(function() captured = ScreenshotMaker.HasCaptured(path) end)
+			if captured then
+				pcall(ScreenshotMaker.ResizePicture, path, 0.9, path)
+				ticker.AddTimerOnce(1.5, function()
+					if #AF_ReadFile(path) > 0 then
+						AutoFeedback.SendFeedback(path, kills, rank, segment, isWinner)
+					else
+						AF_Notify("[HASSAN X PUBG] Image read error!")
+					end
+				end)
+			elseif attempts < 15 then
+				ticker.AddTimerOnce(1, CheckCapture)
+			else
+				AF_Notify("[HASSAN X PUBG] Screenshot capture failed!")
+			end
+		end
+		ticker.AddTimerOnce(1, CheckCapture)
+	end)
+end
+
+local function AF_GetWinnerKills()
+	local kills = 0
+	pcall(function()
+		local likeUtil = AF_GetModule("GameLua.Mod.BaseMod.Client.Like.IngameLikeUtilClient")
+		if likeUtil and type(likeUtil.GetMyPlayerState) == "function" then
+			local playerState = likeUtil.GetMyPlayerState()
+			if playerState and playerState.Kills then kills = tonumber(playerState.Kills) or 0 end
+		end
+		if kills == 0 then
+			local pc = GameplayData and GameplayData.GetPlayerController and GameplayData.GetPlayerController()
+			if pc and pc.PlayerState and pc.PlayerState.Kills then kills = tonumber(pc.PlayerState.Kills) or 0 end
+		end
+	end)
+	return kills
+end
+
+function AutoFeedback.ProcessWin(kills)
+	local now = os.time()
+	if (now - AutoFeedback.LastSentTime) < 120 then return end
+	kills = tonumber(kills) or AF_GetWinnerKills() or 0
+	if kills <= 0 then return end
+	AutoFeedback.LastSentTime = now
+	local rank, segment = AF_GetRankAndSegment()
+	AF_Notify("[HASSAN X PUBG] Chicken Dinner! Taking screenshot...")
+	local ok, err = pcall(AF_CaptureAndSend, kills, rank, segment, true)
+end
+
+function AutoFeedback.ProcessKill(kills)
+	local now = os.time()
+	if (now - AutoFeedback.LastKillSentTime) < 6 then return end
+	kills = tonumber(kills) or 0
+	if kills <= 0 then return end
+	AutoFeedback.LastKillSentTime = now
+	local rank, segment = AF_GetRankAndSegment()
+	AF_Notify("[HASSAN X PUBG] Kill Detected (" .. tostring(kills) .. ")! Taking screenshot...")
+	local ok, err = pcall(AF_CaptureAndSend, kills, rank, segment, false)
+end
+
+local function AF_TryInstallHook()
+	pcall(function()
+		local UIManager = _G.UIManager
+		if not UIManager or not UIManager.ShowUI then return end
+		if UIManager.__HASSANHooked then return end
+		UIManager.__HASSANHooked = true
+
+		AF_Log("Hooking UIManager.ShowUI for Chicken Dinner...")
+		local originalShowUI = UIManager.ShowUI
+		UIManager.ShowUI = function(config, params, ...)
+			local result = originalShowUI(config, params, ...)
+			pcall(function()
+				local uiName = ""
+				if type(config) == "table" then uiName = tostring(config.UIName or config.Name or config.bpName or "") elseif type(config) == "string" then uiName = config end
+				local isChickenBanner = false
+				if params and type(params) == "table" then
+					if params.Reason == "win" or params.ShowedWinLogo == true or params.IsWin == true or params.IsWinner == true or params.bWin == true or params.Win == true then isChickenBanner = true end
+				end
+				local lowerName = uiName:lower()
+				if lowerName:find("winlogo") or lowerName:find("chickendinner") or lowerName:find("winner") then isChickenBanner = true end
+				if not isChickenBanner then return end
+
+				local kills = AF_GetWinnerKills()
+				if not AF_AddTimerOnce(1.2, function() AutoFeedback.ProcessWin(kills) end) then AutoFeedback.ProcessWin(kills) end
+			end)
+			return result
+		end
+	end)
+end
+
+local function AF_InstallKillHook()
+	pcall(function()
+		local killInfoPath = "GameLua.Mod.BaseMod.Client.KillInfoTips.KillInfo"
+		local KillInfo = package.loaded[killInfoPath] or require(killInfoPath)
+
+		if KillInfo and KillInfo.__inner_impl and not KillInfo.__inner_impl.__AFKillHooked then
+			local originalFileItem = KillInfo.__inner_impl.FileItem
+
+			KillInfo.__inner_impl.FileItem = function(self, DamageRecordData)
+				if originalFileItem then pcall(originalFileItem, self, DamageRecordData) end
+
+				pcall(function()
+					local LocalPlayer = require("GameLua.GameCore.Data.GameplayData").GetPlayerCharacter()
+					if slua.isValid(LocalPlayer) and DamageRecordData.Causer == LocalPlayer:GetPlayerNameSafety() then
+						if DamageRecordData.ResultHealthStatus == 2 then
+							local totalKills = 0
+							local likeUtil = AF_GetModule("GameLua.Mod.BaseMod.Client.Like.IngameLikeUtilClient")
+							if likeUtil and type(likeUtil.GetMyPlayerState) == "function" then
+								local pState = likeUtil.GetMyPlayerState()
+								if pState and pState.Kills then totalKills = tonumber(pState.Kills) or 0 end
+							end
+
+							if not AF_AddTimerOnce(1.5, function() AutoFeedback.ProcessKill(totalKills) end) then
+								AutoFeedback.ProcessKill(totalKills)
+							end
+						end
+					end
+				end)
+			end
+			KillInfo.__inner_impl.__AFKillHooked = true
+			AF_Log("Kill Hook Installed Successfully!")
+		end
+	end)
+end
+
+function AutoFeedback.Install()
+	if AutoFeedback.Hooked then return end
+	AutoFeedback.Hooked = true
+
+	AF_Log("Installing Pro Feedback System...")
+	pcall(function()
+		local ticker = AF_GetModule("common.time_ticker")
+		if ticker and type(ticker.AddTimer) == "function" then
+			ticker.AddTimer(3.0, AF_TryInstallHook)
+			ticker.AddTimer(4.0, AF_InstallKillHook)
+		else
+			AF_TryInstallHook()
+			AF_InstallKillHook()
+		end
+	end)
+end
+
+_G.HASSAN_AutoFeedbackRecovered = AutoFeedback
+AutoFeedback.Install()
+-- ============================================================
+-- END AUTO FEEDBACK SYSTEM
+-- ============================================================
 local class = require("class")
 local CCharacterBase = require("GameLua.GameCore.Framework.CharacterBase")
 local CBRPlayerCharacterBase = class(CCharacterBase, nil, BRPlayerCharacterBase)
